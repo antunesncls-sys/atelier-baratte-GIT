@@ -149,3 +149,13 @@ un léger mouvement de caméra, le sous-titre synchronisé sur la voix, « MAIS 
 ## Hashtags
 
 5 hashtags au plus par légende (Instagram réduit progressivement la limite à 5 depuis décembre 2025). `src/hashtags.js` garde jusqu'à 3 hashtags propres au sujet, `#permisdeconstruire`, puis un hashtag local (département, sinon `#iledefrance`). `npm run schedule` applique cette règle automatiquement. Sur TikTok, 98 % des vues viennent du fil « Pour toi » : les mots-clés de la première ligne et du texte à l'écran comptent plus que les hashtags.
+
+## Préparer et programmer un calendrier prêt en local
+
+Quand les visuels sont rendus (`node visuels/generate.cjs …`, contrôle `node visuels/check-overflow.cjs …`) et que le JSON du calendrier cite les images par leur nom de fichier :
+
+```bash
+node src/prepare-and-schedule.js posts/<fichier>.json visuels/<dossier>
+```
+
+Puis reconstruire la page Google : `python3 -I google-manuel/build.py <sha>` (voir `google-manuel/README.md`).
