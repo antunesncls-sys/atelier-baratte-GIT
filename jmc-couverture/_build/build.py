@@ -262,7 +262,7 @@ VIDEO = {"src": "/assets/video/jmc-couverture-video-savoir-faire.mp4",
          "poster": "/assets/video/jmc-couverture-video-savoir-faire.jpg",
          "name": "JMC Couverture : votre toiture, notre savoir-faire",
          "desc": "Toitures réalisées par JMC Couverture en Île-de-France, filmées par drone : tradition, savoir-faire, qualité, sécurité et fiabilité. Couvreur depuis 1985, entreprise QUALIBAT RGE.",
-         "duration": "PT24S", "date": "2026-10-03"}
+         "duration": "PT24S", "date": "2026-10-03T10:00:00+02:00"}
 
 
 def video_ld():
@@ -369,7 +369,7 @@ def org_ld():
 
 def website_ld():
     return {"@context": "https://schema.org", "@type": "WebSite", "@id": SITE + "/#site",
-            "url": SITE + "/", "name": BIZ["name"], "inLanguage": "fr-FR",
+            "url": SITE + "/", "name": BIZ["name"], "alternateName": ["JMC", "Société JMC", "JMC Couverture Courtry"], "inLanguage": "fr-FR",
             "publisher": {"@id": SITE + "/#entreprise"}}
 
 
