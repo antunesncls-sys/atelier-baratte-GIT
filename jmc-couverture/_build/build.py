@@ -1599,9 +1599,65 @@ VILLES += [
        ["Sèvres", "Issy-les-Moulineaux", "Clamart", "Chaville"]),
 ]
 
+# Sections complémentaires des pages villes, d'après les recherches Search Console (décembre 2026)
+VILLE_EXTRA = {
+    "Évry-Courcouronnes": """
+    <h2>Entretien, contrôle et inspection de toiture à Évry</h2>
+    <p>Un contrôle régulier évite les mauvaises surprises : nous inspectons votre toiture (tuiles, ardoises, faîtage, rives, solins, gouttières), vous remettons un état des lieux clair et réalisons l'entretien nécessaire : remplacement des éléments abîmés, reprise des rives, <a href="/nettoyage-toiture/">nettoyage et démoussage</a>.</p>
+    <h2>Toitures en tuiles, ardoise, zinc et bâtiments professionnels</h2>
+    <p>À Évry-Courcouronnes, nous intervenons sur les <a href="/toiture-tuile/">toitures en tuiles</a> des pavillons, les couvertures en ardoise et en <a href="/couverture-zinc-bardage/">zinc</a>, les couvertines et entablements zinc des immeubles, ainsi que sur les toitures des copropriétés et des bâtiments professionnels.</p>
+    <h2>Garantie et devis de toiture à Évry</h2>
+    <p>Tous nos travaux sont couverts par la garantie décennale. Le devis est gratuit, détaillé poste par poste et établi après une visite sur place.</p>""",
+    "Fontainebleau": """
+    <h2>Couverture en ardoise, tuile, zinc, cuivre et plomb à Fontainebleau</h2>
+    <ul class="checks">
+      <li><strong>Ardoise</strong> : brisis et toitures des maisons de maître et des villas, posées au crochet ou au clou.</li>
+      <li><strong>Tuile</strong> : tuile plate et tuile mécanique, en neuf ou en <a href="/renovation-toiture/">rénovation de toiture</a>.</li>
+      <li><strong>Zinc et cuivre</strong> : <a href="/couverture-zinc-bardage/">couverture zinc</a> à joint debout, terrassons, habillages et ornements.</li>
+      <li><strong>Plomb</strong> : raccords, solins et abergements sur les toitures anciennes.</li>
+    </ul>
+    <h2>Rénovation, entretien et charpente à Fontainebleau</h2>
+    <p>Rénovation complète de couverture, couverture neuve, <a href="/charpente/">réalisation et rénovation de charpente bois</a>, entretien régulier et <a href="/isolation-toiture/">isolation de toiture</a> : nous intervenons sur toute la toiture, en respectant les exigences des secteurs protégés de Fontainebleau et de ses environs.</p>""",
+    "Le Perreux-sur-Marne": """
+    <h2>Rénovation, isolation et zinguerie au Perreux-sur-Marne</h2>
+    <ul class="checks">
+      <li><a href="/renovation-toiture/"><strong>Rénovation de toiture</strong></a> : réfection complète des couvertures en tuiles, ardoise ou zinc des maisons du Perreux.</li>
+      <li><a href="/isolation-toiture/"><strong>Isolation de toiture</strong></a> : combles, rampants ou isolation par l'extérieur, par une entreprise RGE.</li>
+      <li><a href="/zinguerie/"><strong>Installation de gouttières</strong></a> et zinguerie : gouttières zinc, descentes, chéneaux, habillages.</li>
+    </ul>
+    <p>Entreprise de couverture fondée en 1985, nous intervenons au Perreux-sur-Marne pour les particuliers comme pour les copropriétés.</p>""",
+    "Eaubonne": """
+    <h2>Rénovation de toiture, isolation et zinguerie à Eaubonne</h2>
+    <ul class="checks">
+      <li><a href="/renovation-toiture/"><strong>Rénovation de toiture</strong></a> : réfection des couvertures en tuiles et en ardoise des maisons en meulière et des pavillons d'Eaubonne.</li>
+      <li><a href="/isolation-combles-perdus/"><strong>Isolation des combles</strong></a> et <a href="/isolation-toiture/">isolation de toiture par l'extérieur</a>, par une entreprise RGE.</li>
+      <li><a href="/zinguerie/"><strong>Zinguerie et gouttières</strong></a> : pose et remplacement de gouttières, descentes et habillages en zinc.</li>
+    </ul>""",
+    "Boulogne-Billancourt": """
+    <h2>Couverture de toiture et zinguerie à Boulogne-Billancourt</h2>
+    <p>Toits d'immeubles et de maisons de ville, terrassons en zinc, brisis en ardoise, toitures-terrasses : nous réalisons la <a href="/couverture/">couverture de toiture</a> et l'<a href="/zinguerie/">installation de zinguerie</a> (gouttières, chéneaux, habillages) à Boulogne-Billancourt, pour les copropriétés comme pour les particuliers.</p>""",
+}
+
+
+def a_ville(n):
+    """« à Chelles », « au Raincy », « aux Lilas »."""
+    if n.startswith("Le "): return "au " + n[3:]
+    if n.startswith("Les "): return "aux " + n[4:]
+    return "à " + n
+
+
+def de_ville(n):
+    """« de Chelles », « d'Évry », « du Perreux », « des Lilas »."""
+    if n.startswith("Le "): return "du " + n[3:]
+    if n.startswith("Les "): return "des " + n[4:]
+    if n[0] in "AEIOUYÉÈÊHaeiouyéh" and not n.startswith("Hauts"): return "d'" + n
+    return "de " + n
+
+
 def ville(v):
     url = f"/{v['slug']}/"
     name = v["name"]
+    A, DE = a_ville(name), de_ville(name)
     dd = dept_of(v["num"])
     trail = [("/", "Accueil"), (f"/{dd['slug']}/", f"Couvreur {dd['name']} ({v['num']})"), (url, f"Couvreur {name}")]
     near = nearest_villes(v)
@@ -1609,14 +1665,14 @@ def ville(v):
     page_of = {o["name"]: o["slug"] for o in VILLES}
     vois = ", ".join(f'<a href="/{page_of[c]}/">{c}</a>' if c in page_of else c for c in v["voisines"])
     faq = [
-        (f"Intervenez-vous à {name} ?",
-         f"Oui. Depuis notre siège de Courtry, nos équipes interviennent à {name} ({v['num']}) et dans les communes voisines : {', '.join(v['voisines'][:4])}. Le déplacement et le devis sont gratuits."),
-        (f"Faut-il une autorisation pour refaire sa toiture à {name} ?",
-         f"Si les travaux modifient l'aspect extérieur (matériau, couleur, fenêtres de toit), une déclaration préalable doit généralement être déposée en mairie de {name}. Dans un secteur protégé, l'avis de l'Architecte des Bâtiments de France peut être requis. Nous pouvons gérer ces démarches pour vous, du dossier au dépôt en mairie."),
+        (f"Intervenez-vous {A} ?",
+         f"Oui. Depuis notre siège de Courtry, nos équipes interviennent {A} ({v['num']}) et dans les communes voisines : {', '.join(v['voisines'][:4])}. Le déplacement et le devis sont gratuits."),
+        (f"Faut-il une autorisation pour refaire sa toiture {A} ?",
+         f"Si les travaux modifient l'aspect extérieur (matériau, couleur, fenêtres de toit), une déclaration préalable doit généralement être déposée en mairie {DE}. Dans un secteur protégé, l'avis de l'Architecte des Bâtiments de France peut être requis. Nous pouvons gérer ces démarches pour vous, du dossier au dépôt en mairie."),
         ("Quels travaux réalisez-vous ?",
          "Rénovation et remplacement de toiture, isolation des combles (entreprise RGE), fenêtres de toit VELUX et lucarnes, toiture de maison neuve, couverture zinc et bardage pour maisons d'architecte, travaux pour copropriétés et syndics, nettoyage, charpente et zinguerie."),
     ]
-    svc = {"@context": "https://schema.org", "@type": "Service", "name": f"Couvreur à {name}",
+    svc = {"@context": "https://schema.org", "@type": "Service", "name": f"Couvreur {A}",
            "serviceType": "Couverture, charpente et zinguerie", "url": SITE + url,
            "provider": {"@id": SITE + "/#entreprise"},
            "areaServed": {"@type": "City", "name": name,
@@ -1626,24 +1682,25 @@ def ville(v):
     if len(title) > 65:
         title = title.replace(", isolation", "")
     html = head(title,
-                f"Couvreur zingueur à {name} depuis 1985 : rénovation de toiture, isolation RGE, zinc, nettoyage. Devis gratuit ☎ {BIZ['phone']}.",
+                f"Couvreur zingueur {A} depuis 1985 : rénovation de toiture, isolation RGE, zinc, nettoyage. Devis gratuit ☎ {BIZ['phone']}.",
                 url, lds)
     html += header(url)
     dk = round(_dist("Courtry", name))
     loin = f", à environ {dk} km de son siège" if dk < 9999 and name != "Courtry" else ""
     _PAGE["bref"] = (f"JMC Couverture, entreprise de couverture, charpente et zinguerie fondée en 1985 à Courtry (77), "
-                     f"intervient à {name} ({v['cp']}){loin}. Spécialités : couverture zinc et tuiles, rénovation et isolation "
+                     f"intervient {A} ({v['cp']}){loin}. Spécialités : couverture zinc et tuiles, rénovation et isolation "
                      f"de toiture (RGE), fenêtres de toit VELUX, maisons neuves et copropriétés. Devis gratuit au {BIZ['phone']}.")
-    html += page_hero(trail, f"{v['dept']} ({v['num']}) · {v['cp']}", f"Couvreur à {name}", v["lead"])
+    html += page_hero(trail, f"{v['dept']} ({v['num']}) · {v['cp']}", f"Couvreur {A}", v["lead"])
     paras = "".join(f"<p>{t}</p>" for t in v["texte"])
     quartiers = (f"<h3>Quartiers où nous intervenons</h3><p>{', '.join(v['quartiers'])}.</p>" if v["quartiers"] else "")
     html += f"""
 <section><div class="wrap split">
   <article class="prose">
-    <h2>Les toitures de {name}</h2>
+    <h2>Les toitures {DE}</h2>
     {paras}
+    {VILLE_EXTRA.get(name, "")}
     {commune_block(name)}
-    <h2>Nos services de couverture à {name}</h2>
+    <h2>Nos services de couverture {A}</h2>
     <ul class="checks">
       <li><a href="/renovation-toiture/"><strong>Rénovation et remplacement de toiture</strong></a> : réfection complète en <a href="/toiture-tuile/">tuiles</a>, ardoise ou zinc, de la charpente aux gouttières.</li>
       <li><a href="/isolation-toiture/"><strong>Isolation de toiture</strong></a> par l'extérieur, <a href="/isolation-rampants/">sous rampants</a> ou <a href="/isolation-combles-perdus/">combles perdus</a>, par une entreprise RGE.</li>
@@ -1655,18 +1712,18 @@ def ville(v):
       <li><a href="/charpente/">Charpente</a> et <a href="/zinguerie/">zinguerie</a> : gouttières, chéneaux, lucarnes, habillages.</li>
     </ul>
     {photo("mansarde")}
-    {cta_inline(f"Un projet de toiture à {name} ?", "Visite sur place et devis gratuits, par une équipe basée à Courtry.")}
+    {cta_inline(f"Un projet de toiture {A} ?", "Visite sur place et devis gratuits, par une équipe basée à Courtry.")}
     {quartiers}
     <h3>Communes voisines</h3>
     <p>Nous intervenons aussi à {vois}, et dans tout le département : voir notre page <a href="/{dd['slug']}/">couvreur {dd['art']} {dd['name']}</a>.</p>
-    <h2>Votre couvreur dans les villes proches de {name}</h2>
+    <h2>Votre couvreur dans les villes proches {DE}</h2>
     <div class="city-links">{near_html}</div>
   </article>
-  {aside(f"Votre couvreur à {name}")}
+  {aside(f"Votre couvreur {A}")}
 </div></section>
 """
-    html += faq_html(faq, f"Questions fréquentes – couvreur à {name}")
-    html += cta_band(f"Un projet de toiture à {name} ?", "Visite sur place et devis détaillé gratuits, sans engagement.")
+    html += faq_html(faq, f"Questions fréquentes – couvreur {A}")
+    html += cta_band(f"Un projet de toiture {A} ?", "Visite sur place et devis détaillé gratuits, sans engagement.")
     html += footer()
     write(url, html)
 
@@ -2459,7 +2516,11 @@ def chien_assis():
         ("Faut-il une autorisation pour créer un chien-assis ?",
          "Oui. La création d'un chien-assis ou d'une lucarne modifie l'aspect extérieur : une déclaration préalable est en général nécessaire, et un permis de construire si la surface de plancher créée dépasse les seuils prévus par le code de l'urbanisme. En secteur protégé, l'avis de l'Architecte des Bâtiments de France est requis."),
         ("Quel est le prix d'un chien-assis ?",
-         "Le prix dépend de la taille de la lucarne, du type choisi, des modifications de charpente, du matériau de couverture et d'habillage (zinc, ardoise, tuile) et de la menuiserie. Après visite, nous vous remettons un devis détaillé et gratuit."),
+         "Le prix d'un chien-assis dépend de sa taille, du type de lucarne, des modifications de charpente, de l'habillage (zinc, ardoise, tuile), de la menuiserie, de l'isolation et de l'accès au chantier. Chaque projet est chiffré sur mesure : après visite, nous vous remettons un devis détaillé, gratuit et sans engagement."),
+        ("Comment obtenir un devis pour un chien-assis ?",
+         "Décrivez votre projet en 2 minutes via notre formulaire de demande de devis ou appelez-nous au 01 64 21 38 37. Nous venons voir votre toiture et vos combles, vérifions la charpente et les règles d'urbanisme, puis nous vous remettons un devis détaillé gratuit."),
+        ("Peut-on faire un chien-assis sur toute la longueur du toit ?",
+         "Oui, c'est possible si la charpente et le PLU le permettent : c'est souvent une lucarne rampante ou un grand chien-assis qui crée une vraie hauteur sous plafond sur tout un versant. Les travaux de charpente sont alors plus importants et une autorisation d'urbanisme est nécessaire."),
         ("Lucarne ou fenêtre de toit VELUX : que choisir ?",
          "La fenêtre de toit est plus simple et plus économique. Le chien-assis ou la lucarne crée de la hauteur sous plafond, une vraie fenêtre verticale et du cachet, mais demande davantage de travaux. Nous vous conseillons selon votre projet."),
         ("Combien de temps durent les travaux ?",
@@ -2468,6 +2529,29 @@ def chien_assis():
     body = f"""    {photo("drone", eager=True)}
     <h2>Chien-assis et lucarnes : de la lumière et de l'espace sous les toits</h2>
     <p>Créer un chien-assis ou une lucarne, c'est transformer des combles sombres et bas de plafond en vraies pièces à vivre : une fenêtre verticale, de la hauteur sous plafond, une vue dégagée et un cachet incomparable. Couvreurs, charpentiers et zingueurs, nos équipes réalisent l'ensemble de l'ouvrage, de l'ouverture de la toiture à l'habillage final.</p>
+
+    <h2>Chien-assis ou lucarne : quelle différence ?</h2>
+    <p>On confond souvent les deux. En réalité, <strong>le chien-assis est un type de lucarne</strong>. « Lucarne » désigne toute ouverture verticale qui sort de la pente du toit ; « chien-assis » désigne précisément la lucarne dont le toit à un seul pan est incliné <strong>en sens inverse</strong> de la toiture, comme un chien assis sur son arrière-train.</p>
+    <table class="facts">
+      <tr><th>Chien-assis</th><td>Toit à un pan, pente inversée. Beaucoup de hauteur et de vitrage, silhouette typique des pavillons d'Île-de-France.</td></tr>
+      <tr><th>Lucarne jacobine</th><td>Toit à deux pans et fronton triangulaire. Classique des maisons bourgeoises, en ardoise ou en tuile plate.</td></tr>
+      <tr><th>Lucarne capucine</th><td>Toit à trois pans avec une croupe à l'avant. Discrète et élégante.</td></tr>
+      <tr><th>Lucarne rampante</th><td>Un pan dans le même sens que la toiture, moins pentu. Gain de surface sur toute la longueur d'un versant.</td></tr>
+    </table>
+    <p>Jacobine ou chien-assis ? Le choix dépend du style de la maison, de la pente du toit, de la surface à gagner et des règles du PLU de votre commune. Nous vous conseillons lors de la visite.</p>
+
+    <h2>Prix d'un chien-assis : ce qui fait varier le devis</h2>
+    <p>Chaque chien-assis est unique : son coût se calcule sur mesure, après visite. Les éléments qui font varier le prix :</p>
+    <ul class="checks">
+      <li><strong>La taille</strong> : largeur de la lucarne et hauteur sous plafond recherchée ; un chien-assis « sur toute la longueur » du toit n'a pas le même coût qu'une lucarne simple.</li>
+      <li><strong>La charpente</strong> : création du chevêtre, renfort ou modification des chevrons selon l'état de l'existant.</li>
+      <li><strong>Le type de lucarne</strong> : chien-assis, jacobine, capucine ou rampante.</li>
+      <li><strong>L'habillage</strong> : joues et toit en zinc, en ardoise ou en tuile, raccords en zinc ou en plomb.</li>
+      <li><strong>La menuiserie et l'isolation</strong> de la lucarne.</li>
+      <li><strong>L'accès et la sécurité</strong> : échafaudage, protections, évacuation des gravats.</li>
+      <li><strong>Les démarches</strong> : déclaration préalable ou permis de construire, avis de l'Architecte des Bâtiments de France en secteur protégé.</li>
+    </ul>
+    {cta_inline("Obtenez le prix de votre chien-assis", "Visite, étude de faisabilité et devis détaillé gratuits, sans engagement.")}
 
     <h2>Les différents types de lucarnes</h2>
     <h3>Le chien-assis</h3>
@@ -2494,9 +2578,9 @@ def chien_assis():
     <h2>Restaurer une lucarne ancienne</h2>
     <p>Joues fissurées, habillage zinc percé, fronton abîmé : nous restaurons aussi les lucarnes existantes, à l'identique, notamment sur les maisons bourgeoises, en meulière et les immeubles parisiens. Découvrez aussi nos <a href="/fenetre-de-toit-velux-lucarnes/">fenêtres de toit VELUX</a>.</p>"""
     _guide("/chien-assis-lucarne/", "Chien-assis et lucarnes",
-           "Chien-assis et lucarne : création, types, prix | Couvreur JMC",
-           "Création de chien-assis et de lucarnes (jacobine, capucine, rampante) en zinc ou ardoise en Île-de-France : démarches, étapes, devis gratuit.",
-           "Chien-assis · Lucarnes", "Chien-assis et lucarnes : création et rénovation",
+           "Chien-assis : prix, devis et différence avec une lucarne | JMC",
+           "Chien-assis ou lucarne : quelle différence, ce qui fait le prix, les démarches. Création et rénovation en zinc ou ardoise en Île-de-France. Devis gratuit.",
+           "Chien-assis · Lucarnes", "Chien-assis et lucarnes : création, devis et rénovation",
            "Jacobine, capucine, rampante ou chien-assis : nous créons et restaurons vos lucarnes, de la charpente à l'habillage en zinc ou en ardoise, en Île-de-France.",
            body, faq, "Création de chien-assis et de lucarnes",
            ("Un projet de chien-assis ?", "Étude, aide aux démarches et devis gratuits."))
@@ -2846,7 +2930,11 @@ def debords():
     <h2>Peinture des dessous de toit</h2>
     <p>Grattage et ponçage des anciennes peintures, traitement du bois, sous-couche puis peinture ou lasure de finition sur les sous-faces, chevrons apparents et planches de rive. Votre débord de toit retrouve son aspect neuf et le bois est protégé durablement.</p>
 
-    <h2>Remplacement et habillage</h2>
+    <h2>Habillage de débord de toit</h2>
+    <p>L'habillage du débord de toiture protège définitivement les bois (chevrons, voliges, planches de rive) des intempéries et supprime la peinture régulière. Nous habillons les sous-faces et les rives en <strong>PVC</strong>, en <strong>aluminium</strong> ou en <strong>zinc</strong>, dans la teinte de votre choix, après avoir remplacé les bois abîmés.</p>
+    {cta_inline("Un débord de toit à habiller ?", "Visite et devis gratuits, sans engagement.")}
+
+    <h2>Remplacement des bois et finitions</h2>
     <ul class="checks">
       <li>Remplacement des planches de rive, voliges et chevrons abîmés</li>
       <li>Habillage des sous-faces et des rives en PVC, en aluminium ou en zinc, sans entretien</li>
@@ -2857,9 +2945,9 @@ def debords():
     <h2>Toutes les finitions de votre toiture</h2>
     <p>Faîtages, rives, closoirs, habillages zinc, gouttières : en fin de <a href="/renovation-toiture/">rénovation de toiture</a>, nous livrons une toiture entièrement finie. Nous réalisons aussi des <a href="/auvent-marquise-sur-mesure/">auvents et marquises sur mesure</a> pour compléter votre façade.</p>"""
     _guide("/debord-de-toit-sous-face-finitions/", "Débords de toit et finitions",
-           "Débord de toit, sous-face et peinture des dessous de toit | JMC",
-           "Peinture des dessous de toit, sous-faces, chevrons et planches de rive, habillage PVC, alu ou zinc : toutes les finitions de toiture en Île-de-France.",
-           "Finitions · Débords de toit", "Débords de toit, sous-faces et finitions de toiture",
+           "Habillage de débord de toit, sous-face et dessous de toit | JMC",
+           "Habillage de débord de toit en PVC, alu ou zinc, peinture des dessous de toit, sous-faces et planches de rive : finitions de toiture en Île-de-France.",
+           "Finitions · Débords de toit", "Habillage de débord de toit, sous-faces et finitions",
            "Peinture des dessous de toit, remplacement des planches de rive, habillage des sous-faces : nous réalisons toutes les finitions qui protègent et embellissent votre maison.",
            body, faq, "Finitions de toiture et débords de toit",
            ("Des dessous de toit à rafraîchir ?", "Visite et devis gratuits pour toutes vos finitions de toiture."))
