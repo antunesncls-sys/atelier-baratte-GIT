@@ -171,3 +171,11 @@ Les images envoyées par `npm run upload` reçoivent une adresse `media.zernio.c
 ## Tous les posts : la question, pas la réponse
 
 Demande du client (4 décembre 2026), étendue à tous les posts : on pose la question ou le problème, la réponse précise se donne en DM (image « La réponse dépend de 3 questions », `visuels/teasers-decembre-2026.html`). Un post projet montre le problème, le projet et le résultat, jamais la solution technique ou administrative trouvée (c'est le savoir-faire de Construisez). La solution se donne en message : « Laquelle ? On vous l'explique en DM ».
+
+## Référencement (SEO) des posts
+
+Après chaque programmation, ajouter le jour dans `seo/seo-posts.json` puis lancer `npm run seo` (essai à blanc) et `npm run seo -- --apply` :
+- une ligne de mots-clés juste après l'accroche, sous forme de question (ce que les gens tapent dans la recherche Instagram et TikTok), sans donner la réponse ;
+- 5 hashtags : le cœur du métier (#permisdeconstruire ou #declarationprealable), 2 sur le sujet précis, le département, la ville ou #iledefrance ;
+- un texte alternatif sur chaque image Instagram et Facebook (lu par Instagram pour classer le post).
+Google n'utilise pas de hashtags : sa version garde un texte riche en mots-clés.
