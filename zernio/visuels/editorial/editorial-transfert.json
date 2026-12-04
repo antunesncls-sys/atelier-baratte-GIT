@@ -1,31 +1,18 @@
 {
  "kicker": "TERRAIN AVEC PERMIS",
  "title": "Le terrain a déjà un permis. [[Mais il n'est pas à votre nom.]]",
- "sub": "Avant de tout redéposer, pensez au transfert.",
+ "sub": "Avant de tout redéposer, une question à se poser.",
  "steps": [
   {
-   "title": "Le transfert de permis",
+   "title": "La réponse dépend de votre cas",
    "text": [
-    "Le permis peut passer du vendeur à l'acheteur.",
+    "Le permis peut-il passer à votre nom ?",
     "",
-    "Il faut l'accord écrit de son titulaire, puis la décision de la mairie."
-   ]
-  },
-  {
-   "title": "Même projet, même date de fin",
-   "text": [
-    "Le projet ne change pas, et le transfert ne prolonge pas la validité du permis.",
+    "Qu'est-ce qui change, et qu'est-ce qui ne change pas ?",
     "",
-    "Des plans à modifier ? C'est un permis modificatif."
-   ]
-  },
-  {
-   "title": "Avant de signer",
-   "text": [
-    "Vérifiez que le permis est encore valable et qu'il n'est plus attaquable.",
-    "",
-    "Un recours en cours, et c'est vous qui le subissez."
-   ]
+    "Que vérifier avant de signer ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
   }
  ],
  "end": "Un permis peut s'acheter avec le terrain.",
@@ -33,5 +20,5 @@
   "Île-de-France.",
   "construisez.fr · devis sous 24 h"
  ],
- "cta": "Écrivez « TRANSFERT » en DM"
+ "cta": "Écrivez « TRANSFERT » en DM pour la réponse"
 }

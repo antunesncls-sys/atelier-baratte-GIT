@@ -1,29 +1,18 @@
 {
  "kicker": "PERMIS OBTENU",
  "title": "Permis obtenu. [[Mais pas encore définitif.]]",
- "sub": "Avant les gros travaux, comptez trois mois.",
+ "sub": "Avant les gros travaux, un délai à connaître.",
  "steps": [
   {
-   "title": "Deux mois pour les voisins",
+   "title": "La réponse dépend de votre cas",
    "text": [
-    "Le délai de recours démarre le jour où le panneau est affiché sur le terrain.",
+    "Combien de temps pour les voisins ?",
     "",
-    "Il doit rester visible depuis la rue pendant tout ce temps."
-   ]
-  },
-  {
-   "title": "Trois mois pour la mairie",
-   "text": [
-    "Elle peut retirer un permis qu'elle juge illégal dans les trois mois qui suivent sa décision."
-   ]
-  },
-  {
-   "title": "Donc on planifie",
-   "text": [
-    "Démolition, terrassement, grosses commandes : après ces délais.",
+    "Et pour la mairie ?",
     "",
-    "Faites constater l'affichage dès le premier jour."
-   ]
+    "Quand pouvez-vous vraiment démarrer ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
   }
  ],
  "end": "Un permis devient solide avec le temps.",
@@ -31,5 +20,5 @@
   "Île-de-France.",
   "construisez.fr · devis sous 24 h"
  ],
- "cta": "Écrivez « DÉMARRER » en DM"
+ "cta": "Écrivez « DÉMARRER » en DM pour la réponse"
 }
