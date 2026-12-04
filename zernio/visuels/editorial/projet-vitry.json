@@ -1,0 +1,61 @@
+{
+ "label": "PROJET",
+ "kicker": "PROJET · VITRY-SUR-SEINE (94)",
+ "title": "Un auvent fermé sans autorisation. [[Donc on régularise.]]",
+ "sub": "Une déclaration préalable pour remettre la maison en règle.",
+ "steps": [
+  {
+   "title": "Avant / après",
+   "imgs": [
+    {
+     "src": "brand/photos/projets/vitry-3d-existant.jpg",
+     "label": "EXISTANT"
+    },
+    {
+     "src": "brand/photos/projets/vitry-3d-projet.jpg",
+     "label": "PROJET · IMAGE DU PROJET",
+     "after": true
+    }
+   ]
+  },
+  {
+   "title": "Ce que dit le dossier",
+   "text": [
+    "L'ancien auvent, déjà couvert, est fermé : 4,7 m² au rez-de-chaussée.",
+    "",
+    "Les caves sont aménagées : 2,0 m² de plus, éclairés par deux nouvelles fenêtres.",
+    "",
+    "Au total, la maison passe de 139,7 à 146,4 m²."
+   ]
+  },
+  {
+   "title": "La façade, côté sud",
+   "imgs": [
+    {
+     "src": "brand/photos/projets/vitry-facade-sud-existant.jpg",
+     "label": "EXISTANT"
+    },
+    {
+     "src": "brand/photos/projets/vitry-facade-sud-projet.jpg",
+     "label": "PROJET",
+     "after": true
+    }
+   ],
+   "quote": "Isolation par l'extérieur ton pierre, soubassement vert, tuiles rouges."
+  },
+  {
+   "title": "Pourquoi régulariser",
+   "text": [
+    "Une vente, un prêt, un contrôle : une surface non déclarée finit toujours par ressortir.",
+    "",
+    "La demande est jugée selon les règles d'aujourd'hui. Donc on lit le PLU avant de déposer."
+   ]
+  }
+ ],
+ "end": "Une surface jamais déclarée ? On la régularise.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « RÉGUL » en DM"
+}

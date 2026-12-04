@@ -2,7 +2,8 @@
 // Usage : node visuels/make-editorial.cjs visuels/editorial/<nom>.json
 //
 // Le JSON : { "kicker": "AVANT DE DÉPOSER", "title": "…", "sub": "…",
-//   "steps": [ { "title": "…", "text": ["ligne", "ligne", "", "ligne"], "quote": "…" } ],   // "" = saut de paragraphe
+//   "steps": [ { "title": "…", "text": ["ligne", "ligne", "", "ligne"], "quote": "…",   // "" = saut de paragraphe
+//                "imgs": [ { "src": "brand/photos/projets/x.jpg", "label": "EXISTANT" }, { …, "after": true } ], "cols": 1 } ],
 //   "end": "…", "meta": ["Île-de-France.", "construisez.fr"], "cta": "Écrivez « DOSSIER » en commentaire" }
 //
 // Écrit :
@@ -21,7 +22,7 @@ const visuels = __dirname;
 // [[mots]] dans un titre : passage en vert.
 const nb = (s) => s.replace(/ ([?!:;»])/g, '&nbsp;$1').replace(/« /g, '«&nbsp;').replace(/\[\[(.+?)\]\]/g, '<span class="g">$1</span>');
 const total = d.steps.length + 2;
-const head = (i) => `<div class="head"><span>ÉDUCATIF · ${i}/${total}</span><b><img src="brand/logo-mark.png" alt="">CONSTRUISEZ</b></div>`;
+const head = (i) => `<div class="head"><span>${d.label ?? 'ÉDUCATIF'} · ${i}/${total}</span><b><img src="brand/logo-mark.png" alt="">CONSTRUISEZ</b></div>`;
 const paras = (lines) => lines.join('\n').split('\n\n').map((p) => `<p>${nb(p).replace(/\n/g, '<br>')}</p>`).join('\n  ');
 
 const html = `<!doctype html><html lang="fr"><head><meta charset="utf-8">
@@ -46,6 +47,12 @@ const html = `<!doctype html><html lang="fr"><head><meta charset="utf-8">
 .ed .kick { font-family: 'IBM Plex Mono', monospace; font-size: 28px; letter-spacing: .22em; color: #8a8c92; margin-bottom: 30px; }
 .ed .meta { font-family: 'Public Sans', sans-serif; font-size: 40px; line-height: 1.6; color: #6b6d73; margin-top: 50px; }
 .ed .body { display: flex; flex-direction: column; }
+/* Images (projets) : cadre fin, intitulé en petites capitales. */
+.ed .figs { display: grid; gap: 22px; margin-top: 40px; }
+.ed .figs figure { margin: 0; display: flex; flex-direction: column; gap: 12px; }
+.ed .figs img { width: 100%; max-height: 520px; object-fit: contain; background: #fff; border: 2px solid #1c1d21; }
+.ed .figs figcaption { font-family: 'IBM Plex Mono', monospace; font-size: 24px; letter-spacing: .16em; color: #6b6d73; }
+.ed .figs figcaption b { color: #3f8f22; font-weight: 500; }
 .ed .cta { margin-top: 56px; align-self: flex-start; font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 40px; color: #10130f; background: #61be39; padding: 26px 42px; border-radius: 4px; }
 </style></head><body>
 <section class="slide ed" id="e1">
@@ -59,7 +66,8 @@ ${d.steps.map((s, k) => `<section class="slide ed" id="e${k + 2}">
   <div class="body"><div class="num">0${k + 1}</div>
   <h1>${nb(s.title)}</h1>
   <div class="rule"></div>
-  ${paras(s.text)}
+  ${s.text ? paras(s.text) : ''}
+  ${s.imgs ? `<div class="figs" style="grid-template-columns:repeat(${s.cols ?? 1},1fr)">${s.imgs.map((i) => `<figure><img src="${i.src}" alt=""><figcaption>${i.after ? '<b>' + i.label + '</b>' : i.label}</figcaption></figure>`).join('')}</div>` : ''}
   ${s.quote ? `<blockquote>${nb(s.quote)}</blockquote>` : ''}</div>
 </section>`).join('\n')}
 <section class="slide ed" id="e${total}">
