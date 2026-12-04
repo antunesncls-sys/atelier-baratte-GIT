@@ -1,8 +1,16 @@
 import 'dotenv/config';
 import Zernio from '@zernio/node';
 
+// Dans une session cloud Claude, la clé est un « secret réseau » de l'environnement : le relais (HTTPS_PROXY)
+// l'ajoute lui-même aux requêtes vers zernio.com. Le SDK veut quand même une valeur : on lui passe un leurre.
+// Node ne passe par le relais qu'avec NODE_USE_ENV_PROXY=1 (voir les scripts de package.json).
+if (!process.env.ZERNIO_API_KEY && process.env.HTTPS_PROXY) process.env.ZERNIO_API_KEY = 'proxy-injected';
 if (!process.env.ZERNIO_API_KEY) {
   console.error('ZERNIO_API_KEY manquante. Copiez .env.example vers .env et renseignez votre clé.');
+  process.exit(1);
+}
+if (process.env.ZERNIO_API_KEY === 'proxy-injected' && process.env.NODE_USE_ENV_PROXY !== '1') {
+  console.error('Clé gérée par le relais réseau : lancez via npm run … ou avec NODE_USE_ENV_PROXY=1.');
   process.exit(1);
 }
 
