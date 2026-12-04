@@ -167,3 +167,7 @@ La clé est enregistrée comme « secret réseau » de l'environnement cloud (r�
 ## URL temporaires
 
 Les images envoyées par `npm run upload` reçoivent une adresse `media.zernio.com/temp/…` qui expire au bout de quelques jours. Zernio garde sa propre copie dès qu'un post est programmé : programmer le jour même de l'envoi. Pour reprogrammer plus tard, retirer le fichier de `urls.json` et le renvoyer.
+
+## Posts projet : montrer le problème, pas la méthode
+
+Demande du client (4 décembre 2026) : un post projet montre le problème, le projet et le résultat, jamais la solution technique ou administrative trouvée (c'est le savoir-faire de Construisez). La solution se donne en message : « Laquelle ? On vous l'explique en DM ».

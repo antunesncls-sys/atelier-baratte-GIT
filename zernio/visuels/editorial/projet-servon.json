@@ -2,7 +2,7 @@
  "label": "PROJET",
  "kicker": "PROJET · SERVON (77)",
  "title": "4 places de parking exigées. [[Mais pas la place sur le terrain.]]",
- "sub": "Une maison, deux logements : la solution était à 80 mètres.",
+ "sub": "Une maison, deux logements. Et un vrai casse-tête.",
  "steps": [
   {
    "title": "Le projet",
@@ -28,13 +28,13 @@
    "quote": "Tuile plate rouge, enduit blanc cassé, menuiseries ton bois."
   },
   {
-   "title": "Le parking, à 80 mètres",
+   "title": "Le casse-tête du parking",
    "text": [
     "Le PLU demande 4 places pour ces 2 logements.",
     "",
-    "Elles sont créées sur une autre parcelle du même propriétaire, à environ 80 m.",
+    "Le terrain ne pouvait pas les accueillir.",
     "",
-    "Donc le dossier contient une attestation d'affectation des places, et une servitude de stationnement est prévue entre les deux terrains."
+    "Donc on a cherché, et on a trouvé une solution pour le dossier. Laquelle ? On vous l'explique en DM."
    ]
   },
   {
@@ -56,5 +56,5 @@
   "Île-de-France.",
   "construisez.fr · devis sous 24 h"
  ],
- "cta": "Écrivez « PARKING » en DM"
+ "cta": "Écrivez « PARKING » en DM pour savoir comment"
 }
