@@ -1,0 +1,37 @@
+{
+ "kicker": "PERMIS TACITE",
+ "title": "Pas de réponse de la mairie ? Mais un papier existe.",
+ "sub": "Le silence peut valoir accord. Encore faut-il pouvoir le prouver.",
+ "steps": [
+  {
+   "title": "Le silence vaut souvent accord",
+   "text": [
+    "Passé le délai d'instruction sans réponse, l'autorisation est en général accordée tacitement.",
+    "",
+    "Il existe des exceptions : on vérifie votre cas avant de commencer."
+   ]
+  },
+  {
+   "title": "Demandez le certificat",
+   "text": [
+    "La mairie le délivre sur simple demande.",
+    "",
+    "Il atteste que vous avez un permis, ou une non-opposition à votre déclaration, tacite."
+   ]
+  },
+  {
+   "title": "Pourquoi c'est important",
+   "text": [
+    "La banque, le notaire et un futur acheteur vous le demanderont.",
+    "",
+    "Et le délai de recours des voisins ne démarre qu'avec l'affichage sur le terrain."
+   ]
+  }
+ ],
+ "end": "Un silence, ça se prouve.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « TACITE » en DM"
+}
