@@ -1,6 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import { zernio, findProfile, DEFAULT_PROFILE } from './zernio-client.js';
 import { limitHashtags } from './hashtags.js';
+import { SEO, seoDay, withSeo, altText } from './seo.js';
 
 // Programme tous les posts d'un fichier de calendrier (ex. posts/novembre-2026.json) sur le profil par défaut.
 //
@@ -97,6 +98,14 @@ for (const post of posts) {
   // 5 hashtags au plus par légende (limite d'Instagram, voir src/hashtags.js)
   post.content = limitHashtags(post.content);
   if (post.tiktok?.content) post.tiktok.content = limitHashtags(post.tiktok.content);
+  // Référencement (seo/seo-posts.json) : mots-clés après l'accroche, hashtags ciblés, texte alternatif
+  const seo = SEO[seoDay(post.date)];
+  if (seo) {
+    const [kw, tags] = seo;
+    post.content = withSeo(post.content, kw, tags);
+    if (post.tiktok?.content) post.tiktok.content = withSeo(post.tiktok.content, kw, tags);
+    if (post.google?.content && !post.google.content.startsWith(kw)) post.google.content = kw + '\n\n' + post.google.content;
+  }
   const label = `${post.date} — ${post.theme ?? post.content.split('\n')[0].slice(0, 60)}`;
 
   if (!storiesOnly && !googleOnly && !tiktokOnly) {
@@ -129,7 +138,7 @@ for (const post of posts) {
       scheduledFor: post.date,
       timezone: 'Europe/Paris',
     };
-    if (media.length) body.mediaItems = media.map((url) => ({ type: mediaType(url), url }));
+    if (media.length) body.mediaItems = media.map((url, i) => ({ type: mediaType(url), url, ...(seo && mediaType(url) === 'image' ? { altText: altText(seo[2], seo[0], i, media.length) } : {}) }));
 
     const where = targets.map((acc) => acc.platform).join(' + ');
     const note = media.length ? '' : ' (pas de visuel → sans Instagram)';

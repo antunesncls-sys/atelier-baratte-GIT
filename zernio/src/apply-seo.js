@@ -1,21 +1,11 @@
-import { readFile } from 'node:fs/promises';
 import { zernio } from './zernio-client.js';
+import { SEO, seoDay, withSeo, altText } from './seo.js';
 
 // Référencement des posts déjà programmés : ligne de mots-clés après l'accroche, 5 hashtags ciblés,
 // texte alternatif sur chaque image Instagram / Facebook. Données : seo/seo-posts.json
 // ({ "AAAA-MM-JJ": [ligne de mots-clés, hashtags, sujet pour le texte alternatif] }).
 // Usage : node src/apply-seo.js [--apply]   (sans --apply : essai à blanc)
 const apply = process.argv.includes('--apply');
-const SEO = JSON.parse(await readFile(new URL('../seo/seo-posts.json', import.meta.url), 'utf8'));
-
-const withSeo = (text, kw, tags) => {
-  if (!text) return text;
-  let blocks = text.split('\n\n').filter((b) => b !== kw);
-  blocks = blocks.map((b) => (/^#/.test(b.trim()) ? tags : b));
-  if (!blocks.some((b) => b === tags)) blocks.push(tags);
-  blocks.splice(1, 0, kw);                    // juste après l'accroche
-  return blocks.join('\n\n');
-};
 
 const all = [];
 for (let page = 1; page <= 3; page++) {
@@ -25,7 +15,7 @@ for (let page = 1; page <= 3; page++) {
 }
 let n = 0, shown = 0;
 for (const post of all) {
-  const day = new Date(post.scheduledFor).toLocaleDateString('sv-SE', { timeZone: 'Europe/Paris' });
+  const day = seoDay(post.scheduledFor);
   const seo = SEO[day];
   const kinds = post.platforms.map((x) => x.platform);
   if (!seo || !post.content || kinds.includes('googlebusiness')) continue;   // stories sans texte, Google sans hashtags
@@ -38,7 +28,7 @@ for (const post of all) {
   }));
   const images = (post.mediaItems ?? []);
   const mediaItems = kinds.includes('instagram')
-    ? images.map((m, i) => ({ type: m.type, url: m.url, altText: `Carrousel Construisez, ${topic} (image ${i + 1} sur ${images.length}) : ${kw}` }))
+    ? images.map((m, i) => ({ type: m.type, url: m.url, altText: altText(topic, kw, i, images.length) }))
     : undefined;
   n++;
   if (!apply) {
