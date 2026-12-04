@@ -1,0 +1,25 @@
+{
+ "label": "COULISSES",
+ "kicker": "LE DEVIS",
+ "title": "Un devis en 24 h. [[Mais avec quoi ?]]",
+ "sub": "Ce qu'il nous faut pour chiffrer votre dossier.",
+ "steps": [
+  {
+   "title": "La réponse dépend de votre cas",
+   "text": [
+    "Quelles informations sur le terrain ?",
+    "",
+    "Quelles photos envoyer ?",
+    "",
+    "Quel niveau de détail pour le projet ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
+  }
+ ],
+ "end": "Votre projet commence par une question.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « DEVIS » en DM pour la réponse"
+}

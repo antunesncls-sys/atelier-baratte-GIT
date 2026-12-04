@@ -1,0 +1,25 @@
+{
+ "label": "VOS QUESTIONS",
+ "kicker": "SERVITUDE",
+ "title": "« Il y a une servitude sur mon terrain. » [[Et donc ?]]",
+ "sub": "Un mot dans l'acte de vente, des conséquences sur le projet.",
+ "steps": [
+  {
+   "title": "La réponse dépend de votre cas",
+   "text": [
+    "De quelle servitude s'agit-il ?",
+    "",
+    "Où passe-t-elle exactement ?",
+    "",
+    "Empêche-t-elle votre projet ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
+  }
+ ],
+ "end": "Vous vous posez la même question ?",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « SERVITUDE » en DM pour la réponse"
+}

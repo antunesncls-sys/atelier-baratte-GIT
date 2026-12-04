@@ -1,0 +1,25 @@
+{
+ "label": "VRAI OU FAUX",
+ "kicker": "LE DÉPÔT",
+ "title": "Dossier déposé. [[Mais pas encore le droit de construire.]]",
+ "sub": "« On peut commencer les travaux dès le dépôt. » Vrai ou faux ?",
+ "steps": [
+  {
+   "title": "La réponse dépend de votre cas",
+   "text": [
+    "Avez-vous reçu la décision ?",
+    "",
+    "Le panneau est-il affiché sur le terrain ?",
+    "",
+    "Le délai de recours est-il passé ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
+  }
+ ],
+ "end": "Vrai ? Faux ? Ça dépend de votre cas.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « DÉPÔT » en DM pour la réponse"
+}

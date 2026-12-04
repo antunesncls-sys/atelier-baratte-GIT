@@ -1,0 +1,25 @@
+{
+ "label": "VOS QUESTIONS",
+ "kicker": "LE VOISIN",
+ "title": "Le voisin a eu son permis. [[Mais pas vous ?]]",
+ "sub": "« Refusé, alors que mon voisin a le même projet. »",
+ "steps": [
+  {
+   "title": "La réponse dépend de votre cas",
+   "text": [
+    "Le PLU a-t-il changé entre les deux dossiers ?",
+    "",
+    "Les deux terrains sont-ils dans la même zone ?",
+    "",
+    "Les deux projets sont-ils vraiment identiques ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
+  }
+ ],
+ "end": "Vous vous posez la même question ?",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « VOISIN » en DM pour la réponse"
+}

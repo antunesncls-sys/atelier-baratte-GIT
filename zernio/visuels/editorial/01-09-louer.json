@@ -1,0 +1,25 @@
+{
+ "label": "VOS QUESTIONS",
+ "kicker": "LOUER SON SOUS-SOL",
+ "title": "« Je peux louer mon sous-sol ? » [[Mais est-il décent ?]]",
+ "sub": "Une pièce en plus ne fait pas forcément un logement.",
+ "steps": [
+  {
+   "title": "La réponse dépend de votre cas",
+   "text": [
+    "Quelle hauteur sous plafond ?",
+    "",
+    "Quelle lumière naturelle ?",
+    "",
+    "Faut-il une autorisation pour créer un logement ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
+  }
+ ],
+ "end": "Vous vous posez la même question ?",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « LOUER » en DM pour la réponse"
+}

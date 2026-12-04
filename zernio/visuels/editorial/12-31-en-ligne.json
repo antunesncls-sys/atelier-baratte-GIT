@@ -1,0 +1,25 @@
+{
+ "label": "CONSEIL",
+ "kicker": "DÉPÔT EN LIGNE",
+ "title": "Déposer son dossier en ligne. [[Mais sur quel site ?]]",
+ "sub": "Les mairies reçoivent les dossiers par internet.",
+ "steps": [
+  {
+   "title": "La réponse dépend de votre cas",
+   "text": [
+    "Votre commune a-t-elle son propre guichet en ligne ?",
+    "",
+    "Sous quel format envoyer les plans ?",
+    "",
+    "Comment suivre l'instruction ensuite ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
+  }
+ ],
+ "end": "Chaque projet a sa réponse.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « EN LIGNE » en DM pour la réponse"
+}

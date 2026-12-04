@@ -1,0 +1,25 @@
+{
+ "label": "VRAI OU FAUX",
+ "kicker": "MEZZANINE",
+ "title": "« Une mezzanine, ça ne se déclare pas. » [[Vrai ou faux ?]]",
+ "sub": "Des mètres carrés en plus, sans toucher aux murs.",
+ "steps": [
+  {
+   "title": "La réponse dépend de votre cas",
+   "text": [
+    "Crée-t-elle de la surface de plancher ?",
+    "",
+    "Touchez-vous à l'extérieur, une fenêtre de toit par exemple ?",
+    "",
+    "Quelle surface aura la maison après les travaux ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
+  }
+ ],
+ "end": "Vrai ? Faux ? Ça dépend de votre cas.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « MEZZANINE » en DM pour la réponse"
+}

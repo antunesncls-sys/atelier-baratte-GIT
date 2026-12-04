@@ -1,0 +1,25 @@
+{
+ "label": "VOS QUESTIONS",
+ "kicker": "CLÔTURE",
+ "title": "« Je change ma clôture, je dois demander ? » [[Donc ça dépend.]]",
+ "sub": "Une question qu'on entend chaque semaine.",
+ "steps": [
+  {
+   "title": "La réponse dépend de votre cas",
+   "text": [
+    "Votre commune impose-t-elle une déclaration pour les clôtures ?",
+    "",
+    "Quelle hauteur et quels matériaux prévoit le PLU ?",
+    "",
+    "Êtes-vous près d'un monument historique ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
+  }
+ ],
+ "end": "Vous vous posez la même question ?",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « CLÔTURE » en DM pour la réponse"
+}

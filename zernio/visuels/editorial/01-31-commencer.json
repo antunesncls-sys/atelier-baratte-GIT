@@ -1,0 +1,25 @@
+{
+ "label": "COULISSES",
+ "kicker": "ON COMMENCE ?",
+ "title": "Votre projet attend depuis des années. [[Donc on commence quand ?]]",
+ "sub": "Janvier se termine. Le printemps se prépare maintenant.",
+ "steps": [
+  {
+   "title": "La réponse dépend de votre cas",
+   "text": [
+    "Quel délai d'instruction pour votre dossier ?",
+    "",
+    "Quand faut-il déposer pour un chantier au printemps ?",
+    "",
+    "Par quoi commencer cette semaine ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
+  }
+ ],
+ "end": "Votre projet commence par une question.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « COMMENCER » en DM pour la réponse"
+}

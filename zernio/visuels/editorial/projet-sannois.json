@@ -1,0 +1,54 @@
+{
+ "label": "PROJET",
+ "kicker": "PROJET · SANNOIS (95)",
+ "title": "Même maison. [[Mais une autre façade.]]",
+ "sub": "Un garage accolé, un étage de plus. Et une déclaration préalable.",
+ "steps": [
+  {
+   "title": "Avant / après, côté rue",
+   "imgs": [
+    {
+     "src": "brand/photos/projets/sannois-rue-avant.webp",
+     "label": "AVANT",
+     "fit": "cover"
+    },
+    {
+     "src": "brand/photos/projets/sannois-rue-apres.webp",
+     "label": "APRÈS · IMAGE DU PROJET",
+     "after": true,
+     "fit": "cover"
+    }
+   ]
+  },
+  {
+   "title": "Le projet",
+   "imgs": [
+    {
+     "src": "brand/photos/projets/sannois-3d-facade.webp",
+     "label": "FAÇADE · IMAGE DU PROJET"
+    },
+    {
+     "src": "brand/photos/projets/sannois-3d-garage.webp",
+     "label": "GARAGE · IMAGE DU PROJET",
+     "after": true
+    }
+   ]
+  },
+  {
+   "title": "La question",
+   "text": [
+    "Un étage de plus et un garage, sur le même terrain.",
+    "",
+    "Mais jusqu'où monter, et à quelle distance des voisins ?",
+    "",
+    "Comment on a monté le dossier ? On vous l'explique en DM."
+   ]
+  }
+ ],
+ "end": "Votre maison aussi peut changer d'allure.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « FAÇADE » en DM pour savoir comment"
+}

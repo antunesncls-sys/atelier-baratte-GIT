@@ -1,0 +1,48 @@
+{
+ "label": "PROJET",
+ "kicker": "PROJET · FOND DE PARCELLE",
+ "title": "Une maison au fond du jardin. [[Mais pas n'importe comment.]]",
+ "sub": "Une deuxième maison derrière l'existante.",
+ "steps": [
+  {
+   "title": "Avant / après, côté rue",
+   "imgs": [
+    {
+     "src": "brand/photos/projets/fond-parcelle-avant.webp",
+     "label": "AVANT",
+     "fit": "cover"
+    },
+    {
+     "src": "brand/photos/projets/fond-parcelle-projet.webp",
+     "label": "APRÈS · IMAGE DU PROJET",
+     "after": true,
+     "fit": "cover"
+    }
+   ]
+  },
+  {
+   "title": "Les questions",
+   "text": [
+    "Par où passer pour rejoindre la rue ?",
+    "",
+    "À quelle distance des limites et de la maison existante ?",
+    "",
+    "Comment amener l'eau et l'électricité au fond ?"
+   ]
+  },
+  {
+   "title": "Le résultat",
+   "text": [
+    "Une maison neuve au fond, un nouveau portail sur la rue.",
+    "",
+    "Comment on a monté le dossier ? On vous l'explique en DM."
+   ]
+  }
+ ],
+ "end": "Un grand jardin ? Il cache peut-être un terrain.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « FOND » en DM pour savoir comment"
+}

@@ -1,0 +1,25 @@
+{
+ "label": "CONSEIL",
+ "kicker": "LE BON CERFA",
+ "title": "Permis ou déclaration ? [[Mais quel formulaire ?]]",
+ "sub": "Il en existe plusieurs. Un seul est le bon.",
+ "steps": [
+  {
+   "title": "La réponse dépend de votre cas",
+   "text": [
+    "Votre projet est-il une maison individuelle ?",
+    "",
+    "Quelle surface allez-vous créer ?",
+    "",
+    "Faut-il aussi démolir ou aménager ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
+  }
+ ],
+ "end": "Chaque projet a sa réponse.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « CERFA » en DM pour la réponse"
+}

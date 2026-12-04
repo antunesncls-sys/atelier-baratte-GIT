@@ -1,0 +1,25 @@
+{
+ "label": "VRAI OU FAUX",
+ "kicker": "SANS PLU",
+ "title": "Pas de PLU dans votre commune ? [[Mais des règles quand même.]]",
+ "sub": "« Sans PLU, on construit ce qu'on veut. » Vrai ou faux ?",
+ "steps": [
+  {
+   "title": "La réponse dépend de votre cas",
+   "text": [
+    "Quel document s'applique dans votre commune ?",
+    "",
+    "Votre terrain est-il dans les parties déjà construites ?",
+    "",
+    "Qui donne l'avis sur votre dossier ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
+  }
+ ],
+ "end": "Vrai ? Faux ? Ça dépend de votre cas.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « RÈGLES » en DM pour la réponse"
+}

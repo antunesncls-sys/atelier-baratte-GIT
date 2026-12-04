@@ -1,0 +1,25 @@
+{
+ "label": "CONSEIL",
+ "kicker": "REFAIRE SA TOITURE",
+ "title": "Refaire sa toiture. [[Mais avec quelles tuiles ?]]",
+ "sub": "Même forme, autre matériau : la mairie regarde.",
+ "steps": [
+  {
+   "title": "La réponse dépend de votre cas",
+   "text": [
+    "Changez-vous de matériau ou de couleur ?",
+    "",
+    "Votre PLU impose-t-il un type de tuile ?",
+    "",
+    "Êtes-vous près d'un monument historique ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
+  }
+ ],
+ "end": "Chaque projet a sa réponse.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « TOITURE » en DM pour la réponse"
+}

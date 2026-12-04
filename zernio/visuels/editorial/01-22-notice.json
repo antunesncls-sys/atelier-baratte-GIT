@@ -1,0 +1,25 @@
+{
+ "label": "CHECKLIST",
+ "kicker": "LA NOTICE",
+ "title": "Une page de texte. [[Mais elle défend tout le projet.]]",
+ "sub": "La notice descriptive, la pièce qu'on bâcle souvent.",
+ "steps": [
+  {
+   "title": "La réponse dépend de votre cas",
+   "text": [
+    "Que doit-elle décrire du terrain ?",
+    "",
+    "Comment justifier les matériaux et les couleurs ?",
+    "",
+    "Que lit l'instructeur en premier ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
+  }
+ ],
+ "end": "Enregistrez ce post avant de vous lancer.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « NOTICE » en DM pour la réponse"
+}

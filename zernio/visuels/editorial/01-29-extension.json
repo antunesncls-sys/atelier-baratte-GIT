@@ -1,0 +1,29 @@
+{
+ "label": "CHECKLIST",
+ "kicker": "EXTENSION",
+ "title": "Agrandir votre maison ? [[Mais 5 règles décident.]]",
+ "sub": "Les règles du PLU qu'on regarde avant tout.",
+ "steps": [
+  {
+   "title": "Avant d'agrandir",
+   "text": [
+    "Quelle emprise au sol reste-t-il ?",
+    "",
+    "Quelle distance aux limites ?",
+    "",
+    "Quelle hauteur maximale ?",
+    "",
+    "Quel aspect extérieur imposé ?",
+    "",
+    "Combien d'espaces verts garder ?"
+   ],
+   "quote": "La réponse dépend de votre cas. On vous la donne en message."
+  }
+ ],
+ "end": "Enregistrez ce post avant de vous lancer.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « EXTENSION » en DM pour la réponse"
+}

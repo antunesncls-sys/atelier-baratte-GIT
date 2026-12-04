@@ -1,0 +1,25 @@
+{
+ "label": "CONSEIL",
+ "kicker": "ABATTRE UN ARBRE",
+ "title": "Un arbre gêne votre projet ? [[Mais il est peut-être protégé.]]",
+ "sub": "Avant la tronçonneuse, une vérification.",
+ "steps": [
+  {
+   "title": "La réponse dépend de votre cas",
+   "text": [
+    "Le PLU protège-t-il cet arbre ?",
+    "",
+    "Êtes-vous dans un espace boisé classé ?",
+    "",
+    "Faut-il replanter après ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
+  }
+ ],
+ "end": "Chaque projet a sa réponse.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « ARBRE » en DM pour la réponse"
+}

@@ -1,0 +1,25 @@
+{
+ "label": "VRAI OU FAUX",
+ "kicker": "REFUS",
+ "title": "Conforme au PLU. [[Mais refusé quand même ?]]",
+ "sub": "« Un projet conforme ne peut pas être refusé. » Vrai ou faux ?",
+ "steps": [
+  {
+   "title": "La réponse dépend de votre cas",
+   "text": [
+    "Le dossier était-il complet ?",
+    "",
+    "Un service extérieur a-t-il donné un avis ?",
+    "",
+    "Le projet s'insère-t-il dans son environnement ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
+  }
+ ],
+ "end": "Vrai ? Faux ? Ça dépend de votre cas.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « REFUS » en DM pour la réponse"
+}

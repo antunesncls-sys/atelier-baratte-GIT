@@ -1,0 +1,25 @@
+{
+ "label": "COULISSES",
+ "kicker": "LE RELEVÉ",
+ "title": "Avant de dessiner, on mesure. [[Donc on vient sur place.]]",
+ "sub": "Le relevé, la base de tout le dossier.",
+ "steps": [
+  {
+   "title": "La réponse dépend de votre cas",
+   "text": [
+    "Que mesure-t-on sur place ?",
+    "",
+    "Combien de temps dure la visite ?",
+    "",
+    "Que préparer de votre côté ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
+  }
+ ],
+ "end": "Votre projet commence par une question.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « RELEVÉ » en DM pour la réponse"
+}

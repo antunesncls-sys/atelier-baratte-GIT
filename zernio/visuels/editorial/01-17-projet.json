@@ -1,0 +1,25 @@
+{
+ "label": "COULISSES",
+ "kicker": "CONSTRUISEZ",
+ "title": "Plus de 300 projets depuis 2018. [[Mais un seul compte : le vôtre.]]",
+ "sub": "Chaque terrain, chaque PLU, chaque projet est différent.",
+ "steps": [
+  {
+   "title": "La réponse dépend de votre cas",
+   "text": [
+    "Quel est votre projet ?",
+    "",
+    "Où se trouve votre terrain ?",
+    "",
+    "Quand voulez-vous commencer ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
+  }
+ ],
+ "end": "Votre projet commence par une question.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « PROJET » en DM pour la réponse"
+}

@@ -1,0 +1,25 @@
+{
+ "label": "CONSEIL",
+ "kicker": "STATIONNEMENT",
+ "title": "Un logement de plus. [[Donc une place de plus ?]]",
+ "sub": "Les places imposées par le PLU, souvent oubliées.",
+ "steps": [
+  {
+   "title": "La réponse dépend de votre cas",
+   "text": [
+    "Combien de places votre PLU demande-t-il ?",
+    "",
+    "Où les placer sur le terrain ?",
+    "",
+    "Votre projet crée-t-il un logement ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
+  }
+ ],
+ "end": "Chaque projet a sa réponse.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « PLACES » en DM pour la réponse"
+}

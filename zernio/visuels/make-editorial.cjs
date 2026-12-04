@@ -4,6 +4,7 @@
 // Le JSON : { "kicker": "AVANT DE DÉPOSER", "title": "…", "sub": "…",
 //   "steps": [ { "title": "…", "text": ["ligne", "ligne", "", "ligne"], "quote": "…",   // "" = saut de paragraphe
 //                "imgs": [ { "src": "brand/photos/projets/x.jpg", "label": "EXISTANT" }, { …, "after": true } ], "cols": 1 } ],
+//                (« "fit": "cover" » sur une image : photo recadrée sur toute la largeur, sans bandes blanches)
 //   "end": "…", "meta": ["Île-de-France.", "construisez.fr"], "cta": "Écrivez « DOSSIER » en commentaire" }
 //
 // Écrit :
@@ -67,7 +68,7 @@ ${d.steps.map((s, k) => `<section class="slide ed" id="e${k + 2}">
   <h1>${nb(s.title)}</h1>
   <div class="rule"></div>
   ${s.text ? paras(s.text) : ''}
-  ${s.imgs ? `<div class="figs" style="grid-template-columns:repeat(${s.cols ?? 1},1fr)">${s.imgs.map((i) => `<figure><img src="${i.src}" alt=""><figcaption>${i.after ? '<b>' + i.label + '</b>' : i.label}</figcaption></figure>`).join('')}</div>` : ''}
+  ${s.imgs ? `<div class="figs" style="grid-template-columns:repeat(${s.cols ?? 1},1fr)">${s.imgs.map((i) => `<figure><img src="${i.src}" alt=""${i.fit === 'cover' ? ' style="height:480px;object-fit:cover"' : ''}><figcaption>${i.after ? '<b>' + i.label + '</b>' : i.label}</figcaption></figure>`).join('')}</div>` : ''}
   ${s.quote ? `<blockquote>${nb(s.quote)}</blockquote>` : ''}</div>
 </section>`).join('\n')}
 <section class="slide ed" id="e${total}">
@@ -105,6 +106,6 @@ ${d.steps.map((s, k) => `<section class="slide ed" id="e${k + 2}">
     fs.rmSync(full);
   }
   await browser.close();
-  fs.rmSync(page);
+  if (!process.env.GARDER_HTML) fs.rmSync(page);   // GARDER_HTML=1 : pour node visuels/check-overflow.cjs
   console.log(`${total} images dans visuels/${name}/ et visuels/${name}/tiktok/`);
 })();

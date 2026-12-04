@@ -1,0 +1,25 @@
+{
+ "label": "CONSEIL",
+ "kicker": "POÊLE À BOIS",
+ "title": "Un poêle cet hiver. [[Donc un conduit sur le toit ?]]",
+ "sub": "Ce qui sort du toit change l'aspect de la maison.",
+ "steps": [
+  {
+   "title": "La réponse dépend de votre cas",
+   "text": [
+    "Le conduit modifie-t-il l'aspect extérieur ?",
+    "",
+    "La maison est-elle en secteur protégé ?",
+    "",
+    "Êtes-vous en copropriété ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
+  }
+ ],
+ "end": "Chaque projet a sa réponse.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « POÊLE » en DM pour la réponse"
+}

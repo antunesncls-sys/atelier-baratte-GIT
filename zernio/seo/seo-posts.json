@@ -1,21 +1,297 @@
 {
- "2026-12-04": ["Surélévation de maison en Île-de-France : permis de construire ou déclaration préalable ?", "#surelevation #agrandirmaison #permisdeconstruire #valdemarne #iledefrance", "surélévation de maison"],
- "2026-12-05": ["Fenêtre, balcon ou terrasse près de la limite de propriété : que dit le Code civil ?", "#voisinage #fenetre #permisdeconstruire #extensionmaison #iledefrance", "fenêtres et vues sur le voisin"],
- "2026-12-06": ["Permis de démolir en Île-de-France : obligatoire ou pas pour votre annexe ?", "#permisdedemolir #demolition #permisdeconstruire #renovationmaison #iledefrance", "permis de démolir"],
- "2026-12-07": ["Surface de plancher et emprise au sol : comment la mairie calcule-t-elle vos m² ?", "#surfacedeplancher #empriseausol #permisdeconstruire #declarationprealable #iledefrance", "surface de plancher et emprise au sol"],
- "2026-12-08": ["Recours d'un voisin contre un permis de construire : combien de temps a-t-il ?", "#recours #voisinage #permisdeconstruire #urbanisme #iledefrance", "recours d'un voisin contre un permis"],
- "2026-12-09": ["Construire en zone inondable près de la Marne : qu'est-ce que le PPRI change ?", "#zoneinondable #ppri #permisdeconstruire #valdemarne #saintmaurdesfosses", "zone inondable et PPRI"],
- "2026-12-10": ["Insertion graphique d'un permis de construire (PCMI6, DP6) : comment la réussir ?", "#insertiongraphique #architecture #permisdeconstruire #declarationprealable #iledefrance", "insertion graphique d'un permis"],
- "2026-12-11": ["Isolation par l'extérieur (ITE) : faut-il une déclaration préalable ?", "#isolationexterieure #renovationenergetique #declarationprealable #permisdeconstruire #iledefrance", "isolation par l'extérieur"],
- "2026-12-12": ["Changer ses fenêtres ou ses volets : déclaration préalable ou pas ?", "#changementfenetre #menuiseries #declarationprealable #renovationmaison #iledefrance", "remplacement de fenêtres"],
- "2026-12-13": ["Diviser son terrain pour vendre un lot à bâtir : quelle autorisation demander ?", "#divisionparcellaire #terrainabatir #declarationprealable #permisdamenager #iledefrance", "division de terrain"],
- "2026-12-14": ["Diviser une maison en 5 logements avec une déclaration préalable, en Seine-et-Marne.", "#divisionmaison #investissementlocatif #declarationprealable #seineetmarne #courtry", "division d'une maison en 5 logements à Courtry"],
- "2026-12-15": ["Dossier de permis de construire d'une maison : quelles pièces PCMI fournir ?", "#dossierpermis #maisonneuve #permisdeconstruire #constructionmaison #iledefrance", "pièces du permis de construire"],
- "2026-12-16": ["Permis tacite : pas de réponse de la mairie, que faire ?", "#permistacite #mairie #permisdeconstruire #declarationprealable #iledefrance", "permis tacite"],
- "2026-12-17": ["Permis de construire accordé pour une maison neuve à Lisses, en Essonne.", "#maisonneuve #constructionmaison #permisdeconstruire #essonne #lisses", "permis de construire d'une maison neuve à Lisses"],
- "2026-12-18": ["Acheter un terrain avec un permis de construire : comment le transférer à son nom ?", "#terrainabatir #achatimmobilier #permisdeconstruire #transfertdepermis #iledefrance", "transfert de permis de construire"],
- "2026-12-20": ["Permis de construire obtenu : quand pouvez-vous commencer les travaux ?", "#debutdetravaux #constructionmaison #permisdeconstruire #recours #iledefrance", "début des travaux après un permis"],
- "2026-12-22": ["Durée de validité d'un permis de construire : combien de temps avez-vous ?", "#validitepermis #prorogation #permisdeconstruire #constructionmaison #iledefrance", "validité d'un permis de construire"],
- "2027-01-11": ["Diviser une maison en 2 logements à Servon (77) : le casse-tête du stationnement.", "#divisionmaison #stationnement #declarationprealable #seineetmarne #servon", "division d'une maison en 2 logements à Servon"],
- "2027-01-18": ["Régulariser une extension non déclarée à Vitry-sur-Seine (94).", "#regularisation #extensionmaison #declarationprealable #valdemarne #vitrysurseine", "régularisation d'une extension à Vitry-sur-Seine"]
+ "2026-12-04": [
+  "Surélévation de maison en Île-de-France : permis de construire ou déclaration préalable ?",
+  "#surelevation #agrandirmaison #permisdeconstruire #valdemarne #iledefrance",
+  "surélévation de maison"
+ ],
+ "2026-12-05": [
+  "Fenêtre, balcon ou terrasse près de la limite de propriété : que dit le Code civil ?",
+  "#voisinage #fenetre #permisdeconstruire #extensionmaison #iledefrance",
+  "fenêtres et vues sur le voisin"
+ ],
+ "2026-12-06": [
+  "Permis de démolir en Île-de-France : obligatoire ou pas pour votre annexe ?",
+  "#permisdedemolir #demolition #permisdeconstruire #renovationmaison #iledefrance",
+  "permis de démolir"
+ ],
+ "2026-12-07": [
+  "Surface de plancher et emprise au sol : comment la mairie calcule-t-elle vos m² ?",
+  "#surfacedeplancher #empriseausol #permisdeconstruire #declarationprealable #iledefrance",
+  "surface de plancher et emprise au sol"
+ ],
+ "2026-12-08": [
+  "Recours d'un voisin contre un permis de construire : combien de temps a-t-il ?",
+  "#recours #voisinage #permisdeconstruire #urbanisme #iledefrance",
+  "recours d'un voisin contre un permis"
+ ],
+ "2026-12-09": [
+  "Construire en zone inondable près de la Marne : qu'est-ce que le PPRI change ?",
+  "#zoneinondable #ppri #permisdeconstruire #valdemarne #saintmaurdesfosses",
+  "zone inondable et PPRI"
+ ],
+ "2026-12-10": [
+  "Insertion graphique d'un permis de construire (PCMI6, DP6) : comment la réussir ?",
+  "#insertiongraphique #architecture #permisdeconstruire #declarationprealable #iledefrance",
+  "insertion graphique d'un permis"
+ ],
+ "2026-12-11": [
+  "Isolation par l'extérieur (ITE) : faut-il une déclaration préalable ?",
+  "#isolationexterieure #renovationenergetique #declarationprealable #permisdeconstruire #iledefrance",
+  "isolation par l'extérieur"
+ ],
+ "2026-12-12": [
+  "Changer ses fenêtres ou ses volets : déclaration préalable ou pas ?",
+  "#changementfenetre #menuiseries #declarationprealable #renovationmaison #iledefrance",
+  "remplacement de fenêtres"
+ ],
+ "2026-12-13": [
+  "Diviser son terrain pour vendre un lot à bâtir : quelle autorisation demander ?",
+  "#divisionparcellaire #terrainabatir #declarationprealable #permisdamenager #iledefrance",
+  "division de terrain"
+ ],
+ "2026-12-14": [
+  "Diviser une maison en 5 logements avec une déclaration préalable, en Seine-et-Marne.",
+  "#divisionmaison #investissementlocatif #declarationprealable #seineetmarne #courtry",
+  "division d'une maison en 5 logements à Courtry"
+ ],
+ "2026-12-15": [
+  "Dossier de permis de construire d'une maison : quelles pièces PCMI fournir ?",
+  "#dossierpermis #maisonneuve #permisdeconstruire #constructionmaison #iledefrance",
+  "pièces du permis de construire"
+ ],
+ "2026-12-16": [
+  "Permis tacite : pas de réponse de la mairie, que faire ?",
+  "#permistacite #mairie #permisdeconstruire #declarationprealable #iledefrance",
+  "permis tacite"
+ ],
+ "2026-12-17": [
+  "Permis de construire accordé pour une maison neuve à Lisses, en Essonne.",
+  "#maisonneuve #constructionmaison #permisdeconstruire #essonne #lisses",
+  "permis de construire d'une maison neuve à Lisses"
+ ],
+ "2026-12-18": [
+  "Acheter un terrain avec un permis de construire : comment le transférer à son nom ?",
+  "#terrainabatir #achatimmobilier #permisdeconstruire #transfertdepermis #iledefrance",
+  "transfert de permis de construire"
+ ],
+ "2026-12-19": [
+  "Reconstruire une maison mitoyenne : quelles règles de hauteur et d'alignement ?",
+  "#maisonmitoyenne #maisondeville #permisdeconstruire #renovationmaison #iledefrance",
+  "une maison de ville reconstruite"
+ ],
+ "2026-12-20": [
+  "Permis de construire obtenu : quand pouvez-vous commencer les travaux ?",
+  "#debutdetravaux #constructionmaison #permisdeconstruire #recours #iledefrance",
+  "début des travaux après un permis"
+ ],
+ "2026-12-21": [
+  "Extension contemporaine sur une maison ancienne : que dit le PLU ?",
+  "#extensionmaison #maisonancienne #permisdeconstruire #architecture #iledefrance",
+  "une extension contemporaine"
+ ],
+ "2026-12-22": [
+  "Durée de validité d'un permis de construire : combien de temps avez-vous ?",
+  "#validitepermis #prorogation #permisdeconstruire #constructionmaison #iledefrance",
+  "validité d'un permis de construire"
+ ],
+ "2026-12-23": [
+  "Créer une mezzanine : faut-il une déclaration préalable ?",
+  "#mezzanine #surfacedeplancher #declarationprealable #renovationmaison #iledefrance",
+  "mezzanine et autorisation d'urbanisme"
+ ],
+ "2026-12-24": [
+  "Cabane ou abri de jardin : déclaration préalable ou rien du tout ?",
+  "#cabanedejardin #abridejardin #declarationprealable #jardin #valdemarne",
+  "cabane de jardin et déclaration préalable"
+ ],
+ "2026-12-25": [
+  "Projet de travaux en 2027 : permis de construire ou déclaration préalable ?",
+  "#projetmaison #permisdeconstruire #declarationprealable #travauxmaison #iledefrance",
+  "projet de travaux en famille"
+ ],
+ "2026-12-26": [
+  "Changer sa clôture ou son portail : faut-il une déclaration préalable ?",
+  "#cloture #portail #declarationprealable #plu #seineetmarne",
+  "clôture et déclaration préalable"
+ ],
+ "2026-12-27": [
+  "Plan cadastral : que vérifier avant un permis de construire ?",
+  "#cadastre #terrain #permisdeconstruire #urbanisme #valdoise",
+  "le cadastre avant un dossier"
+ ],
+ "2026-12-28": [
+  "Installer une pompe à chaleur : faut-il une déclaration préalable ?",
+  "#pompeachaleur #renovationenergetique #declarationprealable #voisinage #essonne",
+  "pompe à chaleur et urbanisme"
+ ],
+ "2026-12-29": [
+  "Conduit de poêle à bois en toiture : faut-il une déclaration préalable ?",
+  "#poeleabois #toiture #declarationprealable #chauffage #hautsdeseine",
+  "conduit de poêle et déclaration"
+ ],
+ "2026-12-30": [
+  "Construction sans permis de plus de 10 ans : peut-on vendre tranquille ?",
+  "#regularisation #ventemaison #permisdeconstruire #notaire #seinesaintdenis",
+  "la règle des 10 ans"
+ ],
+ "2026-12-31": [
+  "Déposer un permis de construire en ligne : sur quel site ?",
+  "#depotenligne #permisdeconstruire #declarationprealable #mairie #yvelines",
+  "dépôt en ligne des autorisations"
+ ],
+ "2027-01-01": [
+  "Projet de construction en 2027 : quelles questions avant de dessiner ?",
+  "#projetmaison #plu #permisdeconstruire #construiremamaison #iledefrance",
+  "les questions avant un projet"
+ ],
+ "2027-01-02": [
+  "Construire en limite de propriété : que dit le PLU ?",
+  "#limitedepropriete #voisinage #permisdeconstruire #plu #valdemarne",
+  "construire en limite de propriété"
+ ],
+ "2027-01-03": [
+  "Lire son PLU : quels articles regarder pour un projet ?",
+  "#plu #urbanisme #permisdeconstruire #reglementurbanisme #valdoise",
+  "lecture du PLU"
+ ],
+ "2027-01-04": [
+  "Ajouter un étage et un garage : déclaration préalable ou permis ?",
+  "#surelevation #extensionmaison #declarationprealable #valdoise #sannois",
+  "un étage et un garage à Sannois"
+ ],
+ "2027-01-05": [
+  "Plan de masse d'un permis de construire : que doit-il montrer ?",
+  "#plandemasse #pcmi2 #permisdeconstruire #dossierpermis #seineetmarne",
+  "le plan de masse"
+ ],
+ "2027-01-06": [
+  "Commune sans PLU : quelles règles pour construire ?",
+  "#plu #rnu #permisdeconstruire #urbanisme #seineetmarne",
+  "commune sans PLU"
+ ],
+ "2027-01-07": [
+  "Transformer sa maison dans une rue existante : quel permis de construire ?",
+  "#permisdeconstruire #renovationmaison #insertion #valdoise #eragny",
+  "une maison transformée à Éragny"
+ ],
+ "2027-01-08": [
+  "Déclaration préalable : quelles pièces fournir, de DP1 à DP8 ?",
+  "#declarationprealable #dossierurbanisme #piecesdossier #mairie #iledefrance",
+  "les pièces d'une déclaration préalable"
+ ],
+ "2027-01-09": [
+  "Louer un sous-sol aménagé : quelles règles et quelle autorisation ?",
+  "#sous-sol #logementdecent #investissementlocatif #declarationprealable #valdemarne",
+  "louer un sous-sol"
+ ],
+ "2027-01-10": [
+  "Relevé de maison avant un permis de construire : comment ça se passe ?",
+  "#releve #plans #permisdeconstruire #architecture #valdemarne",
+  "le relevé sur place"
+ ],
+ "2027-01-11": [
+  "Diviser une maison en 2 logements à Servon (77) : le casse-tête du stationnement.",
+  "#divisionmaison #stationnement #declarationprealable #seineetmarne #servon",
+  "division d'une maison en 2 logements à Servon"
+ ],
+ "2027-01-12": [
+  "Abattre un arbre dans son jardin : faut-il une autorisation ?",
+  "#abattagearbre #arbre #declarationprealable #plu #essonne",
+  "abattre un arbre"
+ ],
+ "2027-01-13": [
+  "Permis refusé alors que le projet respecte le PLU : est-ce possible ?",
+  "#permisrefuse #plu #permisdeconstruire #recours #hautsdeseine",
+  "le refus d'un projet conforme"
+ ],
+ "2027-01-14": [
+  "Construire une maison en fond de parcelle : quelles règles ?",
+  "#fonddeparcelle #divisionterrain #permisdeconstruire #maisonneuve #iledefrance",
+  "une maison en fond de parcelle"
+ ],
+ "2027-01-15": [
+  "Acheter une maison : quelles vérifications d'urbanisme avant de signer ?",
+  "#achatmaison #immobilier #regularisation #urbanisme #iledefrance",
+  "vérifications avant d'acheter"
+ ],
+ "2027-01-16": [
+  "Servitude sur un terrain : peut-on quand même construire ?",
+  "#servitude #terrain #permisdeconstruire #notaire #valdoise",
+  "servitude et projet de construction"
+ ],
+ "2027-01-17": [
+  "Permis de construire en Île-de-France : qui peut monter votre dossier ?",
+  "#permisdeconstruire #declarationprealable #urbanisme #construisez #iledefrance",
+  "Construisez depuis 2018"
+ ],
+ "2027-01-18": [
+  "Régulariser une extension non déclarée à Vitry-sur-Seine (94).",
+  "#regularisation #extensionmaison #declarationprealable #valdemarne #vitrysurseine",
+  "régularisation d'une extension à Vitry-sur-Seine"
+ ],
+ "2027-01-19": [
+  "Quel Cerfa choisir pour un permis de construire ou une déclaration préalable ?",
+  "#cerfa #permisdeconstruire #declarationprealable #formulaire #iledefrance",
+  "le choix du formulaire Cerfa"
+ ],
+ "2027-01-20": [
+  "Maison en bois ou chalet : faut-il un permis de construire ?",
+  "#maisonbois #chalet #permisdeconstruire #ossaturebois #seineetmarne",
+  "maison en bois et permis"
+ ],
+ "2027-01-21": [
+  "Construire un garage : déclaration préalable ou permis de construire ?",
+  "#garage #empriseausol #declarationprealable #permisdeconstruire #valdemarne",
+  "construire un garage"
+ ],
+ "2027-01-22": [
+  "Notice descriptive d'un permis de construire (PCMI4) : que doit-elle contenir ?",
+  "#noticedescriptive #pcmi4 #permisdeconstruire #dossierpermis #iledefrance",
+  "la notice descriptive"
+ ],
+ "2027-01-23": [
+  "Permis refusé alors que le voisin a obtenu le sien : pourquoi ?",
+  "#permisrefuse #voisin #permisdeconstruire #plu #seinesaintdenis",
+  "refus et projet du voisin"
+ ],
+ "2027-01-24": [
+  "Devis pour un permis de construire : que faut-il envoyer ?",
+  "#devis #permisdeconstruire #declarationprealable #construisez #iledefrance",
+  "le devis sous 24 h"
+ ],
+ "2027-01-25": [
+  "Refaire sa toiture : faut-il une déclaration préalable ?",
+  "#toiture #couverture #declarationprealable #renovation #valdoise",
+  "réfection de toiture"
+ ],
+ "2027-01-26": [
+  "Places de stationnement imposées par le PLU : combien pour un logement ?",
+  "#stationnement #plu #divisionmaison #permisdeconstruire #seineetmarne",
+  "places de stationnement du PLU"
+ ],
+ "2027-01-27": [
+  "Peut-on commencer les travaux dès le dépôt du permis ?",
+  "#permisdeconstruire #travaux #affichage #recours #essonne",
+  "commencer les travaux"
+ ],
+ "2027-01-28": [
+  "Architecte des Bâtiments de France : quand donne-t-il son avis sur un permis ?",
+  "#abf #monumenthistorique #permisdeconstruire #patrimoine #valdoise",
+  "l'avis de l'ABF"
+ ],
+ "2027-01-29": [
+  "Extension de maison : quelles règles du PLU vérifier ?",
+  "#extensionmaison #agrandissement #plu #declarationprealable #iledefrance",
+  "les règles d'une extension"
+ ],
+ "2027-01-30": [
+  "Construire une petite maison pour ses parents dans son jardin : est-ce possible ?",
+  "#maisonfamiliale #fonddeparcelle #permisdeconstruire #intergenerationnel #valdemarne",
+  "une maison pour ses parents"
+ ],
+ "2027-01-31": [
+  "Quand déposer son permis de construire pour des travaux au printemps ?",
+  "#permisdeconstruire #projetmaison #travaux #printemps #iledefrance",
+  "quand déposer son dossier"
+ ]
 }

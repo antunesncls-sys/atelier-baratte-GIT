@@ -1,0 +1,29 @@
+{
+ "label": "CHECKLIST",
+ "kicker": "AVANT D'ACHETER",
+ "title": "La maison vous plaît. [[Mais tout est-il déclaré ?]]",
+ "sub": "5 vérifications d'urbanisme avant de signer.",
+ "steps": [
+  {
+   "title": "Avant de signer",
+   "text": [
+    "L'extension a-t-elle été autorisée ?",
+    "",
+    "Les surfaces du dossier sont-elles les vraies ?",
+    "",
+    "Le garage est-il toujours un garage ?",
+    "",
+    "Quelle zone du PLU pour vos futurs travaux ?",
+    "",
+    "Y a-t-il une servitude sur le terrain ?"
+   ],
+   "quote": "La réponse dépend de votre cas. On vous la donne en message."
+  }
+ ],
+ "end": "Enregistrez ce post avant de vous lancer.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « ACHAT » en DM pour la réponse"
+}

@@ -1,0 +1,25 @@
+{
+ "label": "VOS QUESTIONS",
+ "kicker": "LIMITE DE PROPRIÉTÉ",
+ "title": "« Mon voisin construit en limite. [[Il a le droit ?]] »",
+ "sub": "La question qu'on reçoit le plus.",
+ "steps": [
+  {
+   "title": "La réponse dépend de votre cas",
+   "text": [
+    "Que dit le PLU de votre zone sur les limites ?",
+    "",
+    "Quelle hauteur fait la construction ?",
+    "",
+    "Y a-t-il des ouvertures vers chez vous ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
+  }
+ ],
+ "end": "Vous vous posez la même question ?",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « LIMITE » en DM pour la réponse"
+}

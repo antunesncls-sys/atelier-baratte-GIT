@@ -1,0 +1,25 @@
+{
+ "label": "CHECKLIST",
+ "kicker": "DÉCLARATION PRÉALABLE",
+ "title": "Huit pièces. [[Mais une seule manque, et tout s'arrête.]]",
+ "sub": "Les pièces d'une déclaration préalable, de DP1 à DP8.",
+ "steps": [
+  {
+   "title": "La réponse dépend de votre cas",
+   "text": [
+    "Lesquelles sont obligatoires pour votre projet ?",
+    "",
+    "Lesquelles la mairie refuse-t-elle le plus souvent ?",
+    "",
+    "Que se passe-t-il si une pièce manque ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
+  }
+ ],
+ "end": "Enregistrez ce post avant de vous lancer.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « DP » en DM pour la réponse"
+}

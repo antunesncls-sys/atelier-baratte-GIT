@@ -1,0 +1,54 @@
+{
+ "label": "PROJET",
+ "kicker": "PROJET · ÉRAGNY (95)",
+ "title": "Même terrain. [[Mais une tout autre maison.]]",
+ "sub": "Dans une rue déjà bâtie. Et un permis de construire.",
+ "steps": [
+  {
+   "title": "Avant / après, côté rue",
+   "imgs": [
+    {
+     "src": "brand/photos/projets/eragny-rue-avant.webp",
+     "label": "AVANT",
+     "fit": "cover"
+    },
+    {
+     "src": "brand/photos/projets/eragny-rue-apres.webp",
+     "label": "APRÈS · IMAGE DU PROJET",
+     "after": true,
+     "fit": "cover"
+    }
+   ]
+  },
+  {
+   "title": "Existant / projet",
+   "imgs": [
+    {
+     "src": "brand/photos/projets/eragny-3d-existant.webp",
+     "label": "EXISTANT"
+    },
+    {
+     "src": "brand/photos/projets/eragny-3d-projet.webp",
+     "label": "PROJET · IMAGE DU PROJET",
+     "after": true
+    }
+   ]
+  },
+  {
+   "title": "La question",
+   "text": [
+    "Une maison qui change de volume, au milieu de ses voisines.",
+    "",
+    "Mais comment la faire accepter dans une rue qui existe déjà ?",
+    "",
+    "Comment on a monté le dossier ? On vous l'explique en DM."
+   ]
+  }
+ ],
+ "end": "Une rue existe déjà. Votre projet doit s'y faire une place.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « MAISON » en DM pour savoir comment"
+}

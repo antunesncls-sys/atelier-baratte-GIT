@@ -1,0 +1,29 @@
+{
+ "label": "CHECKLIST",
+ "kicker": "BONNE ANNÉE",
+ "title": "Un projet en 2027 ? [[Mais d'abord, 5 questions.]]",
+ "sub": "À se poser avant le moindre plan.",
+ "steps": [
+  {
+   "title": "Avant de dessiner",
+   "text": [
+    "Que dit le PLU de votre zone ?",
+    "",
+    "Votre terrain est-il en secteur protégé ?",
+    "",
+    "Quelle surface allez-vous créer ?",
+    "",
+    "Permis ou déclaration préalable ?",
+    "",
+    "Quand voulez-vous commencer les travaux ?"
+   ],
+   "quote": "La réponse dépend de votre cas. On vous la donne en message."
+  }
+ ],
+ "end": "Enregistrez ce post avant de vous lancer.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « 2027 » en DM pour la réponse"
+}

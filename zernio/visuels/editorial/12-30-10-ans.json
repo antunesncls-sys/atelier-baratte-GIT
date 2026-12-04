@@ -1,0 +1,25 @@
+{
+ "label": "VRAI OU FAUX",
+ "kicker": "DIX ANS APRÈS",
+ "title": "« Construit il y a plus de 10 ans, donc tranquille. » [[Vrai ou faux ?]]",
+ "sub": "Une phrase qu'on entend souvent avant une vente.",
+ "steps": [
+  {
+   "title": "La réponse dépend de votre cas",
+   "text": [
+    "La construction avait-elle besoin d'une autorisation ?",
+    "",
+    "Votre cas fait-il partie des exceptions ?",
+    "",
+    "Que demandera le notaire à la vente ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
+  }
+ ],
+ "end": "Vrai ? Faux ? Ça dépend de votre cas.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « 10 ANS » en DM pour la réponse"
+}

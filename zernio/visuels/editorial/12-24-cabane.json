@@ -1,0 +1,25 @@
+{
+ "label": "CONSEIL",
+ "kicker": "CABANE DE JARDIN",
+ "title": "Une cabane pour les enfants à Noël. [[Mais faut-il la déclarer ?]]",
+ "sub": "Petite construction, vraie question.",
+ "steps": [
+  {
+   "title": "La réponse dépend de votre cas",
+   "text": [
+    "Quelle surface au sol fera-t-elle ?",
+    "",
+    "Quelle hauteur, et à quelle distance du voisin ?",
+    "",
+    "Votre terrain est-il dans un secteur protégé ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
+  }
+ ],
+ "end": "Chaque projet a sa réponse.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « CABANE » en DM pour la réponse"
+}

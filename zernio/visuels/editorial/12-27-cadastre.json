@@ -1,0 +1,25 @@
+{
+ "label": "COULISSES",
+ "kicker": "LE CADASTRE",
+ "title": "Avant le premier trait, on ouvre le cadastre. [[Donc on regarde quoi ?]]",
+ "sub": "La première étape de chaque dossier.",
+ "steps": [
+  {
+   "title": "La réponse dépend de votre cas",
+   "text": [
+    "Où passent vraiment les limites de votre terrain ?",
+    "",
+    "Quelle est sa surface exacte ?",
+    "",
+    "Y a-t-il une servitude qui change tout ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
+  }
+ ],
+ "end": "Votre projet commence par une question.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « CADASTRE » en DM pour la réponse"
+}

@@ -1,0 +1,25 @@
+{
+ "label": "CONSEIL",
+ "kicker": "MONUMENT HISTORIQUE",
+ "title": "Un monument près de chez vous ? [[Mais qui décide de votre projet ?]]",
+ "sub": "L'architecte des Bâtiments de France a son mot à dire.",
+ "steps": [
+  {
+   "title": "La réponse dépend de votre cas",
+   "text": [
+    "Votre terrain est-il dans les abords du monument ?",
+    "",
+    "L'avis de l'ABF est-il simple ou conforme ?",
+    "",
+    "Quels matériaux sont acceptés ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
+  }
+ ],
+ "end": "Chaque projet a sa réponse.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « ABF » en DM pour la réponse"
+}

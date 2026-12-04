@@ -1,0 +1,25 @@
+{
+ "label": "COULISSES",
+ "kicker": "LE PLU",
+ "title": "Votre PLU est long. [[Mais quelques articles décident.]]",
+ "sub": "Ce qu'on lit en premier, avant de dessiner.",
+ "steps": [
+  {
+   "title": "La réponse dépend de votre cas",
+   "text": [
+    "Dans quelle zone est votre terrain ?",
+    "",
+    "Quels articles s'appliquent à votre projet ?",
+    "",
+    "Y a-t-il une règle qui bloque tout ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
+  }
+ ],
+ "end": "Votre projet commence par une question.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « PLU » en DM pour la réponse"
+}
