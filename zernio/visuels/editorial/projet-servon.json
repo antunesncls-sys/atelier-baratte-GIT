@@ -1,0 +1,60 @@
+{
+ "label": "PROJET",
+ "kicker": "PROJET · SERVON (77)",
+ "title": "4 places de parking exigées. [[Mais pas la place sur le terrain.]]",
+ "sub": "Une maison, deux logements : la solution était à 80 mètres.",
+ "steps": [
+  {
+   "title": "Le projet",
+   "text": [
+    "Une maison de village réaménagée en 2 logements.",
+    "",
+    "Le garage est surélevé sous le même toit : 33,8 m² de surface en plus, 4 fenêtres de toit, et une entrée pour chaque logement."
+   ]
+  },
+  {
+   "title": "La façade, avant / après",
+   "imgs": [
+    {
+     "src": "brand/photos/projets/servon-facade-nord-existant.jpg",
+     "label": "EXISTANT"
+    },
+    {
+     "src": "brand/photos/projets/servon-facade-nord-projet.jpg",
+     "label": "PROJET",
+     "after": true
+    }
+   ],
+   "quote": "Tuile plate rouge, enduit blanc cassé, menuiseries ton bois."
+  },
+  {
+   "title": "Le parking, à 80 mètres",
+   "text": [
+    "Le PLU demande 4 places pour ces 2 logements.",
+    "",
+    "Elles sont créées sur une autre parcelle du même propriétaire, à environ 80 m.",
+    "",
+    "Donc le dossier contient une attestation d'affectation des places, et une servitude de stationnement est prévue entre les deux terrains."
+   ]
+  },
+  {
+   "title": "Côté rue",
+   "imgs": [
+    {
+     "src": "brand/photos/projets/servon-3d-projet-rue.jpg",
+     "label": "PROJET · IMAGE DU PROJET",
+     "after": true
+    }
+   ],
+   "text": [
+    "Deux demandes de pièces complémentaires de la mairie, deux réponses : chaque pièce compte."
+   ]
+  }
+ ],
+ "end": "Un PLU qui bloque ? On cherche la solution.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « PARKING » en DM"
+}
