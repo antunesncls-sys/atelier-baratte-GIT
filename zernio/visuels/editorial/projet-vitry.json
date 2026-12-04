@@ -2,7 +2,7 @@
  "label": "PROJET",
  "kicker": "PROJET · VITRY-SUR-SEINE (94)",
  "title": "Un auvent fermé sans autorisation. [[Donc on régularise.]]",
- "sub": "Une déclaration préalable pour remettre la maison en règle.",
+ "sub": "Une maison à remettre en règle. Et un dossier à monter.",
  "steps": [
   {
    "title": "Avant / après",
@@ -19,13 +19,13 @@
    ]
   },
   {
-   "title": "Ce que dit le dossier",
+   "title": "Le problème",
    "text": [
-    "L'ancien auvent, déjà couvert, est fermé : 4,7 m² au rez-de-chaussée.",
+    "Un auvent fermé et des caves aménagées, sans autorisation.",
     "",
-    "Les caves sont aménagées : 2,0 m² de plus, éclairés par deux nouvelles fenêtres.",
+    "6,7 m² jamais déclarés : 4,7 m² au rez-de-chaussée, 2,0 m² au sous-sol.",
     "",
-    "Au total, la maison passe de 139,7 à 146,4 m²."
+    "Mais à la vente ou lors d'un prêt, ça ressort toujours."
    ]
   },
   {
@@ -44,11 +44,11 @@
    "quote": "Isolation par l'extérieur ton pierre, soubassement vert, tuiles rouges."
   },
   {
-   "title": "Pourquoi régulariser",
+   "title": "Le résultat",
    "text": [
-    "Une vente, un prêt, un contrôle : une surface non déclarée finit toujours par ressortir.",
+    "Une déclaration préalable de régularisation, avec une façade refaite.",
     "",
-    "La demande est jugée selon les règles d'aujourd'hui. Donc on lit le PLU avant de déposer."
+    "Comment on a monté le dossier ? On vous l'explique en DM."
    ]
   }
  ],
@@ -57,5 +57,5 @@
   "Île-de-France.",
   "construisez.fr · devis sous 24 h"
  ],
- "cta": "Écrivez « RÉGUL » en DM"
+ "cta": "Écrivez « RÉGUL » en DM pour savoir comment"
 }
