@@ -163,3 +163,7 @@ Puis reconstruire la page Google : `python3 -I google-manuel/build.py <sha>` (vo
 ## Clé Zernio dans une session cloud Claude
 
 La clé est enregistrée comme « secret réseau » de l'environnement cloud (réglages de l'environnement, Network secrets, hôte zernio.com) : elle survit aux redémarrages du conteneur et n'est jamais écrite sur le disque. Le relais réseau l'ajoute aux requêtes vers zernio.com. Les scripts `npm run …` lancent Node avec `NODE_USE_ENV_PROXY=1` pour passer par ce relais ; `src/zernio-client.js` donne alors au SDK une valeur leurre. Hors session cloud, le fichier `.env` fonctionne comme avant.
+
+## URL temporaires
+
+Les images envoyées par `npm run upload` reçoivent une adresse `media.zernio.com/temp/…` qui expire au bout de quelques jours. Zernio garde sa propre copie dès qu'un post est programmé : programmer le jour même de l'envoi. Pour reprogrammer plus tard, retirer le fichier de `urls.json` et le renvoyer.
