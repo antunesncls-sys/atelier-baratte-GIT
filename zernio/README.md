@@ -52,10 +52,23 @@ Sans `--schedule` ni `--now`, le post est créé en brouillon dans Zernio.
 Instagram exige au moins une image ou une vidéo : passez son URL publique avec `--media`
 (option répétable pour un carrousel).
 
+### Horaires de publication
+
+`npm run schedule` place chaque post au créneau de son jour, quelle que soit l'heure écrite dans le JSON
+(sauf `"heureFixe": true` sur le post). Les créneaux sont dans `src/horaires.js` : un quart d'heure avant le pic
+d'abonnés Instagram en ligne (`analytics.getInstagramOnlineFollowers`, heures Meta en heure du Pacifique = +9 h pour Paris).
+Depuis le 4 décembre 2026 : lundi 19h45 ; mardi, mercredi, samedi, dimanche 20h45 ; jeudi 12h15 ; vendredi 17h45
+(le vendredi soir, beaucoup moins d'abonnés en ligne). Stories 5 minutes après.
+
+```bash
+npm run recaler                 # essai : ce qui bougerait si horaires.js change
+npm run recaler -- --apply      # recale les posts déjà programmés
+```
+
 ### Programmer un calendrier de posts
 
 Les posts prêts à l'emploi sont dans `posts/` (ex. `posts/calendrier-nov-dec-2026.json` : 13 posts,
-mardi et jeudi à 19h45). Chaque post a une date, un texte, une idée de visuel et une liste
+mardi et jeudi ; l'heure est fixée par `src/horaires.js`). Chaque post a une date, un texte, une idée de visuel et une liste
 `media` à remplir avec les URL publiques des images.
 
 ```bash

@@ -14,7 +14,8 @@
     "google": "NODE_USE_ENV_PROXY=1 node src/add-variants.js google",
     "tiktok": "NODE_USE_ENV_PROXY=1 node src/add-tiktok.js",
     "prepare-schedule": "NODE_USE_ENV_PROXY=1 node src/prepare-and-schedule.js",
-    "seo": "NODE_USE_ENV_PROXY=1 node src/apply-seo.js"
+    "seo": "NODE_USE_ENV_PROXY=1 node src/apply-seo.js",
+    "recaler": "NODE_USE_ENV_PROXY=1 node src/recaler-horaires.js"
   },
   "dependencies": {
     "@zernio/node": "^0.2.1374",

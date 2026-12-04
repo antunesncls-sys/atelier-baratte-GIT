@@ -2,6 +2,7 @@ import { readFile } from 'node:fs/promises';
 import { zernio, findProfile, DEFAULT_PROFILE } from './zernio-client.js';
 import { limitHashtags } from './hashtags.js';
 import { SEO, seoDay, withSeo, altText } from './seo.js';
+import { auCreneau } from './horaires.js';
 
 // Programme tous les posts d'un fichier de calendrier (ex. posts/novembre-2026.json) sur le profil par défaut.
 //
@@ -95,6 +96,8 @@ let stories = 0;
 let googlePosts = 0;
 let tiktokPosts = 0;
 for (const post of posts) {
+  // Heure : le créneau du jour (src/horaires.js), sauf si le post impose la sienne avec "heureFixe": true
+  if (!post.heureFixe) post.date = auCreneau(post.date);
   // 5 hashtags au plus par légende (limite d'Instagram, voir src/hashtags.js)
   post.content = limitHashtags(post.content);
   if (post.tiktok?.content) post.tiktok.content = limitHashtags(post.tiktok.content);
