@@ -1,0 +1,43 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,300;1,9..144,500&family=Inter+Tight:wght@400;600;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#888;display:flex;gap:40px;padding:40px}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;flex:none}
+/* 1. Magazine : photo plein cadre, titre serif blanc */
+.mag{background:#111 url('../brand/photos/projets/sannois-rendu-apres.webp') center/cover}
+.mag::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45) 0,rgba(0,0,0,0) 28%,rgba(0,0,0,0) 45%,rgba(0,0,0,.82) 100%)}
+.mag>*{position:absolute;z-index:1;color:#fff}
+.mag .top{left:72px;right:72px;top:64px;display:flex;justify-content:space-between;font:500 24px/1 'JetBrains Mono',monospace;letter-spacing:.18em}
+.mag h1{left:72px;right:90px;bottom:290px;font:300 112px/1.02 'Fraunces',serif;letter-spacing:-.02em}
+.mag h1 i{font-weight:500}
+.mag p{left:72px;right:90px;bottom:150px;font:400 34px/1.35 'Inter Tight',sans-serif;opacity:.9}
+.mag .tag{left:72px;bottom:72px;font:500 22px/1 'JetBrains Mono',monospace;letter-spacing:.16em;border:1.5px solid rgba(255,255,255,.7);padding:12px 18px;border-radius:30px}
+/* 2. Plan d'architecte */
+.plan{background:#17324f;color:#e9eef4;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:120px 120px,120px 120px,24px 24px,24px 24px}
+.plan>*{position:absolute}
+.plan .cart{right:64px;bottom:64px;width:420px;border:2px solid #e9eef4;font:400 20px/1.5 'JetBrains Mono',monospace}
+.plan .cart div{padding:10px 16px;border-top:1.5px solid rgba(233,238,244,.6)} .plan .cart div:first-child{border:0;font-weight:500;letter-spacing:.2em}
+.plan .lab{left:96px;top:96px;font:500 24px/1 'JetBrains Mono',monospace;letter-spacing:.2em;color:#9fc3e6}
+.plan h1{left:96px;right:110px;top:250px;font:600 104px/1.02 'Inter Tight',sans-serif;letter-spacing:-.03em}
+.plan h1 span{color:#9fc3e6}
+.plan .dim{left:96px;width:700px;top:640px;height:40px;border-left:2px solid #9fc3e6;border-right:2px solid #9fc3e6}
+.plan .dim::before{content:'';position:absolute;left:0;right:0;top:20px;border-top:2px solid #9fc3e6}
+.plan .dim b{position:absolute;left:50%;top:-34px;transform:translateX(-50%);font:500 24px 'JetBrains Mono',monospace;color:#9fc3e6;background:#17324f;padding:0 10px}
+.plan p{left:96px;right:520px;top:740px;font:400 34px/1.4 'Inter Tight',sans-serif;color:#cfdbe8}
+/* 3. Affiche suisse */
+.sw{background:#eceae4;color:#121212}
+.sw>*{position:absolute}
+.sw .n{left:80px;top:72px;font:800 30px/1 'Inter Tight',sans-serif;letter-spacing:.02em}
+.sw .b{right:80px;top:72px;font:600 26px/1 'Inter Tight',sans-serif;letter-spacing:.24em}
+.sw h1{left:76px;right:70px;top:210px;font:900 148px/.92 'Inter Tight',sans-serif;letter-spacing:-.055em}
+.sw h1 em{font-style:normal;color:#2f6f57}
+.sw .rule{left:80px;top:1010px;width:920px;border-top:4px solid #121212}
+.sw p{left:80px;right:300px;top:1045px;font:400 34px/1.35 'Inter Tight',sans-serif}
+.sw .go{right:80px;bottom:80px;font:800 30px/1 'Inter Tight',sans-serif}
+</style></head><body>
+<section class="s mag" id="mag"><div class="top"><span>CONSTRUISEZ</span><span>SANNOIS · 95</span></div><h1>Même maison.<br><i>Une autre façade.</i></h1><p>Une déclaration préalable a suffi pour changer l'aspect de toute la maison.</p><div class="tag">IMAGE DU PROJET</div></section>
+<section class="s plan" id="plan"><div class="lab">PERMIS TACITE · 01</div><h1>Pas de réponse de la mairie ?<br><span>Un papier existe.</span></h1><div class="dim"><b>2 MOIS</b></div><p>Le silence vaut souvent accord. Encore faut-il pouvoir le prouver.</p><div class="cart"><div>CONSTRUISEZ</div><div>Permis · déclarations · IDF</div><div>construisez.fr</div></div></section>
+<section class="s sw" id="sw"><div class="n">01 / 05</div><div class="b">CONSTRUISEZ</div><h1>Pas de réponse de la mairie&nbsp;? <em>Un papier existe.</em></h1><div class="rule"></div><p>Le silence vaut souvent accord. Encore faut-il pouvoir le prouver.</p><div class="go">Glissez →</div></section>
+</body></html>
