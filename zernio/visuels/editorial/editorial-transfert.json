@@ -1,6 +1,6 @@
 {
  "kicker": "TERRAIN AVEC PERMIS",
- "title": "Le terrain a déjà un permis. Mais il n'est pas à votre nom.",
+ "title": "Le terrain a déjà un permis. [[Mais il n'est pas à votre nom.]]",
  "sub": "Avant de tout redéposer, pensez au transfert.",
  "steps": [
   {

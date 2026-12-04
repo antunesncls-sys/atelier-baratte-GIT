@@ -27,6 +27,20 @@ for (const post of posts) {
     return urls[m];
   });
 }
+// Version TikTok déjà rendue en vertical (ex. carrousels éditoriaux) : noms de fichiers du sous-dossier tiktok/.
+if (posts.some((p) => p.tiktok?.media?.some((m) => !/^https?:/.test(m)))) {
+  const ttDir = path.join(dir, 'tiktok');
+  run(['upload', '--', ttDir]);
+  const ttUrls = JSON.parse(await readFile(path.join(ttDir, 'urls.json'), 'utf8'));
+  for (const post of posts) {
+    if (!post.tiktok?.media) continue;
+    post.tiktok.media = post.tiktok.media.map((m) => {
+      if (/^https?:/.test(m)) return m;
+      if (!ttUrls[m]) throw new Error(`${post.date} : ${m} absent de ${ttDir}/urls.json`);
+      return ttUrls[m];
+    });
+  }
+}
 await writeFile(file, JSON.stringify(posts, null, 2) + '\n');
 run(['stories', '--', file]);
 run(['google', '--', file]);

@@ -18,7 +18,8 @@ const cfgPath = path.resolve(process.argv[2]);
 const d = JSON.parse(fs.readFileSync(cfgPath, 'utf8'));
 const name = path.basename(cfgPath, '.json');
 const visuels = __dirname;
-const nb = (s) => s.replace(/ ([?!:;»])/g, '&nbsp;$1').replace(/« /g, '«&nbsp;');
+// [[mots]] dans un titre : passage en vert.
+const nb = (s) => s.replace(/ ([?!:;»])/g, '&nbsp;$1').replace(/« /g, '«&nbsp;').replace(/\[\[(.+?)\]\]/g, '<span class="g">$1</span>');
 const total = d.steps.length + 2;
 const head = (i) => `<div class="head"><span>ÉDUCATIF · ${i}/${total}</span><b><img src="brand/logo-mark.png" alt="">CONSTRUISEZ</b></div>`;
 const paras = (lines) => lines.join('\n').split('\n\n').map((p) => `<p>${nb(p).replace(/\n/g, '<br>')}</p>`).join('\n  ');
@@ -31,19 +32,21 @@ const html = `<!doctype html><html lang="fr"><head><meta charset="utf-8">
 .ed .head { position: absolute; left: 110px; right: 160px; top: 230px; display: flex; justify-content: space-between; align-items: center; font-family: 'IBM Plex Mono', monospace; font-size: 26px; letter-spacing: .22em; color: #8a8c92; }
 .ed .head b { font-family: 'Public Sans', sans-serif; font-weight: 700; color: #1c1d21; letter-spacing: .26em; display: flex; align-items: center; gap: 14px; }
 .ed .head img { width: 40px; height: 40px; }
-.ed .num { font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 48px; color: #3e6b5c; margin-bottom: 26px; }
+.ed .num { font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 56px; color: #3f8f22; margin-bottom: 26px; }
+/* Vert du logo Construisez (#61BE39) pour les formes ; une nuance plus foncée (#3F8F22) pour le texte, lisible sur fond clair. */
+.ed .g { color: #3f8f22; }
 .ed h1 { font-family: 'Newsreader', Georgia, serif; font-style: italic; font-weight: 500; font-size: 118px; line-height: 1.05; letter-spacing: -.015em; color: #1c1d21; }
 .ed h1.big { font-size: 126px; }
-.ed .rule { width: 70px; height: 2px; background: #3e6b5c; margin: 52px 0 46px; }
-.ed .kick + .rule { margin: 0 0 44px; background: #c9c6bf; }
+.ed .rule { width: 96px; height: 5px; background: #61be39; margin: 52px 0 46px; }
+.ed .kick + .rule { margin: 0 0 44px; }
 .ed p { font-family: 'Public Sans', sans-serif; font-size: 44px; line-height: 1.55; color: #4a4c52; }
 .ed p + p { margin-top: 34px; }
 .ed .sub { font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 50px; line-height: 1.3; color: #6b6d73; margin-top: 54px; }
-.ed blockquote { margin-top: 58px; padding-left: 44px; border-left: 2px solid #c9c6bf; font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 56px; line-height: 1.3; color: #5d5f65; }
+.ed blockquote { margin-top: 58px; padding-left: 44px; border-left: 5px solid #61be39; font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 56px; line-height: 1.3; color: #5d5f65; }
 .ed .kick { font-family: 'IBM Plex Mono', monospace; font-size: 28px; letter-spacing: .22em; color: #8a8c92; margin-bottom: 30px; }
 .ed .meta { font-family: 'Public Sans', sans-serif; font-size: 40px; line-height: 1.6; color: #6b6d73; margin-top: 50px; }
 .ed .body { display: flex; flex-direction: column; }
-.ed .cta { margin-top: 56px; align-self: flex-start; font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 40px; color: #f4f2ee; background: #3e6b5c; padding: 26px 42px; border-radius: 4px; }
+.ed .cta { margin-top: 56px; align-self: flex-start; font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 40px; color: #10130f; background: #61be39; padding: 26px 42px; border-radius: 4px; }
 </style></head><body>
 <section class="slide ed" id="e1">
   ${head(1)}
