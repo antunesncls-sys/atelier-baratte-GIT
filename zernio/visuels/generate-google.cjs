@@ -21,9 +21,9 @@ const html = (cover) => `<!doctype html><html lang="fr"><head><meta charset="utf
   body { padding: 0; background: var(--bg); }
   .g { width: 1200px; height: 900px; position: relative; overflow: hidden; background: var(--bg); display: flex; align-items: center; justify-content: center; }
   .g::before { content: ''; position: absolute; inset: 0; background: url('${cover}') center / cover; filter: blur(40px) brightness(.35); transform: scale(1.2); }
-  .card { position: relative; width: 656px; border-radius: 12px; overflow: hidden; box-shadow: 0 30px 80px rgba(0,0,0,.6); border: 2px solid var(--line); background: var(--bg); }
-  .crop { height: 731px; overflow: hidden; }
-  .crop img { display: block; width: 656px; }
+  .card { position: relative; width: 620px; border-radius: 12px; overflow: hidden; box-shadow: 0 30px 80px rgba(0,0,0,.6); border: 2px solid var(--line); background: var(--bg); }
+  .crop { overflow: hidden; }
+  .crop img { display: block; width: 620px; }   /* couverture entière : le titre des couvertures photo est en bas */
   .foot { height: 89px; display: flex; align-items: center; justify-content: space-between; padding: 0 55px; border-top: 2px solid var(--line);
     font-family: 'IBM Plex Mono', monospace; font-size: 16px; letter-spacing: .12em; color: var(--dim); }
   .brand { display: flex; align-items: center; gap: 11px; font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 17px; letter-spacing: .24em; color: var(--fg); }

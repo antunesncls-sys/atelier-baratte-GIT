@@ -21,5 +21,9 @@
   "Île-de-France.",
   "construisez.fr · devis sous 24 h"
  ],
- "cta": "Écrivez « TOITURE » en DM pour la réponse"
+ "cta": "Écrivez « TOITURE » en DM pour la réponse",
+ "photo": {
+  "src": "brand/photos/saint-prix-apres.webp",
+  "label": "UN PROJET CONSTRUISEZ · IMAGE DU PROJET"
+ }
 }

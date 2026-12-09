@@ -50,5 +50,9 @@
   "Île-de-France.",
   "construisez.fr · devis sous 24 h"
  ],
- "cta": "Écrivez « FAÇADE » en DM pour savoir comment"
+ "cta": "Écrivez « FAÇADE » en DM pour savoir comment",
+ "photo": {
+  "src": "brand/photos/projets/sannois-rendu-apres.webp",
+  "label": "IMAGE DU PROJET"
+ }
 }

@@ -20,5 +20,9 @@
   "Île-de-France.",
   "construisez.fr · devis sous 24 h"
  ],
- "cta": "Écrivez « TACITE » en DM pour la réponse"
+ "cta": "Écrivez « TACITE » en DM pour la réponse",
+ "photo": {
+  "src": "brand/photos/houilles-extension-dp.webp",
+  "label": "UN PROJET CONSTRUISEZ · IMAGE DU PROJET"
+ }
 }

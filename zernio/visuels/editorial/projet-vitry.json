@@ -57,5 +57,10 @@
   "Île-de-France.",
   "construisez.fr · devis sous 24 h"
  ],
- "cta": "Écrivez « RÉGUL » en DM pour savoir comment"
+ "cta": "Écrivez « RÉGUL » en DM pour savoir comment",
+ "photo": {
+  "src": "brand/photos/projets/vitry-3d-projet.jpg",
+  "label": "IMAGE DU PROJET",
+  "fit": "contain"
+ }
 }

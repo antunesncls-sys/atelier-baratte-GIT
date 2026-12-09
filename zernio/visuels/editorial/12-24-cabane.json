@@ -21,5 +21,10 @@
   "Île-de-France.",
   "construisez.fr · devis sous 24 h"
  ],
- "cta": "Écrivez « CABANE » en DM pour la réponse"
+ "cta": "Écrivez « CABANE » en DM pour la réponse",
+ "photo": {
+  "src": "brand/photos/projets/pontault-3d-jardin.webp",
+  "label": "UN PROJET CONSTRUISEZ · IMAGE DU PROJET",
+  "fit": "contain"
+ }
 }

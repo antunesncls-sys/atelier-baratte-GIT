@@ -25,5 +25,9 @@
   "Île-de-France.",
   "construisez.fr · devis sous 24 h"
  ],
- "cta": "Écrivez « 2027 » en DM pour la réponse"
+ "cta": "Écrivez « 2027 » en DM pour la réponse",
+ "photo": {
+  "src": "brand/photos/projets/projet-villa-blanche.webp",
+  "label": "UN PROJET CONSTRUISEZ · IMAGE DU PROJET"
+ }
 }

@@ -21,5 +21,9 @@
   "Île-de-France.",
   "construisez.fr · devis sous 24 h"
  ],
- "cta": "Écrivez « PLU » en DM pour la réponse"
+ "cta": "Écrivez « PLU » en DM pour la réponse",
+ "photo": {
+  "src": "brand/photos/projets/landon-rendu-3d.webp",
+  "label": "UN PROJET CONSTRUISEZ · IMAGE DU PROJET"
+ }
 }

@@ -4,6 +4,8 @@
 // Le JSON : { "kicker": "AVANT DE DÉPOSER", "title": "…", "sub": "…",
 //   "steps": [ { "title": "…", "text": ["ligne", "ligne", "", "ligne"], "quote": "…",   // "" = saut de paragraphe
 //                "imgs": [ { "src": "brand/photos/projets/x.jpg", "label": "EXISTANT" }, { …, "after": true } ], "cols": 1 } ],
+//                « "photo": { "src": "brand/photos/…", "label": "IMAGE DU PROJET", "fit": "contain" } » : couverture photo, sans sous-titre
+//                (« fit: contain » pour un plan ou une vue 3D sur fond blanc, montrés en entier)
 //                (« "fit": "cover" » sur une image : photo recadrée sur toute la largeur, sans bandes blanches)
 //   "end": "…", "meta": ["Île-de-France.", "construisez.fr"], "cta": "Écrivez « DOSSIER » en commentaire" }
 //
@@ -54,14 +56,35 @@ const html = `<!doctype html><html lang="fr"><head><meta charset="utf-8">
 .ed .figs img { width: 100%; max-height: 520px; object-fit: contain; background: #fff; border: 2px solid #1c1d21; }
 .ed .figs figcaption { font-family: 'IBM Plex Mono', monospace; font-size: 24px; letter-spacing: .16em; color: #6b6d73; }
 .ed .figs figcaption b { color: #3f8f22; font-weight: 500; }
+/* Couverture photo (« photo »: { "src", "label" }) : image en haut, accroche dessous, sans sous-titre. */
+.slide.ed.ph { padding: 0; justify-content: flex-start; }
+.ed.ph .pic { position: absolute; left: 0; right: 0; top: 0; height: 960px; background-size: cover; background-position: center; }
+.ed.ph .pic::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(16,19,15,.62) 0%, rgba(16,19,15,.38) 24%, rgba(16,19,15,0) 42%, rgba(16,19,15,0) 85%, rgba(16,19,15,.25) 100%); }
+.ed.ph .head { z-index: 2; color: rgba(255,255,255,.85); }
+.ed.ph .head b { color: #fff; }
+.ed.ph.ct .pic { top: 300px; height: 660px; }
+.ed.ph.ct .pic::after { background: none; }
+.slide.ed.ph.ct { background: #fff; }
+.ed.ph.ct .head { color: #8a8c92; }
+.ed.ph.ct .head b { color: #1c1d21; }
+.ed.ph .lab { position: absolute; left: 110px; top: 892px; z-index: 2; font-family: 'IBM Plex Mono', monospace; font-size: 22px; letter-spacing: .16em; color: #fff; background: rgba(16,19,15,.62); padding: 8px 14px; }
+.ed.ph .body { position: absolute; left: 110px; right: 160px; top: 1010px; }
+.ed.ph .kick + .rule { margin: 0 0 34px; }
+.ed.ph h1 { font-size: 92px; }
 .ed .cta { margin-top: 56px; align-self: flex-start; font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 40px; color: #10130f; background: #61be39; padding: 26px 42px; border-radius: 4px; }
 </style></head><body>
-<section class="slide ed" id="e1">
+${d.photo ? `<section class="slide ed ph${d.photo.fit === 'contain' ? ' ct' : ''}" id="e1">
+  <div class="pic" style="background-image:url('${d.photo.src}');background-position:${d.photo.pos ?? 'center'}${d.photo.fit === 'contain' ? ';background-size:contain;background-repeat:no-repeat;background-color:#fff' : ''}"></div>
+  ${head(1)}
+  <div class="lab">${d.photo.label ?? 'IMAGE DU PROJET'}</div>
+  <div class="body"><div class="kick">${d.kicker}</div><div class="rule"></div>
+  <h1>${nb(d.title)}</h1></div>
+</section>` : `<section class="slide ed" id="e1">
   ${head(1)}
   <div class="body"><div class="kick">${d.kicker}</div><div class="rule"></div>
   <h1 class="big">${nb(d.title)}</h1>
   ${d.sub ? `<div class="sub">${nb(d.sub)}</div>` : ''}</div>
-</section>
+</section>`}
 ${d.steps.map((s, k) => `<section class="slide ed" id="e${k + 2}">
   ${head(k + 2)}
   <div class="body"><div class="num">0${k + 1}</div>
@@ -91,6 +114,7 @@ ${d.steps.map((s, k) => `<section class="slide ed" id="e${k + 2}">
   await p.evaluate(() => document.fonts.ready);
   // Une image trop chargée est réduite jusqu'à tenir dans la zone visible (1 100 px de haut au plus)
   await p.evaluate(() => document.querySelectorAll('.body').forEach((b) => { let z = 1; while (b.getBoundingClientRect().height > 1100 && z > 0.6) { z -= 0.02; b.style.zoom = z; } }));
+  await p.evaluate(() => document.querySelectorAll('.ed.ph h1').forEach((h) => { let f = 92; const top = h.closest('.slide').getBoundingClientRect().top; while (h.getBoundingClientRect().bottom - top > 1430 && f > 64) { f -= 2; h.style.fontSize = f + 'px'; } }));
   // Contrôle : aucun texte hors de la zone visible (TikTok y 220 → 1440, Instagram y 160 → 1510)
   const bad = await p.evaluate(() => [...document.querySelectorAll('.slide')].flatMap((s) => {
     const top = s.getBoundingClientRect().top;

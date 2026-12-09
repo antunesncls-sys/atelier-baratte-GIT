@@ -21,5 +21,10 @@
   "Île-de-France.",
   "construisez.fr · devis sous 24 h"
  ],
- "cta": "Écrivez « MEZZANINE » en DM pour la réponse"
+ "cta": "Écrivez « MEZZANINE » en DM pour la réponse",
+ "photo": {
+  "src": "brand/photos/projets/cave-coupe-projet.webp",
+  "label": "UN PROJET CONSTRUISEZ · COUPE",
+  "fit": "contain"
+ }
 }

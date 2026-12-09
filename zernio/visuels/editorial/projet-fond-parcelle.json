@@ -44,5 +44,9 @@
   "Île-de-France.",
   "construisez.fr · devis sous 24 h"
  ],
- "cta": "Écrivez « FOND » en DM pour savoir comment"
+ "cta": "Écrivez « FOND » en DM pour savoir comment",
+ "photo": {
+  "src": "brand/photos/projets/fond-parcelle-projet.webp",
+  "label": "IMAGE DU PROJET"
+ }
 }

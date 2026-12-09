@@ -16,6 +16,10 @@ plain = lambda t: t.replace('[[', '').replace(']]', '')
 tiktok_caption = lambda hook, kw, tags: f"{hook}\n\n👉 Écrivez « {kw} » en commentaire pour la réponse.\n\n{tags}"
 lots = {'fin-decembre-2026': [], 'janvier-2027': []}
 seo = json.loads((Z / 'seo/seo-posts.json').read_text(encoding='utf-8'))
+def photo(date):
+    if date not in PHOTOS: return {}
+    src, label, fit = PHOTOS[date]
+    return dict(photo=dict(src=src, label=label, **({'fit': fit} if fit else {})))
 music_i = 0
 
 def lot(date): return 'fin-decembre-2026' if date < '2027' else 'janvier-2027'
@@ -27,7 +31,7 @@ for t in TEASERS:
     cfg = dict(label={'QUESTION DE CLIENT': 'VOS QUESTIONS'}.get(t['fmt'], t['fmt']), kicker=t['kicker'], title=t['title'], sub=t['sub'],
                steps=[dict(title=t.get('qtitle', "La réponse dépend de votre cas"), text=text,
                            quote="La réponse dépend de votre cas. On vous la donne en message." if 'qtitle' in t else "On vous répond sur votre cas, en message.")],
-               end=END[t['fmt']], meta=["Île-de-France.", "construisez.fr · devis sous 24 h"], cta=f"Écrivez « {t['kw']} » en DM pour la réponse")
+               end=END[t['fmt']], meta=["Île-de-France.", "construisez.fr · devis sous 24 h"], cta=f"Écrivez « {t['kw']} » en DM pour la réponse", **photo(t['date']))
     (V / 'editorial' / f'{nom}.json').write_text(json.dumps(cfg, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     hook = plain(t['title'])
     intro = {'VRAI OU FAUX': "Vrai ou faux ? La réponse dépend de votre cas :", 'CHECKLIST': f"{n} questions à se poser avant de vous lancer :"}.get(t['fmt'], "La réponse dépend de votre cas :")
@@ -45,7 +49,7 @@ for t in TEASERS:
 for p in PROJETS_CLAIRS:
     nom = p['nom']
     cfg = dict(label='PROJET', kicker=p['kicker'], title=p['title'], sub=p['sub'], steps=p['steps'], end=p['end'],
-               meta=["Île-de-France.", "construisez.fr · devis sous 24 h"], cta=f"Écrivez « {p['kw']} » en DM pour savoir comment")
+               meta=["Île-de-France.", "construisez.fr · devis sous 24 h"], cta=f"Écrivez « {p['kw']} » en DM pour savoir comment", **photo(p['date']))
     (V / 'editorial' / f'{nom}.json').write_text(json.dumps(cfg, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     hook = plain(p['title'])
     n = len(p['steps']) + 2

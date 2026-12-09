@@ -23,11 +23,11 @@ TEASERS = [
   qs=["Où passent vraiment les limites de votre terrain ?", "Quelle est sa surface exacte ?", "Y a-t-il une servitude qui change tout ?"],
   kw='CADASTRE', theme="Coulisses : ce qu'on lit sur le cadastre",
   seo=["Plan cadastral : que vérifier avant un permis de construire ?", "#cadastre #terrain #permisdeconstruire #urbanisme #valdoise", "le cadastre avant un dossier"]),
- dict(date='2026-12-28', fmt='CONSEIL', emoji='❄️', kicker='POMPE À CHALEUR', title="Une pompe à chaleur dehors. [[Mais le voisin l'entend.]]", sub="Elle chauffe la maison. Elle se voit aussi depuis la rue.",
+ dict(date='2026-12-29', fmt='CONSEIL', emoji='❄️', kicker='POMPE À CHALEUR', title="Une pompe à chaleur dehors. [[Mais le voisin l'entend.]]", sub="Elle chauffe la maison. Elle se voit aussi depuis la rue.",
   qs=["Faut-il une déclaration préalable pour l'unité extérieure ?", "Où la placer : façade, jardin, toiture ?", "Quelles règles de bruit et de distance ?"],
   kw='PAC', theme="Pompe à chaleur : autorisation et emplacement",
   seo=["Installer une pompe à chaleur : faut-il une déclaration préalable ?", "#pompeachaleur #renovationenergetique #declarationprealable #voisinage #essonne", "pompe à chaleur et urbanisme"]),
- dict(date='2026-12-29', fmt='CONSEIL', emoji='🔥', kicker='POÊLE À BOIS', title="Un poêle cet hiver. [[Donc un conduit sur le toit ?]]", sub="Ce qui sort du toit change l'aspect de la maison.",
+ dict(date='2026-12-28', fmt='CONSEIL', emoji='🔥', kicker='POÊLE À BOIS', title="Un poêle cet hiver. [[Donc un conduit sur le toit ?]]", sub="Ce qui sort du toit change l'aspect de la maison.",
   qs=["Le conduit modifie-t-il l'aspect extérieur ?", "La maison est-elle en secteur protégé ?", "Êtes-vous en copropriété ?"],
   kw='POÊLE', theme="Poêle à bois : le conduit en toiture",
   seo=["Conduit de poêle à bois en toiture : faut-il une déclaration préalable ?", "#poeleabois #toiture #declarationprealable #chauffage #hautsdeseine", "conduit de poêle et déclaration"]),
@@ -194,3 +194,30 @@ PROJETS_SOMBRES = [
   question="Mais comment faire accepter un tel contraste par la mairie ? On vous explique comment on a monté le dossier, en message.",
   seo=["Extension contemporaine sur une maison ancienne : que dit le PLU ?", "#extensionmaison #maisonancienne #permisdeconstruire #architecture #iledefrance", "une extension contemporaine"]),
 ]
+
+# Alternance image / texte (demande du client le 9 décembre) : un jour sur deux, couverture photo.
+# Images de projets Construisez (sans plaque ni numéro lisible). fit "contain" : plan ou 3D sur fond blanc.
+ILLU = "UN PROJET CONSTRUISEZ · IMAGE DU PROJET"
+PHOTOS = {
+ '2026-12-23': (P+'cave-coupe-projet.webp', "UN PROJET CONSTRUISEZ · COUPE", 'contain'),
+ '2026-12-24': (P+'pontault-3d-jardin.webp', ILLU, 'contain'),
+ '2026-12-26': (P+'argenteuil-rue-apres.webp', ILLU, None),
+ '2026-12-28': (P+'courtry-3d-rue.jpg', ILLU, 'contain'),
+ '2026-12-30': (P+'epinay-rendu-apres.webp', ILLU, None),
+ '2027-01-01': (P+'projet-villa-blanche.webp', ILLU, None),
+ '2027-01-03': (P+'landon-rendu-3d.webp', ILLU, None),
+ '2027-01-04': (P+'sannois-rendu-apres.webp', "IMAGE DU PROJET", None),
+ '2027-01-06': (P+'extension-piscine-projet-3d.webp', ILLU, None),
+ '2027-01-07': (P+'eragny-rue-apres.webp', "IMAGE DU PROJET", None),
+ '2027-01-09': (P+'cave-3d-coupe.webp', "UN PROJET CONSTRUISEZ · VUE 3D", 'contain'),
+ '2027-01-13': (P+'wissous-rue-apres.webp', ILLU, None),
+ '2027-01-14': (P+'fond-parcelle-projet.webp', "IMAGE DU PROJET", None),
+ '2027-01-16': (P+'pontault-3d-rue.webp', ILLU, 'contain'),
+ '2027-01-19': (P+'landon-plan-rdc.webp', "UN PROJET CONSTRUISEZ · PLAN", 'contain'),
+ '2027-01-21': (P+'garage-toit-plat-projet.webp', ILLU, None),
+ '2027-01-23': (P+'extension-rue-apres.webp', ILLU, None),
+ '2027-01-25': ('brand/photos/saint-prix-apres.webp', ILLU, None),
+ '2027-01-27': ('brand/photos/lisses-maison-neuve-rendu.webp', ILLU, None),
+ '2027-01-29': (P+'extension-3d-jardin.webp', ILLU, 'contain'),
+ '2027-01-31': (P+'maison-toit-bleu-3d.webp', ILLU, None),
+}

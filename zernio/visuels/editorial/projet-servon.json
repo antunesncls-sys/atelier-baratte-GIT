@@ -56,5 +56,9 @@
   "Île-de-France.",
   "construisez.fr · devis sous 24 h"
  ],
- "cta": "Écrivez « PARKING » en DM pour savoir comment"
+ "cta": "Écrivez « PARKING » en DM pour savoir comment",
+ "photo": {
+  "src": "brand/photos/projets/servon-rendu-apres.webp",
+  "label": "IMAGE DU PROJET"
+ }
 }

@@ -21,5 +21,9 @@
   "Île-de-France.",
   "construisez.fr · devis sous 24 h"
  ],
- "cta": "Écrivez « DÉPÔT » en DM pour la réponse"
+ "cta": "Écrivez « DÉPÔT » en DM pour la réponse",
+ "photo": {
+  "src": "brand/photos/lisses-maison-neuve-rendu.webp",
+  "label": "UN PROJET CONSTRUISEZ · IMAGE DU PROJET"
+ }
 }
