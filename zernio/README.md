@@ -57,7 +57,7 @@ Instagram exige au moins une image ou une vidéo : passez son URL publique avec 
 `npm run schedule` place chaque post au créneau de son jour, quelle que soit l'heure écrite dans le JSON
 (sauf `"heureFixe": true` sur le post). Les créneaux sont dans `src/horaires.js` : un quart d'heure avant le pic
 d'abonnés Instagram en ligne (`analytics.getInstagramOnlineFollowers`, heures Meta en heure du Pacifique = +9 h pour Paris).
-Depuis le 4 décembre 2026 : lundi 19h45 ; mardi, mercredi, samedi, dimanche 20h45 ; jeudi 12h15 ; vendredi 17h45
+Depuis le 22 décembre 2026 : lundi, mardi, mercredi, samedi, dimanche 20h45 ; jeudi 12h15 ; vendredi 17h45 (du 4 au 21 décembre, le lundi était à 19h45)
 (le vendredi soir, beaucoup moins d'abonnés en ligne). Stories 5 minutes après.
 
 ```bash

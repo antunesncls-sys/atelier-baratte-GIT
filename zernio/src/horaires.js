@@ -1,11 +1,15 @@
 // Créneaux de publication (heure de Paris) : un quart d'heure avant le moment où le plus d'abonnés Instagram
-// sont en ligne (analytics.getInstagramOnlineFollowers, 28 jours mesurés du 5 novembre au 2 décembre 2026,
-// heures Meta données en heure du Pacifique, soit +9 h pour Paris) :
-//   lun pic 20h (149) · mar, mer, sam, dim pic 21h (143-150) · jeu courbe plate, midi en tête (129),
-//   et c'est aussi le meilleur engagement mesuré (getBestTimeToPost) · ven soir creux (113-122), meilleur à 18h.
-// Les stories partent 5 minutes après. À revoir avec ces mêmes statistiques une fois par mois.
+// sont en ligne (analytics.getInstagramOnlineFollowers, heures Meta données en heure du Pacifique, soit +9 h
+// pour Paris ; chaque jour Meta est daté de sa fin).
+// Mesure du 22 décembre 2026 (28 jours, 23 nov. → 20 déc.) :
+//   dim, lun, mar, mer, sam : pic 21h (140-153) → 20h45 (lundi avancé de 19h45 : le pic est passé de 20h à 21h) ·
+//   ven : pic 18h (129) → 17h45 ·
+//   jeu : courbe plate (115-133, pic 18h) ; on garde 12h15, les deux posts du jeudi midi (10 et 17 déc.)
+//   sont les deux meilleurs en vues sur Instagram.
+// Première mesure le 2 décembre (5 nov. → 2 déc.). Les stories partent 5 minutes après.
+// À revoir avec ces mêmes statistiques une fois par mois.
 // Index : 0 = dimanche … 6 = samedi (comme Date.getDay()).
-export const CRENEAUX = ['20:45', '19:45', '20:45', '20:45', '12:15', '17:45', '20:45'];
+export const CRENEAUX = ['20:45', '20:45', '20:45', '20:45', '12:15', '17:45', '20:45'];
 
 const offsetParis = (y, m, d) => {
   // décalage UTC de Paris ce jour-là (+01:00 l'hiver, +02:00 l'été)
