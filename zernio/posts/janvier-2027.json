@@ -637,32 +637,34 @@
   },
   {
     "date": "2027-01-25T12:00:00+01:00",
-    "theme": "Refaire sa toiture : déclaration et matériaux (version teaser)",
-    "objectif": "Conseil : question sans réponse, réponse en DM",
-    "city": "Saint-Maur-des-Fossés (94)",
+    "theme": "Projet : les plans des 5 T2 de Courtry (77)",
+    "objectif": "Projet réel : question sans réponse, réponse en DM",
+    "city": "Courtry (77)",
     "media": [
-      "https://media.zernio.com/temp/1796810752605_cbfabf38eca31dd1_01-25-toiture-e1.png",
-      "https://media.zernio.com/temp/1796810753559_ec145288f55a1b55_01-25-toiture-e2.png",
-      "https://media.zernio.com/temp/1796810754436_06c21a42338e39c5_01-25-toiture-e3.png"
+      "projet-courtry-plans-e1.png",
+      "projet-courtry-plans-e2.png",
+      "projet-courtry-plans-e3.png",
+      "projet-courtry-plans-e4.png",
+      "projet-courtry-plans-e5.png"
     ],
-    "content": "🏠 Refaire sa toiture. Mais avec quelles tuiles ?\n\nLa réponse dépend de votre cas :\n\n❓ Changez-vous de matériau ou de couleur ?\n❓ Votre PLU impose-t-il un type de tuile ?\n❓ Êtes-vous près d'un monument historique ?\n\nChaque situation est différente : on vous donne la réponse sur la vôtre, en message.\n\n👉 Écrivez « TOITURE » en DM pour la réponse.\n\n📍 Saint-Maur-des-Fossés (94) · Île-de-France\n\n🏡 Construisez · Permis de construire et déclarations préalables en Île-de-France, depuis 2018\n🌐 construisez.fr · devis sous 24 h\n\n#toiture #couverture #declarationprealable #renovation #valdoise",
+    "content": "🏠 Une maison. Cinq T2. Voici les plans.\n\nÀ Courtry (77), on vous a montré la façade. Voici l'intérieur :\n\n1️⃣ Au rez-de-chaussée : un T2, le garage, un local vélos et un local poubelles\n2️⃣ À l'étage : deux T2\n3️⃣ Sous le nouveau toit à la Mansart : deux T2\n4️⃣ Une surface de plancher qui passe de 163 à 244 m²\n\nLe dossier : un permis de construire.\n\nMais où ranger les vélos, les poubelles et les voitures de cinq foyers ? On vous explique comment on a monté le dossier, en message.\n\n👉 Un projet de division ? Écrivez « LOGEMENTS » en DM.\n\n📍 Courtry (77) · Seine-et-Marne\n\n🏡 Construisez · Permis de construire et déclarations préalables en Île-de-France, depuis 2018\n🌐 construisez.fr · devis sous 24 h\n\n#divisionmaison #investissementlocatif #permisdeconstruire #seineetmarne #courtry",
     "google": {
-      "content": "Refaire sa toiture. Mais avec quelles tuiles ? La réponse dépend de votre cas : Changez-vous de matériau ou de couleur ? Votre PLU impose-t-il un type de tuile ? Êtes-vous près d'un monument historique ?\n\nConstruisez vous répond sur votre projet, partout en Île-de-France. Devis sous 24 h.",
-      "image": "https://media.zernio.com/temp/1796811091798_f742057239bb4896_google-01-25-toiture-e1.png"
+      "content": "Une maison, cinq T2 : voici les plans. À Courtry (77), ce projet crée un T2 au rez-de-chaussée avec le garage, un local vélos et un local poubelles, deux T2 à l'étage et deux T2 sous un nouveau toit à la Mansart. La surface de plancher passe de 163 à 244 m². Le dossier : un permis de construire.\n\nUn projet de division ? Construisez étudie votre cas partout en Île-de-France. Devis sous 24 h."
     },
     "tiktok": {
       "media": [
-        "https://media.zernio.com/temp/1796810840054_f763521abe59d709_01-25-toiture-e1.jpg",
-        "https://media.zernio.com/temp/1796810841294_6234b137af8c8780_01-25-toiture-e2.jpg",
-        "https://media.zernio.com/temp/1796810842243_e8334692995e08a2_01-25-toiture-e3.jpg"
+        "projet-courtry-plans-e1.jpg",
+        "projet-courtry-plans-e2.jpg",
+        "projet-courtry-plans-e3.jpg",
+        "projet-courtry-plans-e4.jpg",
+        "projet-courtry-plans-e5.jpg"
       ],
-      "content": "Refaire sa toiture. Mais avec quelles tuiles ?\n\n👉 Écrivez « TOITURE » en commentaire pour la réponse.\n\n#toiture #couverture #declarationprealable #renovation #valdoise",
+      "content": "Une maison. Cinq T2. Voici les plans.\n\n👉 Écrivez « LOGEMENTS » en commentaire pour savoir comment.\n\n#divisionmaison #investissementlocatif #permisdeconstruire #seineetmarne #courtry",
       "music": "7338118640749365249"
     },
-    "story": "https://media.zernio.com/temp/1796810915475_c6f1ba562fa73bff_story-01-25-toiture-e1.png",
     "_render": [
       "editorial",
-      "01-25-toiture"
+      "projet-courtry-plans"
     ]
   },
   {
