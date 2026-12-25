@@ -2,16 +2,16 @@ import { readFile, writeFile, readdir, mkdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import path from 'node:path';
+import { nextMusic } from './musique.js';
 
 // Prépare la version TikTok de chaque carrousel : les images 4:5 sont replacées dans un cadre vertical
 // 1080x1920 (JPEG), à l'intérieur de la zone visible de TikTok, puis envoyées sur Zernio.
 // Le post reçoit un champ "tiktok" : { media: [urls], content, music }.
+// Chaque post reçoit une musique différente (musiques/tiktok.json, jamais deux fois la même) ;
+// les vidéos destinées à TikTok (platforms: ["tiktok"]) sans "music" en reçoivent une aussi.
 // Les Reels (format "reel") et les posts déjà destinés à TikTok sont ignorés.
 //
 // Usage : npm run tiktok -- posts/<fichier>.json [...]
-
-// Titres de la bibliothèque commerciale TikTok (voir accounts.listTikTokCommercialMusic), utilisés à tour de rôle.
-const MUSIC = ['7395017880255989776', '6867622442538371073', '6716010812382644226', '7338118640749365249', '7244681450854975489'];
 
 const files = process.argv.slice(2);
 if (!files.length) {
@@ -39,6 +39,7 @@ let n = 0;
 for (const file of files) {
   const posts = JSON.parse(await readFile(file, 'utf8'));
   for (const post of posts) {
+    if (post.platforms?.includes('tiktok') && !post.music) post.music = nextMusic(post.date);
     // Un post qui a déjà sa version TikTok (carrousel conçu en vertical, par exemple) est laissé tel quel.
     if (post.format === 'reel' || post.platforms?.includes('tiktok') || !post.media?.length || post.tiktok?.media?.length) continue;
     const locals = post.media.map((url) => byUrl[url]);
@@ -58,7 +59,7 @@ for (const file of files) {
     });
     execFileSync('npm', ['run', '-s', 'upload', '--', dir], { stdio: 'ignore' });
     const urls = JSON.parse(await readFile(path.join(dir, 'urls.json'), 'utf8'));
-    post.tiktok = { media: names.map((name) => urls[name]), content: caption(post.content), music: post.tiktok?.music ?? MUSIC[n % MUSIC.length] };
+    post.tiktok = { media: names.map((name) => urls[name]), content: caption(post.content), music: post.tiktok?.music ?? nextMusic(post.date) };
     n++;
     console.log(`✅ ${post.date} : ${names.length} images`);
   }
