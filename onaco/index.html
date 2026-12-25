@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>O Naco · Restaurant portugais au Perreux-sur-Marne</title>
+  <meta name="description" content="O Naco, spécialités portugaises au Perreux-sur-Marne : petiscos, grillades, bacalhau, pastel de nata et cocktails. Du mardi au dimanche, jusqu'à 2h le vendredi et le samedi.">
+  <!-- MAQUETTE : à retirer au lancement officiel -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#efe6da">
+  <meta property="og:title" content="O Naco · Spécialités portugaises au Perreux-sur-Marne">
+  <meta property="og:description" content="Petiscos, grillades, bacalhau et mojitos. Avec ou sans réservation.">
+  <meta property="og:image" content="assets/img/og-onaco.jpg">
+  <link rel="icon" href="assets/img/favicon-64.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Caveat:wght@500;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "O Naco",
+    "servesCuisine": "Portugaise",
+    "telephone": "+33658507054",
+    "acceptsReservations": true,
+    "address": { "@type": "PostalAddress", "addressLocality": "Le Perreux-sur-Marne", "postalCode": "94170", "addressCountry": "FR" },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Sunday"], "opens": "12:00", "closes": "16:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Sunday"], "opens": "19:00", "closes": "23:59" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday", "Saturday"], "opens": "12:00", "closes": "16:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday", "Saturday"], "opens": "19:00", "closes": "02:00" }
+    ],
+    "sameAs": ["https://www.instagram.com/onaco_restaurant/"]
+  }
+  </script>
+</head>
+<body class="is-loading has-demo">
+
+  <!-- MAQUETTE : à retirer au lancement officiel -->
+  <div class="demo-banner" role="note">
+    <span class="demo-banner__long">Maquette de démonstration · Proposition de site non officielle : carte, prix et soirées donnés à titre d'exemple</span>
+    <span class="demo-banner__short">Maquette · site non officiel</span>
+  </div>
+
+  <div class="preloader" aria-hidden="true">
+    <img src="assets/img/galo.png" alt="" class="preloader__galo">
+    <span class="preloader__word">Olá !</span>
+  </div>
+  <div class="progress" aria-hidden="true"></div>
+
+  <!-- ================= EN-TÊTE ================= -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="#top" class="brand" aria-label="O Naco, retour en haut">
+        <img src="assets/img/galo.png" alt="" class="brand__galo" width="245" height="282">
+        <img src="assets/img/wordmark.png" alt="O Naco" class="brand__word" width="783" height="613">
+      </a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="#casa">La maison</a>
+        <a href="#carte">La carte</a>
+        <a href="#nuits">Soirées</a>
+        <a href="#instagram">Instagram</a>
+        <a href="#infos">Horaires & accès</a>
+      </nav>
+      <div class="header__cta">
+        <span class="status status--pill hide-sm" data-status><i></i><b>…</b></span>
+        <a class="btn btn--terra btn--sm" href="#reserver">Réserver</a>
+        <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="menu" id="menu" aria-hidden="true">
+    <nav class="menu__nav">
+      <a href="#casa">La maison</a>
+      <a href="#carte">La carte</a>
+      <a href="#nuits">Soirées</a>
+      <a href="#instagram">Instagram</a>
+      <a href="#infos">Horaires & accès</a>
+      <a href="#reserver">Réserver</a>
+    </nav>
+    <img src="assets/img/galo-terre.png" alt="" class="menu__galo">
+    <a class="menu__tel" data-tel></a>
+  </div>
+
+  <main id="top">
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="azulejo azulejo--hero" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="hand reveal">Olá, bem-vindos !</p>
+          <h1 class="hero__title" aria-label="Le Portugal, à deux pas de la Marne">
+            <span class="line"><span class="split">Le Portugal,</span></span>
+            <span class="line"><span class="split">à deux pas</span></span>
+            <span class="line"><span class="split split--terra">de la Marne.</span></span>
+          </h1>
+          <p class="hero__lead reveal">Petiscos à partager, viandes à la braise, morue comme au pays et mojitos bien frais. La nouvelle adresse portugaise du Perreux-sur-Marne, avec ou sans réservation.</p>
+          <div class="hero__actions reveal">
+            <a class="btn btn--terra btn--lg magnetic" href="#reserver">
+              Réserver une table
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn--line btn--lg" href="#carte">Voir la carte</a>
+          </div>
+          <div class="hero__hours reveal">
+            <span class="status" data-status><i></i><b>…</b></span>
+            <span>Mar → Dim · 12h–16h & 19h–minuit</span>
+            <span class="hero__late">Ven & Sam jusqu'à 2h</span>
+          </div>
+        </div>
+
+        <div class="hero__plate" aria-hidden="true">
+          <div class="plate" data-parallax="-0.05">
+            <div class="plate__ring"></div>
+            <div class="plate__inner"><img src="assets/img/logo-onaco.png" alt="" width="783" height="858"></div>
+          </div>
+          <span class="sticker sticker--a">Avec ou sans<br>réservation</span>
+          <span class="sticker sticker--b">Ven & Sam<br><strong>jusqu'à 2h</strong></span>
+          <span class="sticker sticker--c">🇵🇹</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BANDEAU ================= -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Naco na pedra</span><i>✺</i><span>Bacalhau à Brás</span><i>✺</i><span>Espetada</span><i>✺</i><span>Pastel de nata</span><i>✺</i><span>Mojito</span><i>✺</i><span>Vinho verde</span><i>✺</i><span>Petiscos</span><i>✺</i>
+        <span>Naco na pedra</span><i>✺</i><span>Bacalhau à Brás</span><i>✺</i><span>Espetada</span><i>✺</i><span>Pastel de nata</span><i>✺</i><span>Mojito</span><i>✺</i><span>Vinho verde</span><i>✺</i><span>Petiscos</span><i>✺</i>
+      </div>
+    </div>
+
+    <!-- ================= LA MAISON ================= -->
+    <section class="section casa" id="casa">
+      <div class="container">
+        <div class="casa__head">
+          <p class="eyebrow reveal">A casa</p>
+          <h2 class="title reveal">Un « naco », c'est un <em>bon morceau.</em> De bœuf, de Portugal, de bonne humeur.</h2>
+          <p class="casa__lead reveal">O Naco, c'est la cuisine portugaise qu'on aime : généreuse, simple et partagée. Une table où l'on vient pour un déjeuner rapide, un dîner entre amis ou un dernier verre tard le week-end.</p>
+        </div>
+        <div class="moments">
+          <article class="moment reveal">
+            <span class="moment__time">12h – 16h</span>
+            <h3>Le midi</h3>
+            <p>La formule <strong data-formule-price>19 €</strong> entrée, plat, dessert, et les grillades pour ceux qui ont le temps.</p>
+            <svg class="moment__icon" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="13"/><path d="M32 6v7M32 51v7M6 32h7M51 32h7M13.6 13.6l5 5M45.4 45.4l5 5M13.6 50.4l5-5M45.4 18.6l5-5"/></svg>
+          </article>
+          <article class="moment moment--terra reveal" style="--d:.1s">
+            <span class="moment__time">19h – minuit</span>
+            <h3>Le soir</h3>
+            <p>Petiscos à partager, naco sur pierre chaude, bacalhau et vinho verde, en famille ou entre amis.</p>
+            <svg class="moment__icon" viewBox="0 0 64 64" aria-hidden="true"><path d="M40 10a22 22 0 1 0 14 30A18 18 0 0 1 40 10z"/></svg>
+          </article>
+          <article class="moment moment--night reveal" style="--d:.2s">
+            <span class="moment__time">Ven & Sam · jusqu'à 2h</span>
+            <h3>Tard le week-end</h3>
+            <p>Mojitos, ginjinha et ambiance : le week-end, la soirée continue chez O Naco.</p>
+            <svg class="moment__icon" viewBox="0 0 64 64" aria-hidden="true"><path d="M16 12h32L34 32v18h8M30 50h-8M34 32 16 12M22 20h20"/></svg>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CARTE ================= -->
+    <section class="section section--paper carte" id="carte">
+      <div class="azulejo azulejo--soft" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section__head section__head--split">
+          <div>
+            <p class="eyebrow reveal">O menu</p>
+            <h2 class="title reveal">À la carte, <em>sem pressa.</em></h2>
+          </div>
+          <div class="formule reveal">
+            <span class="hand">Le midi</span>
+            <strong><span data-formule-price>19</span></strong>
+            <span data-formule-label>Entrée · plat · dessert</span>
+          </div>
+        </header>
+        <div class="tabs reveal" role="tablist" aria-label="Catégories de la carte" data-tabs></div>
+        <div class="menu-panel" data-menu-panel aria-live="polite"></div>
+        <p class="carte__note reveal">Prix nets en euros. Liste des allergènes disponible sur demande. La carte évolue selon le marché et les saisons.</p>
+      </div>
+    </section>
+
+    <!-- ================= SOIRÉES ================= -->
+    <section class="section section--night nuits" id="nuits">
+      <div class="nuits__stars" aria-hidden="true"></div>
+      <div class="container nuits__grid">
+        <div>
+          <p class="eyebrow eyebrow--gold reveal">As noites</p>
+          <h2 class="title title--light reveal">Le week-end, <em>on ferme à 2h.</em></h2>
+          <p class="nuits__lead reveal">Le vendredi et le samedi, O Naco reste ouvert jusqu'à 2h du matin. Un mojito aux fruits rouges, une planche à partager, et la soirée suit son cours.</p>
+          <div class="countdown reveal" data-countdown>
+            <span class="countdown__label">Prochaine soirée tardive dans</span>
+            <div class="countdown__grid"><span><b data-cd="d">0</b>jours</span><span><b data-cd="h">0</b>h</span><span><b data-cd="m">0</b>min</span><span><b data-cd="s">0</b>s</span></div>
+          </div>
+        </div>
+        <div class="agenda" data-agenda></div>
+      </div>
+    </section>
+
+    <!-- ================= INSTAGRAM ================= -->
+    <section class="section insta" id="instagram">
+      <div class="container">
+        <header class="section__head section__head--split">
+          <div>
+            <p class="eyebrow reveal">No Instagram</p>
+            <h2 class="title reveal">Suivez la vie <em>de la maison.</em></h2>
+          </div>
+          <a class="insta-account reveal" data-link="instagram" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+            <span><strong>@onaco_restaurant</strong><small>Suivre sur Instagram</small></span>
+          </a>
+        </header>
+        <div class="insta__grid" data-insta></div>
+      </div>
+    </section>
+
+    <!-- ================= AVIS ================= -->
+    <section class="section section--terra avis">
+      <img src="assets/img/galo-creme.png" alt="" class="avis__galo" aria-hidden="true">
+      <div class="container avis__inner">
+        <p class="eyebrow eyebrow--cream reveal">Eles dizem</p>
+        <div class="avis__list" data-reviews></div>
+        <a class="btn btn--cream reveal" data-link="avisGoogle" target="_blank" rel="noopener">Vous êtes venus ? Laissez-nous un avis Google</a>
+      </div>
+    </section>
+
+    <!-- ================= INFOS ================= -->
+    <section class="section infos" id="infos">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow reveal">Como chegar</p>
+          <h2 class="title reveal">Horaires <em>& accès.</em></h2>
+        </header>
+        <div class="infos__grid">
+          <div class="infos__card reveal">
+            <h3>O Naco</h3>
+            <p class="infos__addr"><span data-address></span><br><span data-city></span></p>
+            <span class="status" data-status><i></i><b>…</b></span>
+            <table class="hours"><tbody data-hours></tbody></table>
+            <div class="infos__actions">
+              <a class="btn btn--dark" data-link="maps" target="_blank" rel="noopener">Itinéraire</a>
+              <a class="btn btn--line" data-tel></a>
+            </div>
+          </div>
+          <div class="map reveal" data-map>
+            <div class="map__placeholder">
+              <div class="azulejo azulejo--map" aria-hidden="true"></div>
+              <img src="assets/img/galo.png" alt="" class="map__galo">
+              <p>Le plan Google Maps se charge à la demande, pour protéger votre vie privée.</p>
+              <button class="btn btn--dark" data-map-load>Afficher le plan</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= RÉSERVER ================= -->
+    <section class="section section--paper reserver" id="reserver">
+      <div class="azulejo azulejo--soft" aria-hidden="true"></div>
+      <div class="container reserver__grid">
+        <div class="reserver__copy">
+          <p class="eyebrow reveal">Reservar</p>
+          <h2 class="title reveal">On vous garde <em>une table&nbsp;?</em></h2>
+          <p class="reveal">Avec ou sans réservation, vous êtes les bienvenus. Pour être sûrs d'avoir votre place, surtout le week-end, envoyez-nous votre demande : elle part directement sur le téléphone du restaurant.</p>
+          <a class="big-tel reveal" data-tel></a>
+          <p class="reserver__groups reveal">Anniversaire, repas de groupe, privatisation ? Précisez-le dans le message.</p>
+        </div>
+        <form class="form reveal" data-form novalidate>
+          <div class="form__row">
+            <label class="field"><span>Nom *</span><input name="nom" required autocomplete="name"></label>
+            <label class="field"><span>Téléphone *</span><input name="telephone" type="tel" required autocomplete="tel"></label>
+          </div>
+          <div class="form__row form__row--3">
+            <label class="field"><span>Date *</span><input name="date" type="date" required></label>
+            <label class="field"><span>Service *</span>
+              <select name="service" required>
+                <option value="">Choisir</option>
+                <option>Midi</option>
+                <option>Soir</option>
+              </select>
+            </label>
+            <label class="field"><span>Heure</span><input name="heure" type="time" step="900"></label>
+          </div>
+          <div class="field">
+            <span>Nombre de personnes *</span>
+            <div class="people" data-people>
+              <button type="button" data-step="-1" aria-label="Moins">−</button>
+              <output name="personnes" data-people-value>2</output>
+              <button type="button" data-step="1" aria-label="Plus">+</button>
+            </div>
+          </div>
+          <label class="field"><span>Message</span><textarea name="message" rows="3" placeholder="Anniversaire, chaise bébé, terrasse…"></textarea></label>
+          <p class="form__hint" data-day-hint></p>
+          <div class="form__send">
+            <button class="btn btn--terra btn--lg" type="submit" data-send="sms">Envoyer par SMS</button>
+            <button class="btn btn--whatsapp btn--lg" type="submit" data-send="whatsapp">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 1a4 4 0 0 1-2-2l1-1-1-2z"/></svg>
+              WhatsApp
+            </button>
+          </div>
+          <p class="form__msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= PIED DE PAGE ================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <img src="assets/img/logo-onaco-creme.png" alt="O Naco" class="footer__logo" width="783" height="858" loading="lazy">
+      <div class="footer__cols">
+        <div>
+          <h3>O Naco</h3>
+          <p>Spécialités portugaises<br><span data-address></span><br><span data-city></span></p>
+        </div>
+        <div>
+          <h3>Horaires</h3>
+          <p>Mardi → dimanche<br>12h–16h · 19h–minuit<br>Vendredi & samedi jusqu'à 2h<br>Fermé le lundi</p>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p><a data-tel></a><br><a data-link="instagram" target="_blank" rel="noopener">@onaco_restaurant</a></p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-year></span> O Naco · <a href="mentions-legales.html">Mentions légales</a></p>
+        <p>L'abus d'alcool est dangereux pour la santé, à consommer avec modération.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Barre d'actions mobile -->
+  <nav class="action-bar" aria-label="Actions rapides">
+    <a href="#reserver"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Réserver</a>
+    <a data-tel-icon><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Appeler</a>
+    <a data-link="maps" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Y aller</a>
+    <a href="#carte"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v18M6 3c3 0 4 2 4 5s-1 4-4 4M15 3v6a3 3 0 0 0 6 0V3M18 9v12"/></svg>La carte</a>
+  </nav>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
