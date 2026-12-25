@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>CDP Paris · Restaurants portugais à Paris 9e & Clichy · by Alfredo Martins</title>
+  <meta name="description" content="CDP Lazare (Paris 9e) et Churrasqueira do Povo (Clichy) : petiscos, bacalhau, churrasco et vins du Portugal par Alfredo Martins. Réservez en ligne, commandez sur Deliveroo.">
+  <!-- MAQUETTE : à retirer au lancement officiel -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#15110e">
+  <meta property="og:title" content="CDP Paris · Cozinha Lusitaniana by Alfredo Martins">
+  <meta property="og:description" content="Toute la convivialité et la générosité du Portugal, à Paris 9e et à Clichy.">
+  <meta property="og:image" content="assets/img/planche-iberique.jpg">
+  <meta property="og:type" content="restaurant">
+  <link rel="icon" href="assets/img/favicon-64.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Restaurant",
+        "name": "CDP Lazare",
+        "servesCuisine": "Portugaise",
+        "telephone": "+33148743294",
+        "email": "contact@cdp-paris.fr",
+        "priceRange": "€€",
+        "address": { "@type": "PostalAddress", "streetAddress": "43 rue Saint-Lazare", "postalCode": "75009", "addressLocality": "Paris", "addressCountry": "FR" },
+        "sameAs": ["https://www.instagram.com/cdp.paris/", "https://www.facebook.com/cdpparis"]
+      },
+      {
+        "@type": "Restaurant",
+        "name": "Churrasqueira do Povo",
+        "servesCuisine": "Portugaise",
+        "telephone": "+33147561303",
+        "email": "contact@cdp-paris.fr",
+        "priceRange": "€€",
+        "address": { "@type": "PostalAddress", "streetAddress": "7 rue Curton", "postalCode": "92110", "addressLocality": "Clichy", "addressCountry": "FR" },
+        "sameAs": ["https://www.instagram.com/cdp.paris.clichy/"]
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="is-loading has-demo">
+
+  <!-- MAQUETTE : à retirer au lancement officiel -->
+  <div class="demo-banner" role="note">
+    <span class="demo-banner__long">Maquette de démonstration · Proposition de refonte non officielle : horaires et rendez-vous donnés à titre d'exemple</span>
+    <span class="demo-banner__short">Maquette · site non officiel</span>
+  </div>
+
+  <div class="preloader" aria-hidden="true">
+    <img src="assets/img/ornement.png" alt="" class="preloader__orn">
+    <span class="preloader__word">Bem-vindos</span>
+  </div>
+  <div class="progress" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+
+  <!-- ================= EN-TÊTE ================= -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="#top" class="brand" aria-label="CDP Paris, retour en haut">
+        <img src="assets/img/cdp_logo_white_small.png" alt="CDP" width="443" height="66">
+      </a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="#maison">La maison</a>
+        <a href="#adresses">Nos adresses</a>
+        <a href="#carte">La carte</a>
+        <a href="#moments">Rendez-vous</a>
+        <a href="#instagram">Instagram</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header__cta">
+        <a class="btn btn--ghost btn--sm hide-sm" data-link="deliveroo" target="_blank" rel="noopener">Livraison</a>
+        <button class="btn btn--gold btn--sm magnetic" data-reserve>Réserver</button>
+        <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="menu" id="menu" aria-hidden="true">
+    <nav class="menu__nav">
+      <a href="#maison"><small>01</small>La maison</a>
+      <a href="#adresses"><small>02</small>Nos adresses</a>
+      <a href="#carte"><small>03</small>La carte</a>
+      <a href="#moments"><small>04</small>Rendez-vous</a>
+      <a href="#instagram"><small>05</small>Instagram</a>
+      <a href="#contact"><small>06</small>Contact</a>
+    </nav>
+    <div class="menu__foot">
+      <a href="tel:+33148743294">Lazare · 01 48 74 32 94</a>
+      <a href="tel:+33147561303">Clichy · 01 47 56 13 03</a>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="azulejo azulejo--hero" aria-hidden="true"></div>
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="kicker reveal"><span class="kicker__dot"></span>Cozinha lusitaniana · by Alfredo Martins</p>
+          <h1 class="hero__title" aria-label="Toute la générosité du Portugal, à Paris et Clichy">
+            <span class="line"><span class="split">Toute la</span></span>
+            <span class="line"><span class="split">générosité</span></span>
+            <span class="line"><span class="split split--it">du Portugal.</span></span>
+          </h1>
+          <p class="hero__lead reveal">Petiscos à partager, bacalhau, viandes à la braise et vins du Dão. Deux adresses conviviales, une même cuisine faite maison avec des produits de producteurs consciencieux.</p>
+          <div class="hero__actions reveal">
+            <button class="btn btn--gold btn--lg magnetic" data-reserve>
+              Réserver une table
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+            <a href="#carte" class="btn btn--line btn--lg">Découvrir la carte</a>
+          </div>
+          <div class="hero__venues reveal">
+            <button class="venue-chip" data-reserve="lazare">
+              <span class="status" data-status="lazare"><i></i><b>…</b></span>
+              <strong>CDP Lazare</strong><small>Paris 9e</small>
+            </button>
+            <button class="venue-chip" data-reserve="clichy">
+              <span class="status" data-status="clichy"><i></i><b>…</b></span>
+              <strong>Churrasqueira do Povo</strong><small>Clichy</small>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <figure class="arch arch--a" data-parallax="-0.06">
+            <picture><source srcset="assets/img/planche-iberique-portrait.webp" type="image/webp"><img src="assets/img/planche-iberique-portrait.jpg" alt="" width="500" height="600"></picture>
+          </figure>
+          <figure class="arch arch--b" data-parallax="0.08">
+            <picture><source srcset="assets/img/salle-lazare-portrait.webp" type="image/webp"><img src="assets/img/salle-lazare-portrait.jpg" alt="" width="500" height="600"></picture>
+          </figure>
+          <svg class="stamp" viewBox="0 0 120 120">
+            <defs><path id="circ" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
+            <text><textPath href="#circ" textLength="286" lengthAdjust="spacing">PARIS 9E · CLICHY · COZINHA PORTUGUESA · </textPath></text>
+            <image href="assets/img/ornement.png" x="44" y="44" width="32" height="32"/>
+          </svg>
+        </div>
+      </div>
+      <a href="#maison" class="scroll-cue" aria-label="Faire défiler"><span></span></a>
+    </section>
+
+    <!-- ================= BANDEAU ================= -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Petiscos</span><i>✦</i><span>Bacalhau à Brás</span><i>✦</i><span>Picanha</span><i>✦</i><span>Pastel de nata</span><i>✦</i><span>Vinhos do Dão</span><i>✦</i><span>Frango do campo</span><i>✦</i><span>Pata Negra Bellota</span><i>✦</i>
+        <span>Petiscos</span><i>✦</i><span>Bacalhau à Brás</span><i>✦</i><span>Picanha</span><i>✦</i><span>Pastel de nata</span><i>✦</i><span>Vinhos do Dão</span><i>✦</i><span>Frango do campo</span><i>✦</i><span>Pata Negra Bellota</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ================= LA MAISON ================= -->
+    <section class="section section--cream maison" id="maison">
+      <div class="container maison__grid">
+        <figure class="maison__portrait reveal reveal--clip">
+          <picture><source srcset="assets/img/alfredo-martins.webp" type="image/webp"><img src="assets/img/alfredo-martins.jpg" alt="Alfredo Martins en cuisine" width="900" height="1046" loading="lazy"></picture>
+          <figcaption>Alfredo Martins, chef & fondateur</figcaption>
+        </figure>
+        <div class="maison__copy">
+          <p class="eyebrow reveal">01 · A casa</p>
+          <h2 class="title reveal">Qualité, amitié <em>et générosité.</em></h2>
+          <p class="reveal">Chez CDP, la cuisine portugaise se partage. On commence par des petiscos posés au milieu de la table, on continue avec une morue à lagareiro ou une picanha saisie à la braise, on termine sur un pastel de nata encore tiède.</p>
+          <p class="reveal">Alfredo Martins sélectionne ses produits chez des producteurs consciencieux, au Portugal comme en France, pour préparer des plats faits maison, généreux et sans détour.</p>
+          <blockquote class="quote reveal">« Toute la convivialité et la générosité du Portugal à travers une cuisine créative. »</blockquote>
+          <ul class="facts reveal">
+            <li><strong data-count="2">2</strong><span>adresses,<br>Paris 9e & Clichy</span></li>
+            <li><strong data-count="40" data-prefix="+">+40</strong><span>plats & petiscos<br>faits maison</span></li>
+            <li><strong data-count="10" data-prefix="−" data-suffix=" %">−10 %</strong><span>sur toute la carte<br>à emporter</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ADRESSES ================= -->
+    <section class="section section--dark adresses" id="adresses">
+      <div class="azulejo azulejo--soft" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow reveal">02 · Duas casas</p>
+          <h2 class="title reveal">Deux adresses, <em>une même tablée.</em></h2>
+        </header>
+        <div class="venues" data-venues></div>
+      </div>
+    </section>
+
+    <!-- ================= CARTE ================= -->
+    <section class="section section--cream carte" id="carte">
+      <div class="container">
+        <header class="section__head section__head--split">
+          <div>
+            <p class="eyebrow reveal">03 · O menu</p>
+            <h2 class="title reveal">La carte, <em>à partager.</em></h2>
+          </div>
+          <div class="carte__aside reveal">
+            <span class="ribbon">−10 % à emporter</span>
+            <a class="link-arrow" data-link="vins" target="_blank" rel="noopener">Carte des vins</a>
+            <a class="link-arrow" data-link="boissons" target="_blank" rel="noopener">Boissons & cocktails</a>
+          </div>
+        </header>
+        <div class="tabs reveal" role="tablist" aria-label="Catégories de la carte" data-tabs></div>
+        <div class="menu-panel" data-menu-panel aria-live="polite"></div>
+        <p class="carte__note reveal">Prix nets en euros, service compris. Allergènes : la liste détaillée est disponible sur demande auprès de l'équipe. Les suggestions du jour changent selon le marché et l'adresse.</p>
+      </div>
+    </section>
+
+    <!-- ================= AZEITE ================= -->
+    <section class="section section--blue azeite">
+      <div class="azulejo azulejo--strong" aria-hidden="true"></div>
+      <div class="container azeite__grid">
+        <div class="azeite__copy">
+          <p class="eyebrow eyebrow--light reveal">Mercearia · à emporter</p>
+          <h2 class="title title--light reveal">L'huile d'olive <em>de nos assiettes.</em></h2>
+          <p class="reveal">Huile d'olive vierge extra artisanale de la Quinta dos Talhos, dans le Dão. Olives locales cueillies à la main et pressées dans un moulin traditionnel : fruitée, équilibrée, riche en antioxydants naturels.</p>
+          <div class="price-tag reveal"><strong>14,50 €</strong><span>la bouteille de 50 cl<br>en vente au restaurant</span></div>
+        </div>
+        <figure class="azeite__img reveal reveal--clip" data-parallax="-0.04">
+          <picture><source srcset="assets/img/azeite-quinta-dos-talhos.webp" type="image/webp"><img src="assets/img/azeite-quinta-dos-talhos.jpg" alt="Bouteille d'huile d'olive Quinta dos Talhos sur une table du restaurant" width="400" height="500" loading="lazy"></picture>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ================= RENDEZ-VOUS ================= -->
+    <section class="section section--dark moments" id="moments">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow reveal">04 · Encontros</p>
+          <h2 class="title reveal">Des moments <em>à vivre ensemble.</em></h2>
+        </header>
+        <div class="moments__grid" data-moments></div>
+      </div>
+    </section>
+
+    <!-- ================= INSTAGRAM ================= -->
+    <section class="section section--cream insta" id="instagram">
+      <div class="container">
+        <header class="section__head section__head--split">
+          <div>
+            <p class="eyebrow reveal">05 · No Instagram</p>
+            <h2 class="title reveal">Le genre de planche <em>qui met tout le monde d'accord.</em></h2>
+          </div>
+          <div class="insta__accounts reveal">
+            <a class="insta-account" data-link="instagramLazare" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+              <span><strong>@cdp.paris</strong><small>Lazare</small></span>
+            </a>
+            <a class="insta-account" data-link="instagramClichy" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+              <span><strong>@cdp.paris.clichy</strong><small>Clichy</small></span>
+            </a>
+          </div>
+        </header>
+        <!-- Au lancement : brancher le flux Instagram (Behold.so ou widget officiel) à la place de cette grille -->
+        <div class="insta__grid">
+          <a class="insta-tile insta-tile--big reveal" data-link="instagramClichy" target="_blank" rel="noopener">
+            <picture><source srcset="assets/img/planche-iberique.webp" type="image/webp"><img src="assets/img/planche-iberique.jpg" alt="Assiette de charcuterie ibérique" loading="lazy" width="800" height="600"></picture>
+            <span class="insta-tile__cap">Réservez votre planche pour tous vos évènements 🍷</span>
+          </a>
+          <a class="insta-tile reveal" data-link="instagramLazare" target="_blank" rel="noopener">
+            <picture><source srcset="assets/img/salle-lazare.webp" type="image/webp"><img src="assets/img/salle-lazare.jpg" alt="La salle du CDP Lazare" loading="lazy" width="800" height="600"></picture>
+            <span class="insta-tile__cap">Nos adresses · Lazare & Clichy</span>
+          </a>
+          <a class="insta-tile insta-tile--text reveal" data-link="instagramLazare" target="_blank" rel="noopener">
+            <span class="insta-tile__quote">Filet de morue grillé, huile d'olive & batata a murro.</span>
+            <span class="insta-tile__cap">Vu sur @cdp.paris</span>
+          </a>
+          <a class="insta-tile reveal" data-link="instagramLazare" target="_blank" rel="noopener">
+            <picture><source srcset="assets/img/alfredo-martins.webp" type="image/webp"><img src="assets/img/alfredo-martins.jpg" alt="Alfredo Martins en cuisine" loading="lazy" width="900" height="1046"></picture>
+            <span class="insta-tile__cap">En cuisine avec Alfredo</span>
+          </a>
+          <a class="insta-tile insta-tile--blue reveal" data-link="deliveroo" target="_blank" rel="noopener">
+            <span class="insta-tile__quote">Nous sommes désormais sur Deliveroo.</span>
+            <span class="insta-tile__cap">Commander →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= AVIS ================= -->
+    <section class="section section--dark avis">
+      <div class="container avis__inner">
+        <p class="eyebrow reveal">Ils en parlent</p>
+        <div class="avis__slider reveal" data-reviews aria-live="polite"></div>
+        <div class="avis__dots" data-review-dots></div>
+      </div>
+    </section>
+
+    <!-- ================= INFOS ================= -->
+    <section class="section section--cream infos" id="infos">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow reveal">06 · Como chegar</p>
+          <h2 class="title reveal">Horaires <em>& accès.</em></h2>
+        </header>
+        <div class="infos__switch reveal" role="tablist" aria-label="Choisir l'adresse" data-infos-switch></div>
+        <div class="infos__grid">
+          <div class="infos__card reveal" data-infos-card></div>
+          <div class="map reveal" data-map>
+            <div class="map__placeholder">
+              <div class="azulejo azulejo--map" aria-hidden="true"></div>
+              <p>La carte Google Maps se charge à la demande pour protéger votre vie privée.</p>
+              <button class="btn btn--dark" data-map-load>Afficher le plan</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="cta-band">
+      <div class="azulejo azulejo--strong" aria-hidden="true"></div>
+      <div class="container cta-band__inner">
+        <p class="eyebrow eyebrow--light reveal">Até já !</p>
+        <h2 class="cta-band__title reveal">On vous garde <em>une place&nbsp;?</em></h2>
+        <div class="cta-band__actions reveal">
+          <button class="btn btn--gold btn--lg magnetic" data-reserve="lazare">Réserver à Lazare</button>
+          <button class="btn btn--cream btn--lg magnetic" data-reserve="clichy">Réserver à Clichy</button>
+        </div>
+        <p class="cta-band__sub reveal">ou commandez en livraison sur <a data-link="deliveroo" target="_blank" rel="noopener">Deliveroo</a></p>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section section--cream contact" id="contact">
+      <div class="container contact__grid">
+        <div class="contact__copy">
+          <p class="eyebrow reveal">07 · Contacto</p>
+          <h2 class="title reveal">Un groupe, une planche, <em>une question&nbsp;?</em></h2>
+          <p class="reveal">Privatisation, repas d'équipe, planches pour vos évènements ou simple question : écrivez-nous, l'équipe vous répond rapidement. Pour réserver une table, le plus simple reste la réservation en ligne ou le téléphone.</p>
+          <ul class="contact__list reveal">
+            <li><span>Email</span><a href="mailto:contact@cdp-paris.fr">contact@cdp-paris.fr</a></li>
+            <li><span>Lazare</span><a href="tel:+33148743294">01 48 74 32 94</a></li>
+            <li><span>Clichy</span><a href="tel:+33147561303">01 47 56 13 03</a></li>
+          </ul>
+        </div>
+        <form class="form reveal" data-form novalidate>
+          <div class="form__row">
+            <label class="field"><span>Nom *</span><input name="nom" required autocomplete="name"></label>
+            <label class="field"><span>Téléphone</span><input name="telephone" type="tel" autocomplete="tel"></label>
+          </div>
+          <label class="field"><span>Email *</span><input name="email" type="email" required autocomplete="email"></label>
+          <div class="form__row">
+            <label class="field"><span>Adresse</span>
+              <select name="restaurant">
+                <option>CDP Lazare · Paris 9e</option>
+                <option>Churrasqueira do Povo · Clichy</option>
+                <option>Peu importe</option>
+              </select>
+            </label>
+            <label class="field"><span>Objet</span>
+              <select name="objet">
+                <option>Privatisation / groupe</option>
+                <option>Planches pour un évènement</option>
+                <option>Réservation</option>
+                <option>Autre question</option>
+              </select>
+            </label>
+          </div>
+          <div class="form__row">
+            <label class="field"><span>Date souhaitée</span><input name="date" type="date"></label>
+            <label class="field"><span>Nombre de personnes</span><input name="personnes" type="number" min="1" max="200" inputmode="numeric"></label>
+          </div>
+          <label class="field"><span>Message *</span><textarea name="message" rows="4" required></textarea></label>
+          <label class="check"><input type="checkbox" name="rgpd" required><span>J'accepte que mes données soient utilisées pour répondre à ma demande.</span></label>
+          <button class="btn btn--dark btn--lg btn--full" type="submit">Envoyer ma demande</button>
+          <p class="form__msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= PIED DE PAGE ================= -->
+  <footer class="footer">
+    <div class="azulejo azulejo--soft" aria-hidden="true"></div>
+    <div class="container">
+      <div class="footer__top">
+        <img src="assets/img/cdp_logo_white_small.png" alt="CDP" class="footer__logo" width="443" height="66" loading="lazy">
+        <p class="footer__tag">Cozinha lusitaniana by Alfredo Martins</p>
+      </div>
+      <div class="footer__grid">
+        <div>
+          <h3>CDP Lazare</h3>
+          <p>43 rue Saint-Lazare<br>75009 Paris<br><a href="tel:+33148743294">01 48 74 32 94</a></p>
+          <p class="footer__social"><a data-link="instagramLazare" target="_blank" rel="noopener">Instagram</a><a data-link="facebookLazare" target="_blank" rel="noopener">Facebook</a></p>
+        </div>
+        <div>
+          <h3>Churrasqueira do Povo</h3>
+          <p>7 rue Curton<br>92110 Clichy<br><a href="tel:+33147561303">01 47 56 13 03</a></p>
+          <p class="footer__social"><a data-link="instagramClichy" target="_blank" rel="noopener">Instagram</a><a data-link="facebookClichy" target="_blank" rel="noopener">Facebook</a></p>
+        </div>
+        <div>
+          <h3>Explorer</h3>
+          <p class="footer__links"><a href="#carte">La carte</a><a data-link="vins" target="_blank" rel="noopener">Carte des vins</a><a href="#moments">Privatisation</a><a data-link="deliveroo" target="_blank" rel="noopener">Livraison Deliveroo</a></p>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p><a href="mailto:contact@cdp-paris.fr">contact@cdp-paris.fr</a></p>
+          <p class="footer__social"><a data-link="twitter" target="_blank" rel="noopener">X / Twitter</a></p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-year></span> CDP Paris · <a href="mentions-legales.html">Mentions légales</a></p>
+        <p>L'abus d'alcool est dangereux pour la santé, à consommer avec modération.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Barre d'actions mobile -->
+  <nav class="action-bar" aria-label="Actions rapides">
+    <button data-reserve><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Réserver</button>
+    <button data-choose="call"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Appeler</button>
+    <button data-choose="route"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Y aller</button>
+    <a data-link="deliveroo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>Livraison</a>
+  </nav>
+
+  <!-- Réservation (widgets TheFork du restaurant) -->
+  <dialog class="modal modal--reserve" id="modal-reserve" aria-labelledby="reserve-title">
+    <div class="modal__head">
+      <h2 id="reserve-title">Réserver une table</h2>
+      <button class="modal__close" data-close aria-label="Fermer">×</button>
+    </div>
+    <div class="modal__tabs" role="tablist" data-reserve-tabs></div>
+    <div class="modal__frame">
+      <iframe title="Réservation en ligne" data-reserve-frame loading="lazy"></iframe>
+    </div>
+    <p class="modal__alt">Vous préférez appeler ? <span data-reserve-phone></span></p>
+  </dialog>
+
+  <!-- Choix d'adresse (appeler / itinéraire) -->
+  <dialog class="modal modal--choose" id="modal-choose" aria-labelledby="choose-title">
+    <div class="modal__head">
+      <h2 id="choose-title">Quelle adresse ?</h2>
+      <button class="modal__close" data-close aria-label="Fermer">×</button>
+    </div>
+    <div class="choose" data-choose-list></div>
+  </dialog>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
