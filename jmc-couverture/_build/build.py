@@ -2578,7 +2578,7 @@ def chien_assis():
     <h2>Restaurer une lucarne ancienne</h2>
     <p>Joues fissurées, habillage zinc percé, fronton abîmé : nous restaurons aussi les lucarnes existantes, à l'identique, notamment sur les maisons bourgeoises, en meulière et les immeubles parisiens. Découvrez aussi nos <a href="/fenetre-de-toit-velux-lucarnes/">fenêtres de toit VELUX</a>.</p>"""
     _guide("/chien-assis-lucarne/", "Chien-assis et lucarnes",
-           "Chien-assis toiture : types, prix et devis | JMC Couverture",
+           "Chien-assis toiture ou lucarne : types, prix et devis | JMC",
            "Créer un chien-assis sur votre toiture : types (jacobine, capucine, rampante), différence avec une lucarne, ce qui fait le prix. Devis gratuit en Île-de-France.",
            "Chien-assis · Lucarnes", "Chien-assis de toiture et lucarnes : création, devis et rénovation",
            "Jacobine, capucine, rampante ou chien-assis : nous créons et restaurons vos lucarnes, de la charpente à l'habillage en zinc ou en ardoise, en Île-de-France.",
