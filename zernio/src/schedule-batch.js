@@ -102,7 +102,8 @@ for (const post of posts) {
   post.content = limitHashtags(post.content);
   if (post.tiktok?.content) post.tiktok.content = limitHashtags(post.tiktok.content);
   // Référencement (seo/seo-posts.json) : mots-clés après l'accroche, hashtags ciblés, texte alternatif
-  const seo = SEO[seoDay(post.date)];
+  // "noSeo": true (ex. Reels qui partagent le jour d'un carrousel) : légende et hashtags gardés tels quels.
+  const seo = post.noSeo ? null : SEO[seoDay(post.date)];
   if (seo) {
     const [kw, tags] = seo;
     post.content = withSeo(post.content, kw, tags);

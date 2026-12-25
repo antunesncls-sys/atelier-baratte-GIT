@@ -1,0 +1,17 @@
+{
+ "avant": "brand/photos/projets/vitry-3d-existant.jpg",
+ "apres": "brand/photos/projets/vitry-3d-projet.jpg",
+ "fit": "contain",
+ "transition": "slideleft",
+ "transitionDuration": 0.5,
+ "tagAvant": "AVANT",
+ "tagApres": "IMAGE DU PROJET",
+ "hook1": "Jamais déclaré. <em>Donc on régularise.</em>",
+ "hook2": "Avant que ça ressorte à la vente.",
+ "bottom1": "Vitry-sur-Seine (94) · l'existant.",
+ "bottom2": "<b>6,7 m²</b> remis en règle, façade refaite.",
+ "endKicker": "Une surface jamais déclarée ?",
+ "endTitle": "On la remet <em>en règle.</em>",
+ "endSub": "Relevé, plans, déclaration préalable.",
+ "endButton": "Écrivez « RÉGUL » en DM"
+}

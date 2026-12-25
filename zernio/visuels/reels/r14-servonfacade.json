@@ -1,0 +1,17 @@
+{
+ "avant": "brand/photos/projets/servon-facade-nord-existant.jpg",
+ "apres": "brand/photos/projets/servon-facade-nord-projet.jpg",
+ "fit": "contain",
+ "transition": "slideleft",
+ "transitionDuration": 0.5,
+ "tagAvant": "AVANT",
+ "tagApres": "IMAGE DU PROJET",
+ "hook1": "Le garage monte. <em>Sous le même toit.</em>",
+ "hook2": "Pour créer un deuxième logement.",
+ "bottom1": "Servon (77) · la façade existante.",
+ "bottom2": "<b>33,8 m²</b> en plus, <b>4 fenêtres de toit</b>.",
+ "endKicker": "Surélever un garage ?",
+ "endTitle": "Hauteur et vues <em>d'abord.</em>",
+ "endSub": "Façades, coupes, dossier, dépôt.",
+ "endButton": "Écrivez « PARKING » en DM"
+}

@@ -147,6 +147,7 @@ Règle demandée par le client : chaque publication part sur Instagram, Facebook
 - `npm run schedule -- posts/<fichier>.json` programme alors le carrousel sur TikTok à la même heure que le post. `--tiktok-only` ne programme que la version TikTok (posts déjà programmés).
 - Ordre pour un nouveau post : `npm run upload`, `npm run stories`, `npm run google`, `npm run tiktok`, puis `npm run schedule`.
 - Les Reels (`format: "reel"`) partent sur TikTok par leur propre fichier (`platforms: ["tiktok"]`).
+- `"noSeo": true` garde la légende telle quelle (pas de ligne mot-clé ni de hashtags du jour) : pour les Reels qui partagent le jour d'un carrousel (ex. `posts/reels-janvier-2027.json`).
 - Google Business Profile reste publié à la main (compte non connecté).
 
 ## Vidéos racontées (voix + sous-titres)

@@ -1,0 +1,17 @@
+{
+ "avant": "brand/photos/projets/colombages-extension-avant.webp",
+ "apres": "brand/photos/projets/colombages-extension-projet.webp",
+ "fit": "cover",
+ "transition": "slideleft",
+ "transitionDuration": 0.5,
+ "tagAvant": "AVANT",
+ "tagApres": "IMAGE DU PROJET",
+ "hook1": "Des colombages. <em>Mais du contemporain.</em>",
+ "hook2": "Deux styles, côte à côte.",
+ "bottom1": "Une maison ancienne, côté rue.",
+ "bottom2": "Une extension posée <b>sur le garage</b>.",
+ "endKicker": "Agrandir une maison ancienne ?",
+ "endTitle": "Faire accepter <em>le contraste.</em>",
+ "endSub": "Plans, insertion, dossier, dépôt.",
+ "endButton": "Écrivez « AGRANDIR » en DM"
+}

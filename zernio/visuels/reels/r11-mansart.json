@@ -1,0 +1,17 @@
+{
+ "avant": "brand/photos/projets/courtry-pc-facade-existant.jpg",
+ "apres": "brand/photos/projets/courtry-pc-facade-projet.jpg",
+ "fit": "contain",
+ "transition": "slideleft",
+ "transitionDuration": 0.5,
+ "tagAvant": "AVANT",
+ "tagApres": "IMAGE DU PROJET",
+ "hook1": "Un toit à la Mansart. <em>Plus bas qu'avant.</em>",
+ "hook2": "Et des combles habitables.",
+ "bottom1": "Courtry (77) · la façade existante.",
+ "bottom2": "Faîtage à <b>9,50 m</b> au lieu de <b>9,70 m</b>.",
+ "endKicker": "Aménager vos combles ?",
+ "endTitle": "La hauteur <em>du PLU d'abord.</em>",
+ "endSub": "Façades, coupes, dossier, dépôt.",
+ "endButton": "Écrivez « LOGEMENTS » en DM"
+}

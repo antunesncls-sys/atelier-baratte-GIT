@@ -1,0 +1,17 @@
+{
+ "avant": "brand/photos/projets/eragny-3d-existant.webp",
+ "apres": "brand/photos/projets/eragny-3d-projet.webp",
+ "fit": "contain",
+ "transition": "slideleft",
+ "transitionDuration": 0.5,
+ "tagAvant": "AVANT",
+ "tagApres": "IMAGE DU PROJET",
+ "hook1": "La maquette 3D. <em>Avant le chantier.</em>",
+ "hook2": "Voir le projet avant de déposer.",
+ "bottom1": "Éragny (95) · l'existant en 3D.",
+ "bottom2": "Le projet en 3D, pour le <b>permis de construire</b>.",
+ "endKicker": "Voir votre projet en 3D ?",
+ "endTitle": "Avant la mairie, <em>pour vous.</em>",
+ "endSub": "Relevé, 3D, insertion, dossier.",
+ "endButton": "Écrivez « MAISON » en DM"
+}

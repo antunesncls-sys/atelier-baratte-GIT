@@ -1,0 +1,17 @@
+{
+ "avant": "brand/photos/projets/argenteuil-rue-avant.webp",
+ "apres": "brand/photos/projets/argenteuil-rue-apres.webp",
+ "fit": "cover",
+ "transition": "slideleft",
+ "transitionDuration": 0.5,
+ "tagAvant": "AVANT",
+ "tagApres": "IMAGE DU PROJET",
+ "hook1": "Deux portails élargis. <em>Et ça se déclare.</em>",
+ "hook2": "Sortir sur une rue passante.",
+ "bottom1": "Argenteuil (95) · la clôture aujourd'hui.",
+ "bottom2": "De <b>3,08 m</b> à <b>3,50 m</b>, de <b>2,58 m</b> à <b>3,00 m</b>.",
+ "endKicker": "Un portail à changer ?",
+ "endTitle": "La déclaration <em>avant les travaux.</em>",
+ "endSub": "Relevé, plans, insertion, dépôt.",
+ "endButton": "Écrivez « CLÔTURE » en DM"
+}

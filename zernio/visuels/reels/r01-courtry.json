@@ -1,0 +1,17 @@
+{
+ "avant": "brand/photos/projets/courtry-pc-avant.jpg",
+ "apres": "brand/photos/projets/courtry-pc-apres.jpg",
+ "fit": "cover",
+ "transition": "wipeleft",
+ "transitionDuration": 1.1,
+ "tagAvant": "AVANT",
+ "tagApres": "IMAGE DU PROJET",
+ "hook1": "Une maison. <em>5 logements.</em>",
+ "hook2": "Et un permis de construire.",
+ "bottom1": "Courtry (77) · la maison aujourd'hui.",
+ "bottom2": "<b>5 T2</b> et <b>8 places</b> en plus.",
+ "endKicker": "Une maison à diviser ?",
+ "endTitle": "Le PLU d'abord, <em>les plans ensuite.</em>",
+ "endSub": "Logements, parking, toiture, dossier.",
+ "endButton": "Écrivez « LOGEMENTS » en DM"
+}
