@@ -580,3 +580,12 @@ form.wizard .rgpd input{width:auto;margin-top:5px}
 .story-step{min-height:58vh}
 .story-step{min-height:50vh}
 @media (max-width:760px){.process-compact{grid-template-columns:1fr 1fr;gap:8px}.process-compact li{padding:10px;font-size:.84rem;gap:8px}.process-compact b{width:24px;height:24px;font-size:.75rem}}
+
+/* ---------- Pendant / après ---------- */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+.duo-fig{position:relative;margin:0;border-radius:14px;overflow:hidden;aspect-ratio:4/5;box-shadow:var(--shadow);background:#2a3037}
+.duo-fig img{width:100%;height:100%;object-fit:cover;display:block}
+.duo-tag{position:absolute;left:12px;top:12px;z-index:1;background:rgba(17,20,23,.78);color:#fff;font-weight:700;font-size:.85rem;padding:.35em .8em;border-radius:999px}
+.duo-fig:last-child .duo-tag{background:var(--tile)}
+.duo-cap{margin:0 0 22px;color:var(--muted);font-size:.92rem}
+@media (min-width:901px){.duo{grid-template-columns:1fr 1fr;max-width:820px}.duo-fig{aspect-ratio:3/4}}

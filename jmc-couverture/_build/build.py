@@ -494,7 +494,7 @@ DEVIS_TRAVAUX_PAR_PAGE = {
     "/fenetre-de-toit-velux-lucarnes/": "velux", "/chien-assis-lucarne/": "velux",
     "/couverture-zinc-bardage/": "zinc", "/zinguerie/": "gouttières", "/cheneau-noue-zinc/": "gouttières",
     "/nettoyage-toiture/": "nettoyage", "/toiture-maison-neuve/": "neuve", "/couvreur-copropriete-syndic/": "copropriété",
-    "/charpente/": "charpente", "/etancheite-toiture-terrasse/": "terrasse",
+    "/charpente/": "charpente", "/etancheite-toiture-terrasse/": "terrasse", "/aides-renovation-energetique/": "isolation",
 }
 
 
@@ -581,6 +581,7 @@ def footer():
         <li><a href="/renovation-toiture/">Nos services</a></li>
         <li><a href="/nos-references/">Réalisations</a></li>
         <li><a href="/zones-intervention/">Zones d'intervention</a></li>
+        <li><a href="/aides-renovation-energetique/">Aides et financement</a></li>
         <li><a href="/qui-sommes-nous/">Qui sommes-nous</a></li>
         <li><a href="/contact/">Devis gratuit</a></li>
       </ul>
@@ -868,6 +869,27 @@ def dept_chips():
     return '<a class="chip-main" href="/couvreur-courtry/">Courtry (siège)</a>' + out
 
 
+def reviews_band():
+    return f"""
+<section class="section-alt reviews-band home-reviews"><div class="wrap">
+  <div class="section-head center"><span class="eyebrow">Avis clients</span><h2>Ils nous ont confié leur toiture</h2>{google_badge(light=True)}</div>
+  <div class="grid g3">{reviews_html(3)}</div>
+  <p class="center" style="margin-top:22px"><a class="btn btn-primary" href="{devis_url()}">Demander mon devis gratuit</a></p>
+</div></section>"""
+
+
+def duo_chantier():
+    def fig(base, label, alt):
+        src = f"/assets/photos/{base}.jpg"
+        w, h = photo_dims(src)
+        return (f'<figure class="duo-fig"><span class="duo-tag">{label}</span><picture><source srcset="/assets/photos/{base}.webp" type="image/webp">'
+                f'<img src="{src}" alt="{alt}" loading="lazy" decoding="async" width="{w}" height="{h}"></picture></figure>')
+    return ('<div class="duo">'
+            + fig("chantier-toiture-echafaudage-pendant-drone-jmc", "Pendant le chantier", "Vue drone d'une maison sous échafaudage pendant la rénovation complète de sa toiture par JMC Couverture")
+            + fig("chantier-toiture-terminee-velux-drone-jmc", "Après", "La même maison vue du drone après rénovation : toiture neuve et fenêtres de toit VELUX posées par JMC Couverture")
+            + '</div><p class="duo-cap">Rénovation complète de toiture avec fenêtres de toit : la même maison pendant et après le chantier.</p>')
+
+
 def home():
     faq = [
         ("Quelle zone couvre JMC Couverture ?",
@@ -904,6 +926,7 @@ def home():
 
 <section class="gallery-band" id="realisations"><div class="wrap">
   <div class="section-head"><span class="eyebrow">Nos réalisations</span><h2>Nos réalisations de toiture en Île-de-France</h2></div>
+  {duo_chantier()}
   {hero_mosaic()}
   <p style="margin-top:18px"><a class="more" href="/nos-references/">Voir toutes nos réalisations →</a>{insta_link(" &nbsp;·&nbsp; ")}</p>
 </div></section>
@@ -1033,6 +1056,7 @@ def couverture():
   {aside()}
 </div></section>
 """
+    html += reviews_band()
     html += faq_html(faq, "Questions fréquentes sur la rénovation de toiture")
     html += cta_band("Votre toiture a besoin d'un diagnostic ?")
     html += footer()
@@ -1086,6 +1110,7 @@ def charpente():
   {aside()}
 </div></section>
 """
+    html += reviews_band()
     html += faq_html(faq, "Questions fréquentes sur la charpente")
     html += cta_band()
     html += footer()
@@ -1142,6 +1167,7 @@ def zinguerie():
   {aside()}
 </div></section>
 """
+    html += reviews_band()
     html += faq_html(faq, "Questions fréquentes sur la zinguerie")
     html += cta_band()
     html += footer()
@@ -1212,6 +1238,7 @@ def renovation():
   {aside()}
 </div></section>
 """
+    html += reviews_band()
     html += faq_html(faq, "Questions fréquentes sur le remplacement de toiture")
     html += cta_band("Votre toiture a plus de 30 ans ?", "Faites-la diagnostiquer gratuitement par un couvreur certifié QUALIBAT et RGE.")
     html += footer()
@@ -1280,6 +1307,7 @@ def nettoyage():
   {aside()}
 </div></section>
 """
+    html += reviews_band()
     html += faq_html(faq, "Questions fréquentes sur le nettoyage de toiture")
     html += cta_band("Votre toit est envahi par la mousse ?", "Demandez un devis de nettoyage gratuit et sans engagement.")
     html += footer()
@@ -1349,6 +1377,7 @@ def maison_neuve():
   {aside("Vous faites construire ?")}
 </div></section>
 """
+    html += reviews_band()
     html += faq_html(faq, "Questions fréquentes sur la toiture d'une maison neuve")
     html += cta_band("Vous avez obtenu votre permis de construire ?", "Envoyez-nous vos plans : étude et devis gratuits pour la toiture de votre maison.")
     html += footer()
@@ -1384,7 +1413,7 @@ def isolation():
       <li><strong>Moins de dépenses de chauffage</strong> : la toiture est le premier poste de déperdition d'une maison non isolée.</li>
       <li><strong>Un vrai confort d'été</strong> : des combles habitables enfin vivables pendant les canicules.</li>
       <li><strong>Une maison mieux valorisée</strong> : l'isolation améliore l'étiquette du DPE, déterminante à la vente comme à la location.</li>
-      <li><strong>Des aides financières</strong> : parce que nous sommes certifiés RGE.</li>
+      <li><strong>Des aides financières</strong> : parce que nous sommes certifiés RGE (voir <a href="/aides-renovation-energetique/">aides et financement</a>).</li>
     </ul>
 
     <h2>Nos techniques d'isolation de toiture</h2>
@@ -1405,6 +1434,7 @@ def isolation():
   {aside("Isolation par un couvreur RGE")}
 </div></section>
 """
+    html += reviews_band()
     html += faq_html(faq, "Questions fréquentes sur l'isolation de toiture")
     html += cta_band("Envie d'une maison plus confortable ?", "Étude gratuite de l'isolation de votre toiture, aides comprises.")
     html += footer()
@@ -1468,6 +1498,7 @@ def zinc_bardage():
   {aside("Votre projet en zinc")}
 </div></section>
 """
+    html += reviews_band()
     html += faq_html(faq, "Questions fréquentes sur le zinc et le bardage")
     html += cta_band("Un projet d'architecte en zinc ?", "Envoyez-nous vos plans : étude technique et devis gratuits.")
     html += footer()
@@ -2286,6 +2317,7 @@ def copropriete():
   {aside("Syndics : pourquoi JMC ?")}
 </div></section>
 """
+    html += reviews_band()
     html += faq_html(faq, "Questions fréquentes des syndics et conseils syndicaux")
     html += cta_band("Un immeuble à faire diagnostiquer ?", "Visite, état des lieux et devis pour votre assemblée générale, gratuits.")
     html += footer()
@@ -2345,6 +2377,7 @@ def fenetres():
   {aside("Fenêtres de toit et lucarnes")}
 </div></section>
 """
+    html += reviews_band()
     html += faq_html(faq, "Questions fréquentes sur les fenêtres de toit et les lucarnes")
     html += cta_band("Plus de lumière sous vos toits ?", "Devis gratuit pour vos fenêtres de toit et lucarnes.")
     html += footer()
@@ -2503,6 +2536,7 @@ def _guide(url, crumb, title, desc, eyebrow, h1, lead, body, faq, svc_name, cta=
   {aside()}
 </div></section>
 """
+    html += reviews_band()
     html += faq_html(faq, f"Questions fréquentes – {crumb.lower()}")
     html += cta_band(*cta)
     html += footer()
@@ -2910,6 +2944,54 @@ def tuile():
            "Réfection complète, remaniage, remplacement de tuiles cassées ou changement d'aspect : nos couvreurs travaillent toutes les tuiles des maisons d'Île-de-France.",
            body, faq, "Couverture en tuiles",
            ("Votre toiture en tuiles a besoin d'un diagnostic ?", "Visite et devis gratuits par un couvreur certifié QUALIBAT."))
+
+
+def aides():
+    faq = [
+        ("Ai-je droit à une aide pour isoler ma toiture ?",
+         "Cela dépend de vos revenus, de votre logement (résidence principale, ancienneté) et du type de travaux. Pour connaître précisément vos droits, utilisez le simulateur officiel du site france-renov.gouv.fr ou contactez un Espace Conseil France Rénov'. Nous vous remettons de notre côté un devis conforme aux exigences des aides."),
+        ("Faut-il demander les aides avant de signer le devis ?",
+         "Oui, c'est essentiel : les primes CEE doivent être demandées avant la signature du devis, et le dossier MaPrimeRénov' doit être déposé avant le début des travaux. Faites donc votre demande dès réception de notre devis, avant de le signer."),
+        ("Pourquoi faut-il une entreprise RGE ?",
+         "Les principales aides à la rénovation énergétique (MaPrimeRénov', CEE, éco-prêt à taux zéro) ne sont accordées que si les travaux sont réalisés par une entreprise titulaire du label RGE. JMC Couverture est certifiée RGE et titulaire de l'ensemble des qualifications QUALIBAT en couverture."),
+        ("Une rénovation de toiture sans isolation est-elle aidée ?",
+         "En général non : les aides visent les travaux qui améliorent la performance énergétique. Refaire sa couverture est en revanche le meilleur moment pour isoler la toiture par l'extérieur (sarking) et rendre cette partie du chantier éligible."),
+        ("Les aides sont-elles cumulables ?",
+         "Certaines aides peuvent se cumuler (par exemple une prime CEE, l'éco-prêt à taux zéro et la TVA réduite), dans la limite des règles en vigueur. Les conditions changent régulièrement : vérifiez-les sur france-renov.gouv.fr au moment de votre projet."),
+    ]
+    body = f"""    <h2>Isoler sa toiture : des aides possibles avec une entreprise RGE</h2>
+    <p>L'isolation de la toiture est l'un des travaux les plus efficaces pour réduire vos dépenses de chauffage : une grande partie de la chaleur d'une maison mal isolée s'échappe par le toit. Parce que JMC Couverture est <strong>certifiée RGE</strong>, vos travaux d'isolation peuvent ouvrir droit à plusieurs aides, sous conditions.</p>
+    <h2>Les principales aides</h2>
+    <h3>MaPrimeRénov'</h3>
+    <p>Aide de l'État versée par l'Anah, dont le montant dépend de vos revenus et des travaux réalisés. Le dossier se dépose en ligne, avant le début des travaux.</p>
+    <h3>Les primes CEE (certificats d'économies d'énergie)</h3>
+    <p>Primes financées par les fournisseurs d'énergie, accessibles quels que soient vos revenus (montants plus élevés pour les ménages modestes). Elles doivent être demandées <strong>avant la signature du devis</strong>.</p>
+    <h3>L'éco-prêt à taux zéro</h3>
+    <p>Un prêt sans intérêts, accordé par les banques partenaires, pour financer le reste à charge de vos travaux de rénovation énergétique.</p>
+    <h3>La TVA à 5,5 %</h3>
+    <p>Les travaux d'amélioration énergétique d'un logement achevé depuis plus de deux ans bénéficient d'une TVA réduite, appliquée directement sur notre devis.</p>
+    <p class="small">Les conditions et les montants évoluent régulièrement. Pour connaître vos droits exacts, utilisez le simulateur officiel sur <a href="https://france-renov.gouv.fr" target="_blank" rel="noopener">france-renov.gouv.fr</a>.</p>
+    {cta_inline("Un projet d'isolation ?", "Visite, conseils et devis détaillé gratuits, conforme aux exigences des aides.")}
+    <h2>Les travaux concernés</h2>
+    <ul class="checks">
+      <li><a href="/isolation-combles-perdus/"><strong>Isolation des combles perdus</strong></a> par soufflage ou déroulage.</li>
+      <li><a href="/isolation-rampants/"><strong>Isolation des rampants</strong></a> et des combles aménagés.</li>
+      <li><a href="/isolation-toiture/"><strong>Isolation de toiture par l'extérieur</strong></a> (sarking), idéale lors d'une <a href="/renovation-toiture/">rénovation de toiture</a>.</li>
+    </ul>
+    <h2>Comment nous vous accompagnons</h2>
+    <ol class="steps">
+      <li><strong>Visite et conseil</strong><br>Nous vérifions vos combles et votre toiture et vous conseillons la solution la plus adaptée.</li>
+      <li><strong>Devis conforme</strong><br>Un devis détaillé avec les mentions exigées par les aides (isolant, résistance thermique, certification RGE).</li>
+      <li><strong>Vos demandes d'aides</strong><br>Vous déposez vos demandes avant de signer le devis ; nous vous fournissons les documents nécessaires.</li>
+      <li><strong>Travaux et factures</strong><br>Chantier propre et sécurisé, puis facture et attestations pour le versement des aides.</li>
+    </ol>"""
+    _guide("/aides-renovation-energetique/", "Aides et financement",
+           "Aides isolation de toiture : MaPrimeRénov', CEE, éco-PTZ | JMC",
+           "Isolation de toiture par une entreprise RGE : MaPrimeRénov', primes CEE, éco-prêt à taux zéro et TVA à 5,5 %. Conditions, démarches et devis gratuit.",
+           "Aides · Entreprise RGE", "Aides et financement pour isoler votre toiture",
+           "MaPrimeRénov', primes CEE, éco-prêt à taux zéro, TVA réduite : avec une entreprise RGE comme JMC, vos travaux d'isolation peuvent être aidés.",
+           body, faq, "Isolation de toiture éligible aux aides",
+           ("Un projet d'isolation ?", "Visite, conseils et devis gratuits par une entreprise RGE."))
 
 
 def debords():
@@ -3417,7 +3499,7 @@ def notfound():
 
 
 SITEMAP = [("/", "1.0"), ("/couverture/", "0.9"), ("/charpente/", "0.9"), ("/zinguerie/", "0.9"),
-           ("/renovation-toiture/", "0.95"), ("/nettoyage-toiture/", "0.95"), ("/toiture-maison-neuve/", "0.95"), ("/isolation-toiture/", "0.95"), ("/couverture-zinc-bardage/", "0.95"), ("/couvreur-copropriete-syndic/", "0.95"), ("/fenetre-de-toit-velux-lucarnes/", "0.9"), ("/couvreur-promotion-immobiliere/", "0.9"), ("/notre-methode-sav-qualite/", "0.8"), ("/qui-sommes-nous/", "0.7"), ("/questions-frequentes-toiture/", "0.8"), ("/chien-assis-lucarne/", "0.9"), ("/toiture-mansardee-brisis-terrasson/", "0.85"), ("/cheneau-noue-zinc/", "0.85"), ("/souche-cheminee-solin-abergement/", "0.85"), ("/etancheite-toiture-terrasse/", "0.9"), ("/isolation-combles-perdus/", "0.9"), ("/isolation-rampants/", "0.9"), ("/toiture-tuile/", "0.95"), ("/debord-de-toit-sous-face-finitions/", "0.85"), ("/auvent-marquise-sur-mesure/", "0.8"), ("/toiture-avant-panneaux-photovoltaiques/", "0.85"), ("/zones-intervention/", "0.7"), ("/nos-references/", "0.7"),
+           ("/renovation-toiture/", "0.95"), ("/nettoyage-toiture/", "0.95"), ("/toiture-maison-neuve/", "0.95"), ("/isolation-toiture/", "0.95"), ("/couverture-zinc-bardage/", "0.95"), ("/couvreur-copropriete-syndic/", "0.95"), ("/fenetre-de-toit-velux-lucarnes/", "0.9"), ("/couvreur-promotion-immobiliere/", "0.9"), ("/notre-methode-sav-qualite/", "0.8"), ("/qui-sommes-nous/", "0.7"), ("/questions-frequentes-toiture/", "0.8"), ("/chien-assis-lucarne/", "0.9"), ("/toiture-mansardee-brisis-terrasson/", "0.85"), ("/cheneau-noue-zinc/", "0.85"), ("/souche-cheminee-solin-abergement/", "0.85"), ("/etancheite-toiture-terrasse/", "0.9"), ("/isolation-combles-perdus/", "0.9"), ("/isolation-rampants/", "0.9"), ("/toiture-tuile/", "0.95"), ("/debord-de-toit-sous-face-finitions/", "0.85"), ("/auvent-marquise-sur-mesure/", "0.8"), ("/aides-renovation-energetique/", "0.85"), ("/toiture-avant-panneaux-photovoltaiques/", "0.85"), ("/zones-intervention/", "0.7"), ("/nos-references/", "0.7"),
            ("/contact/", "0.8")]
 
 
@@ -3501,6 +3583,6 @@ def write_qr_redirects():
 
 
 if __name__ == "__main__":
-    for fn in (home, couverture, charpente, zinguerie, renovation, nettoyage, maison_neuve, isolation, zinc_bardage, copropriete, fenetres, promotion, methode, chien_assis, mansarde, cheneau, cheminee, terrasse, photovoltaique, combles_perdus, rampants, tuile, debords, auvents, villes, depts, references, zones, contact, qui_sommes_nous, merci, mentions, notfound, faq_hub):
+    for fn in (home, couverture, charpente, zinguerie, renovation, nettoyage, maison_neuve, isolation, zinc_bardage, copropriete, fenetres, promotion, methode, chien_assis, mansarde, cheneau, cheminee, terrasse, photovoltaique, combles_perdus, rampants, tuile, aides, debords, auvents, villes, depts, references, zones, contact, qui_sommes_nous, merci, mentions, notfound, faq_hub):
         fn()
     seo_files()
