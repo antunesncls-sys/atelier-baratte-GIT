@@ -118,6 +118,12 @@ mails=[("1-Riz-Djondjon","rizdjondjon@gmail.com","Une proposition de site intern
 ("4c-Atelier-Antoine-dernier-message","atelier.dantoine@gmail.com",*old(A+'3-Dernier-message.txt'),None)]
 allt="# Mails Atelier NA\n"
 for n,to,s,b,att in mails:
+    b=b.replace("- Des ajustements jusqu'à ce que le site vous plaise.","- Deux séries de retouches comprises.")
+    if 'Ma proposition' in b:
+        if 'retouches' not in b:
+            b,k=re.subn(r"(Ma proposition[^\n]*\n(?:- [^\n]*\n)+)",r"\1- Deux séries de retouches comprises.\n",b,count=1); assert k
+        opt="textes" if "cordonnier" in b else "carte"
+        b,k=re.subn(r"(Le règlement se fait en deux fois[^\n]*\n)",r"\1\nEn option, je peux aussi m'occuper des mises à jour du site (%s, horaires, photos) pour 39 € HT par mois.\n"%opt,b,count=1); assert k
     b=re.sub(r"(1 950|780|1 170) €(?! HT)", r"\1 € HT", b)
     if att and 'en pièce jointe' not in b:
         b,k=re.subn(r'(https://\S+netlify\.app\S*\n)',r'\1\nVous trouverez aussi la présentation en PDF en pièce jointe.\n',b,count=1); assert k

@@ -30,8 +30,11 @@ Ma proposition : 1 950 € HT au forfait.
 - Le référencement local de base sur Google.
 - La mise en ligne sur votre nom de domaine.
 - Une séance pour vous montrer comment modifier la carte et les événements.
+- Deux séries de retouches comprises.
 
 Le règlement se fait en deux fois : 780 € HT à la commande et 1 170 € HT à la mise en ligne. Le nom de domaine coûte environ 15 € par an.
+
+En option, je peux aussi m'occuper des mises à jour du site (carte, horaires, photos) pour 39 € HT par mois.
 
 La carte, les prix et les événements de la maquette sont des exemples : je les remplacerai par les vôtres.
 
@@ -76,8 +79,11 @@ Ma proposition : 1 950 € HT au forfait.
 - Les liens vers TheFork, Deliveroo et vos deux comptes Instagram.
 - Le référencement local de base sur Google.
 - La mise en ligne et les mentions légales.
+- Deux séries de retouches comprises.
 
 Le règlement se fait en deux fois : 780 € HT à la commande et 1 170 € HT à la mise en ligne. Le nom de domaine coûte environ 15 € par an.
+
+En option, je peux aussi m'occuper des mises à jour du site (carte, horaires, photos) pour 39 € HT par mois.
 
 Dans la maquette, les horaires et certains contenus sont des exemples, à confirmer avec vous.
 
@@ -119,8 +125,11 @@ Ma proposition : 1 950 € HT au forfait.
 - Les liens vers Instagram, WhatsApp et le plan d'accès.
 - Le référencement local de base, pour bien apparaître quand on cherche un restaurant portugais au Perreux.
 - La mise en ligne et les mentions légales.
+- Deux séries de retouches comprises.
 
 Le règlement se fait en deux fois : 780 € HT à la commande et 1 170 € HT à la mise en ligne. Le nom de domaine coûte environ 15 € par an.
+
+En option, je peux aussi m'occuper des mises à jour du site (carte, horaires, photos) pour 39 € HT par mois.
 
 Dans la maquette, la carte, les prix et les soirées sont des exemples : je les remplacerai par les vôtres.
 
@@ -162,9 +171,11 @@ Ma proposition : 1 950 € HT au forfait, tout compris.
 - Le formulaire de devis relié à votre email.
 - Le référencement local de base, pour bien apparaître quand on cherche un cordonnier à Paris 8e.
 - La mise en ligne et les mentions légales.
-- Des ajustements jusqu'à ce que le site vous plaise.
+- Deux séries de retouches comprises.
 
 Le règlement se fait en deux fois : 780 € HT à la commande et 1 170 € HT à la mise en ligne. Le nom de domaine coûte environ 15 € par an. L'hébergement ne coûte rien.
+
+En option, je peux aussi m'occuper des mises à jour du site (textes, horaires, photos) pour 39 € HT par mois.
 
 Je peux passer à l'atelier pour vous montrer la maquette et prendre quelques photos de votre travail. Quel moment vous arrangerait ?
 
