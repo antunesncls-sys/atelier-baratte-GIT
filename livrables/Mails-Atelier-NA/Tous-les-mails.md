@@ -23,7 +23,7 @@ Ce que ce site vous apporte :
 - Vos infos pratiques toujours sous la main : horaires, « Ouvert » ou « Fermé » en direct, plan d'accès, téléphone.
 - Un site pensé pour le mobile, là où vos clients vous cherchent.
 
-Ma proposition : 1 950 € au forfait.
+Ma proposition : 1 950 € HT au forfait.
 - Le site sur mesure, avec votre carte, vos formules et vos événements.
 - Les liens vers la réservation, Uber Eats, Instagram et Facebook.
 - Un formulaire de contact pour les groupes, les privatisations et le traiteur.
@@ -31,7 +31,7 @@ Ma proposition : 1 950 € au forfait.
 - La mise en ligne sur votre nom de domaine.
 - Une séance pour vous montrer comment modifier la carte et les événements.
 
-Le règlement se fait en deux fois : 780 € à la commande et 1 170 € à la mise en ligne. Le nom de domaine coûte environ 15 € par an.
+Le règlement se fait en deux fois : 780 € HT à la commande et 1 170 € HT à la mise en ligne. Le nom de domaine coûte environ 15 € par an.
 
 La carte, les prix et les événements de la maquette sont des exemples : je les remplacerai par les vôtres.
 
@@ -69,13 +69,13 @@ Ce que ce site vous apporte :
 - Un formulaire pour les groupes, les privatisations et les planches.
 - Une version mobile pour réserver, appeler ou venir en un geste.
 
-Ma proposition : 1 950 € au forfait.
+Ma proposition : 1 950 € HT au forfait.
 - Le site sur mesure pour vos deux restaurants, adapté au mobile.
 - Les liens vers TheFork, Deliveroo et vos deux comptes Instagram.
 - Le référencement local de base sur Google.
 - La mise en ligne et les mentions légales.
 
-Le règlement se fait en deux fois : 780 € à la commande et 1 170 € à la mise en ligne. Le nom de domaine coûte environ 15 € par an.
+Le règlement se fait en deux fois : 780 € HT à la commande et 1 170 € HT à la mise en ligne. Le nom de domaine coûte environ 15 € par an.
 
 Dans la maquette, les horaires et certains contenus sont des exemples, à confirmer avec vous.
 
@@ -110,13 +110,13 @@ Ce que ce site vous apporte :
 - Vos soirées du week-end mises en avant, avec un agenda.
 - Un site pensé pour le mobile, là où vos clients vous cherchent.
 
-Ma proposition : 1 950 € au forfait.
+Ma proposition : 1 950 € HT au forfait.
 - Le site sur mesure, adapté au mobile, avec votre carte et vos photos.
 - Les liens vers Instagram, WhatsApp et le plan d'accès.
 - Le référencement local de base, pour bien apparaître quand on cherche un restaurant portugais au Perreux.
 - La mise en ligne et les mentions légales.
 
-Le règlement se fait en deux fois : 780 € à la commande et 1 170 € à la mise en ligne. Le nom de domaine coûte environ 15 € par an.
+Le règlement se fait en deux fois : 780 € HT à la commande et 1 170 € HT à la mise en ligne. Le nom de domaine coûte environ 15 € par an.
 
 Dans la maquette, la carte, les prix et les soirées sont des exemples : je les remplacerai par les vôtres.
 
@@ -151,14 +151,14 @@ Ce que ce site vous apporte :
 - Un site pensé pour le mobile, là où vos clients vous cherchent.
 - Votre presse mise en avant : Vogue, GQ, le guide d'Inès de la Fressange.
 
-Ma proposition : 1 950 € au forfait, tout compris.
+Ma proposition : 1 950 € HT au forfait, tout compris.
 - Le site sur mesure, adapté au mobile, avec vos textes et vos photos.
 - Le formulaire de devis relié à votre email.
 - Le référencement local de base, pour bien apparaître quand on cherche un cordonnier à Paris 8e.
 - La mise en ligne et les mentions légales.
 - Des ajustements jusqu'à ce que le site vous plaise.
 
-Le règlement se fait en deux fois : 780 € à la commande et 1 170 € à la mise en ligne. Le nom de domaine coûte environ 15 € par an. L'hébergement ne coûte rien.
+Le règlement se fait en deux fois : 780 € HT à la commande et 1 170 € HT à la mise en ligne. Le nom de domaine coûte environ 15 € par an. L'hébergement ne coûte rien.
 
 Je peux passer à l'atelier pour vous montrer la maquette et prendre quelques photos de votre travail. Quel moment vous arrangerait ?
 
@@ -182,7 +182,7 @@ https://atelier-antoine-maquette.netlify.app
 
 Le plus simple est de l'ouvrir sur votre téléphone : c'est là que la plupart de vos futurs clients la verront.
 
-Tout est modifiable, des textes aux couleurs en passant par les prestations mises en avant. Le forfait reste à 1 950 €, mise en ligne comprise.
+Tout est modifiable, des textes aux couleurs en passant par les prestations mises en avant. Le forfait reste à 1 950 € HT, mise en ligne comprise.
 
 Je peux passer à l'atelier quand cela vous arrange, en quinze minutes.
 
