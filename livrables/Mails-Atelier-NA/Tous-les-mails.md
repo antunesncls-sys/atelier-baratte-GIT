@@ -62,6 +62,8 @@ En visitant cdp-paris.fr, j'ai relevé quelques points qui peuvent freiner vos c
 Je me suis donc permis de vous préparer une maquette, sans engagement :
 https://cdp-paris-maquette.netlify.app
 
+Vous trouverez aussi la présentation en PDF en pièce jointe.
+
 Ce que ce site vous apporte :
 - Vos deux adresses, CDP Lazare et Churrasqueira do Povo, chacune avec son statut « Ouvert » ou « Fermé » en direct.
 - Votre carte classée par onglets, avec vos prix.
@@ -103,6 +105,8 @@ J'ai découvert Ô Naco sur Instagram, et félicitations pour votre ouverture au
 Je me suis donc permis de vous préparer une maquette, sans engagement, avec votre logo et vos couleurs :
 https://onaco-maquette.netlify.app
 
+Vous trouverez aussi la présentation en PDF en pièce jointe.
+
 Ce que ce site vous apporte :
 - La réservation par SMS ou WhatsApp : le client remplit le formulaire et le message arrive tout prêt sur votre téléphone.
 - Vos horaires en direct : « Ouvert » ou « Fermé » selon l'heure, y compris jusqu'à 2h le vendredi et le samedi.
@@ -143,6 +147,8 @@ En découvrant votre atelier de la rue de Miromesnil et votre savoir-faire en re
 
 Je me suis donc permis de vous préparer une maquette, sans engagement :
 https://atelier-antoine-maquette.netlify.app
+
+Vous trouverez aussi la présentation en PDF en pièce jointe.
 
 Ce que ce site vous apporte :
 - Une image à la hauteur de votre métier : un style cuir et laiton, élégant, qui met en valeur le cousu main et votre parcours, de l'Espagne à l'Angleterre puis à Miromesnil.
