@@ -41,7 +41,7 @@ Bien cordialement,
 
 Nicolas [NOM]
 Atelier NA · Création de sites internet
-[TÉLÉPHONE]
+[TÉLÉPHONE] · atelier.na@outlook.fr
 
 ---
 
@@ -85,7 +85,7 @@ Bien cordialement,
 
 Nicolas [NOM]
 Atelier NA · Création de sites internet
-[TÉLÉPHONE]
+[TÉLÉPHONE] · atelier.na@outlook.fr
 
 ---
 
@@ -126,7 +126,7 @@ Bien cordialement,
 
 Nicolas [NOM]
 Atelier NA · Création de sites internet
-[TÉLÉPHONE]
+[TÉLÉPHONE] · atelier.na@outlook.fr
 
 ---
 
@@ -166,7 +166,7 @@ Bien cordialement,
 
 Nicolas [NOM]
 Atelier NA · Création de sites internet
-[TÉLÉPHONE]
+[TÉLÉPHONE] · atelier.na@outlook.fr
 
 ---
 
@@ -190,7 +190,7 @@ Bien cordialement,
 
 Nicolas [NOM]
 Atelier NA · Création de sites internet
-[TÉLÉPHONE]
+[TÉLÉPHONE] · atelier.na@outlook.fr
 
 ---
 
@@ -214,4 +214,4 @@ Bien cordialement,
 
 Nicolas [NOM]
 Atelier NA · Création de sites internet
-[TÉLÉPHONE]
+[TÉLÉPHONE] · atelier.na@outlook.fr
