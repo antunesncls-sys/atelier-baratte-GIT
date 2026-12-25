@@ -4,7 +4,7 @@
 
 ## 1-Riz-Djondjon
 
-**À :** [ADRESSE]  
+**À :** rizdjondjon@gmail.com  
 **Objet :** Une proposition de site internet pour Riz Djondjon
 
 Bonjour [PRÉNOM],
@@ -23,7 +23,7 @@ Ce que ce site vous apporte :
 - Vos infos pratiques toujours sous la main : horaires, « Ouvert » ou « Fermé » en direct, plan d'accès, téléphone.
 - Un site pensé pour le mobile, là où vos clients vous cherchent.
 
-Ma proposition : 2 800 € au forfait.
+Ma proposition : 1 950 € au forfait.
 - Le site sur mesure, avec votre carte, vos formules et vos événements.
 - Les liens vers la réservation, Uber Eats, Instagram et Facebook.
 - Un formulaire de contact pour les groupes, les privatisations et le traiteur.
@@ -31,7 +31,7 @@ Ma proposition : 2 800 € au forfait.
 - La mise en ligne sur votre nom de domaine.
 - Une séance pour vous montrer comment modifier la carte et les événements.
 
-Le règlement se fait en deux fois : 1 120 € à la commande et 1 680 € à la mise en ligne. Le nom de domaine coûte environ 15 € par an.
+Le règlement se fait en deux fois : 780 € à la commande et 1 170 € à la mise en ligne. Le nom de domaine coûte environ 15 € par an.
 
 La carte, les prix et les événements de la maquette sont des exemples : je les remplacerai par les vôtres.
 
@@ -39,9 +39,9 @@ Auriez-vous quinze minutes pour que je vous la montre au restaurant ? Quel momen
 
 Bien cordialement,
 
-Nicolas [NOM]
+Nicolas Antunes
 Atelier NA · Création de sites internet
-[TÉLÉPHONE] · atelier.na@outlook.fr
+07 61 70 53 59 · atelier.na@outlook.fr
 
 ---
 
@@ -69,13 +69,13 @@ Ce que ce site vous apporte :
 - Un formulaire pour les groupes, les privatisations et les planches.
 - Une version mobile pour réserver, appeler ou venir en un geste.
 
-Ma proposition : [PRIX À CONFIRMER] au forfait.
+Ma proposition : 1 950 € au forfait.
 - Le site sur mesure pour vos deux restaurants, adapté au mobile.
 - Les liens vers TheFork, Deliveroo et vos deux comptes Instagram.
 - Le référencement local de base sur Google.
 - La mise en ligne et les mentions légales.
 
-Le règlement se fait en deux fois : 40 % à la commande, le solde à la mise en ligne. Le nom de domaine coûte environ 15 € par an.
+Le règlement se fait en deux fois : 780 € à la commande et 1 170 € à la mise en ligne. Le nom de domaine coûte environ 15 € par an.
 
 Dans la maquette, les horaires et certains contenus sont des exemples, à confirmer avec vous.
 
@@ -83,9 +83,9 @@ Je peux passer au restaurant pour vous la présenter en quinze minutes. Quel mom
 
 Bien cordialement,
 
-Nicolas [NOM]
+Nicolas Antunes
 Atelier NA · Création de sites internet
-[TÉLÉPHONE] · atelier.na@outlook.fr
+07 61 70 53 59 · atelier.na@outlook.fr
 
 ---
 
@@ -110,13 +110,13 @@ Ce que ce site vous apporte :
 - Vos soirées du week-end mises en avant, avec un agenda.
 - Un site pensé pour le mobile, là où vos clients vous cherchent.
 
-Ma proposition : [PRIX À CONFIRMER] au forfait.
+Ma proposition : 1 950 € au forfait.
 - Le site sur mesure, adapté au mobile, avec votre carte et vos photos.
 - Les liens vers Instagram, WhatsApp et le plan d'accès.
 - Le référencement local de base, pour bien apparaître quand on cherche un restaurant portugais au Perreux.
 - La mise en ligne et les mentions légales.
 
-Le règlement se fait en deux fois : 40 % à la commande, le solde à la mise en ligne. Le nom de domaine coûte environ 15 € par an.
+Le règlement se fait en deux fois : 780 € à la commande et 1 170 € à la mise en ligne. Le nom de domaine coûte environ 15 € par an.
 
 Dans la maquette, la carte, les prix et les soirées sont des exemples : je les remplacerai par les vôtres.
 
@@ -124,15 +124,15 @@ Je peux passer au restaurant pour vous la montrer en quinze minutes. Quel moment
 
 Bien cordialement,
 
-Nicolas [NOM]
+Nicolas Antunes
 Atelier NA · Création de sites internet
-[TÉLÉPHONE] · atelier.na@outlook.fr
+07 61 70 53 59 · atelier.na@outlook.fr
 
 ---
 
 ## 4-Atelier-Antoine
 
-**À :** [ADRESSE]  
+**À :** atelier.dantoine@gmail.com  
 **Objet :** Une proposition de site pour L'Atelier d'Antoine (maquette à voir)
 
 Bonjour Monsieur,
@@ -151,28 +151,28 @@ Ce que ce site vous apporte :
 - Un site pensé pour le mobile, là où vos clients vous cherchent.
 - Votre presse mise en avant : Vogue, GQ, le guide d'Inès de la Fressange.
 
-Ma proposition : 1 650 € au forfait, tout compris.
+Ma proposition : 1 950 € au forfait, tout compris.
 - Le site sur mesure, adapté au mobile, avec vos textes et vos photos.
 - Le formulaire de devis relié à votre email.
 - Le référencement local de base, pour bien apparaître quand on cherche un cordonnier à Paris 8e.
 - La mise en ligne et les mentions légales.
 - Des ajustements jusqu'à ce que le site vous plaise.
 
-Le règlement se fait en deux fois : 660 € à la commande et 990 € à la mise en ligne. Le nom de domaine coûte environ 15 € par an. L'hébergement ne coûte rien.
+Le règlement se fait en deux fois : 780 € à la commande et 1 170 € à la mise en ligne. Le nom de domaine coûte environ 15 € par an. L'hébergement ne coûte rien.
 
 Je peux passer à l'atelier pour vous montrer la maquette et prendre quelques photos de votre travail. Quel moment vous arrangerait ?
 
 Bien cordialement,
 
-Nicolas [NOM]
+Nicolas Antunes
 Atelier NA · Création de sites internet
-[TÉLÉPHONE] · atelier.na@outlook.fr
+07 61 70 53 59 · atelier.na@outlook.fr
 
 ---
 
 ## 4b-Atelier-Antoine-relance
 
-**À :** [ADRESSE]  
+**À :** atelier.dantoine@gmail.com  
 **Objet :** Re : Une proposition de site pour L'Atelier d'Antoine
 
 Bonjour Monsieur,
@@ -182,21 +182,21 @@ https://atelier-antoine-maquette.netlify.app
 
 Le plus simple est de l'ouvrir sur votre téléphone : c'est là que la plupart de vos futurs clients la verront.
 
-Tout est modifiable, des textes aux couleurs en passant par les prestations mises en avant. Le forfait reste à 1 650 €, mise en ligne comprise.
+Tout est modifiable, des textes aux couleurs en passant par les prestations mises en avant. Le forfait reste à 1 950 €, mise en ligne comprise.
 
 Je peux passer à l'atelier quand cela vous arrange, en quinze minutes.
 
 Bien cordialement,
 
-Nicolas [NOM]
+Nicolas Antunes
 Atelier NA · Création de sites internet
-[TÉLÉPHONE] · atelier.na@outlook.fr
+07 61 70 53 59 · atelier.na@outlook.fr
 
 ---
 
 ## 4c-Atelier-Antoine-dernier-message
 
-**À :** [ADRESSE]  
+**À :** atelier.dantoine@gmail.com  
 **Objet :** Dernier petit mot au sujet de votre site
 
 Bonjour Monsieur,
@@ -212,6 +212,6 @@ Je vous souhaite une excellente fin d'année.
 
 Bien cordialement,
 
-Nicolas [NOM]
+Nicolas Antunes
 Atelier NA · Création de sites internet
-[TÉLÉPHONE] · atelier.na@outlook.fr
+07 61 70 53 59 · atelier.na@outlook.fr
