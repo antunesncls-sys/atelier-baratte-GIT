@@ -1,0 +1,60 @@
+{
+ "beats": [
+  {
+   "img": "brand/photos/projets/groslay-rue-avant-repere.jpg",
+   "audio": "reels/voix/groslay-0.mp3",
+   "text": "Regardez bien cette clôture.",
+   "fit": true,
+   "tag": "CAS CLIENT"
+  },
+  {
+   "img": "brand/photos/projets/groslay-rue-avant-video.jpg",
+   "audio": "reels/voix/groslay-1.mp3",
+   "text": "Derrière, le propriétaire veut un garage pour deux voitures.",
+   "from": 0.42,
+   "to": 0.62,
+   "cy": 0.7,
+   "tag": "CAS CLIENT"
+  },
+  {
+   "img": "brand/photos/projets/groslay-3d-garage.jpg",
+   "audio": "reels/voix/groslay-2.mp3",
+   "text": "Mais au fond de l'allée, contre la limite du voisin.",
+   "fit": true,
+   "tag": "IMAGE DU PROJET"
+  },
+  {
+   "img": "brand/photos/projets/groslay-3d-dessus.jpg",
+   "audio": "reels/voix/groslay-3.mp3",
+   "text": "Donc on a tout dessiné : 49 m², et un mur de 1,90 m.",
+   "fit": true,
+   "tag": "IMAGE DU PROJET"
+  },
+  {
+   "img": "brand/photos/projets/groslay-3d-portail.jpg",
+   "audio": "reels/voix/groslay-4.mp3",
+   "text": "Et le portail passe de 3 à 4 mètres.",
+   "fit": true,
+   "tag": "IMAGE DU PROJET"
+  },
+  {
+   "img": "brand/photos/projets/groslay-rue-apres.jpg",
+   "audio": "reels/voix/groslay-5.mp3",
+   "text": "Le dossier : un permis de construire.",
+   "from": 0.5,
+   "to": 0.6,
+   "cy": 0.7,
+   "tag": "IMAGE DU PROJET"
+  },
+  {
+   "img": "brand/photos/projets/groslay-rue-apres.jpg",
+   "audio": "reels/voix/groslay-6.mp3",
+   "text": "Un garage en limite chez vous ? Écrivez « GARAGE » en commentaire.",
+   "from": 0.6,
+   "to": 0.55,
+   "cy": 0.7,
+   "tag": "IMAGE DU PROJET",
+   "cta": true
+  }
+ ]
+}

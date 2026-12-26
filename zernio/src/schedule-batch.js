@@ -73,8 +73,8 @@ const platformData = (platform, post) => {
   if (platform === 'instagram' && LOCATIONS[post.city]) data.locationId = LOCATIONS[post.city];
   if (platform === 'facebook' && post.format === 'reel') data.contentType = 'reel';
   // Reel Instagram : musique du catalogue Instagram (post.igAudio = audioId, voir musiques/instagram.json).
-  // Le son de la vidéo (muet) est coupé. Demande un compte Instagram connecté via Facebook Login.
-  if (platform === 'instagram' && post.format === 'reel' && post.igAudio) data.audioConfiguration = { audioId: post.igAudio, audioVolume: 100, videoVolume: 0 };
+  // Le son de la vidéo (muet) est coupé ; avec une voix (post.voice), la musique passe en fond. Demande un compte Instagram connecté via Facebook Login.
+  if (platform === 'instagram' && post.format === 'reel' && post.igAudio) data.audioConfiguration = post.voice ? { audioId: post.igAudio, audioVolume: 12, videoVolume: 100 } : { audioId: post.igAudio, audioVolume: 100, videoVolume: 0 };
   // TikTok (compte Business) : les brouillons n'arrivent pas dans l'application, on publie donc directement,
   // avec un titre de la bibliothèque commerciale TikTok (post.music = clip.id, voir accounts.listTikTokCommercialMusic).
   if (platform === 'tiktok') {
