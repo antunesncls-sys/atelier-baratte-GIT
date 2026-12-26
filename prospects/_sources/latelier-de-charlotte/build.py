@@ -72,7 +72,7 @@ h2{font-size:clamp(44px,7vw,112px)}button,input{font:inherit;color:inherit}
 .avis{background:var(--petrole);color:#f6f1f0;padding:clamp(80px,9vw,150px) var(--m)}.avis .in{max-width:1592px;margin:auto}
 .avis .tete{display:flex;align-items:center;gap:clamp(24px,4vw,64px);flex-wrap:wrap}.carte{display:inline-grid;place-items:center;font:400 clamp(90px,15vw,250px)/1 Pochoir;color:var(--encre);width:1.02em;height:1.2em;background:var(--c);transform:rotate(var(--r))}
 .avis h2{font-size:clamp(38px,5.4vw,88px);flex:1;min-width:min(100%,6em)}
-.avis .in>p{border-top:2px solid;padding-top:20px}.dits{columns:3 300px;column-gap:clamp(28px,4vw,70px);margin-top:clamp(50px,6vw,100px)}.dits blockquote{break-inside:avoid;margin:0 0 44px;font-size:20px;line-height:1.45}.dits footer{font-size:16px;margin-top:10px;opacity:.85}
+.avis .in>p{margin-top:40px;border-top:2px solid;padding-top:20px}.dits{columns:3 300px;column-gap:clamp(28px,4vw,70px);margin-top:clamp(50px,6vw,100px)}.dits blockquote{break-inside:avoid;margin:0 0 44px;font-size:20px;line-height:1.45}.dits footer{font-size:16px;margin-top:10px;opacity:.85}
 /* demande */
 .dem{background:var(--orange);padding:clamp(80px,9vw,150px) var(--m)}.dem .in{max-width:1592px;margin:auto;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(40px,6vw,110px);align-items:start}
 .dem h2{grid-column:1/-1}.dem fieldset{border:0;margin:0 0 30px;padding:0}.dem legend,.dem label.l{font-weight:700;padding:0;margin-bottom:12px;display:block}

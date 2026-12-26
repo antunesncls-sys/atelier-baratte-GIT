@@ -1,0 +1,6 @@
+const{chromium}=require('playwright');(async()=>{const b=await chromium.launch();const U='http://localhost:8125';
+for(const[n,w,h,l]of[['d',1440,900,[['hero','/'],['nu','/'],['mur','/','.mur',-60],['avis','/','.avis',50],['dem','/','.dem',40],['volt','/refection-fauteuil-voltaire/']]],['m',390,844,[['hero','/'],['nu','/'],['dem','/','.dem',20]]]]){
+const c=await b.newContext({viewport:{width:w,height:h},deviceScaleFactor:n=='d'?1.6:2,locale:'fr-FR'});for(const[k,u,s,d=0]of l){const p=await c.newPage();await p.goto(U+u);await p.waitForTimeout(1500);
+if(k=='nu'||s){await p.evaluate(([k,s,d])=>{const e=document.querySelector(s||'.nu');document.querySelectorAll('img').forEach(i=>i.loading='eager');const y=e.getBoundingClientRect().top+scrollY;scrollTo({top:k=='nu'?y+(e.offsetHeight-innerHeight)*.3:y+d,behavior:'instant'})},[k,s,d]);await p.waitForTimeout(300);
+if(k=='dem'){for(const v of['Un fauteuil','Le tissu est usé'])await p.check(`[value="${v}"]`,{force:true});await p.fill('#ville','Nogent');await p.evaluate(d=>scrollTo({top:document.querySelector('.dem').getBoundingClientRect().top+scrollY+d,behavior:'instant'}),d)}await p.waitForTimeout(1800)}
+await p.screenshot({path:`shots/latelier-de-charlotte-${n}-${k}.jpg`,type:'jpeg',quality:88})}}await b.close()})()
