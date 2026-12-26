@@ -38,13 +38,14 @@ body { background: transparent; padding: 0; gap: 0; }
 .brand { position: absolute; left: 80px; top: 244px; display: flex; align-items: center; gap: 14px; font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 28px; letter-spacing: .22em; text-shadow: 0 2px 12px rgba(0,0,0,.6); }
 .brand img { width: 44px; height: 44px; }
 .tag { position: absolute; right: 150px; top: 246px; font-family: 'IBM Plex Mono', monospace; font-size: 24px; letter-spacing: .14em; padding: 9px 16px; border-radius: 4px; background: var(--acc); }
+.kick { position: absolute; left: 80px; top: 314px; font-family: 'IBM Plex Mono', monospace; font-size: 24px; letter-spacing: .14em; padding: 9px 16px; border-radius: 4px; background: rgba(11,12,15,.72); border: 1px solid rgba(255,255,255,.35); }
 .say { text-transform: none; position: absolute; left: 80px; right: 150px; bottom: 500px; font-family: var(--display); font-weight: var(--display-weight); letter-spacing: var(--display-track); font-size: 74px; line-height: 1.08; text-shadow: 0 3px 22px rgba(0,0,0,.75); }
 .say.long { font-size: 60px; }
 .say em { font-style: normal; color: var(--acc-l); }
 .site { position: absolute; left: 80px; bottom: 500px; font-family: 'IBM Plex Mono', monospace; font-size: 30px; letter-spacing: .1em; color: #d5d9dd; }
 .cta .say { bottom: 580px; }
 </style></head><body>
-${cfg.beats.map((b, i) => `<div class="ov${b.fit ? ' fit' : ''}${b.cta ? ' cta' : ''}" id="b${i}"><span class="brand"><img src="brand/logo-mark.png" alt="">CONSTRUISEZ</span>${b.tag ? `<span class="tag">${b.tag}</span>` : ''}<div class="say${b.text.length > 70 ? ' long' : ''}">${caption(b)}</div>${b.cta ? '<div class="site">construisez.fr · devis sous 24 h</div>' : ''}</div>`).join('\n')}
+${cfg.beats.map((b, i) => `<div class="ov${b.fit ? ' fit' : ''}${b.cta ? ' cta' : ''}" id="b${i}"><span class="brand"><img src="brand/logo-mark.png" alt="">CONSTRUISEZ</span>${cfg.kicker ? `<span class="kick">${cfg.kicker}</span>` : ''}${b.tag ? `<span class="tag">${b.tag}</span>` : ''}<div class="say${b.text.length > 70 ? ' long' : ''}">${caption(b)}</div>${b.cta ? '<div class="site">construisez.fr · devis sous 24 h</div>' : ''}</div>`).join('\n')}
 </body></html>`;
 
 (async () => {

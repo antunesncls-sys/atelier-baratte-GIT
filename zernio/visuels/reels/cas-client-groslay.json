@@ -1,60 +1,78 @@
 {
+ "kicker": "CAS CLIENT · GROSLAY (95)",
  "beats": [
   {
-   "img": "brand/photos/projets/groslay-rue-avant-repere.jpg",
+   "img": "brand/photos/projets/groslay-rendu-apres.jpg",
    "audio": "reels/voix/groslay-0.mp3",
-   "text": "Regardez bien cette clôture.",
-   "fit": true,
-   "tag": "CAS CLIENT"
+   "text": "Un garage collé au terrain du voisin : on a le droit ?",
+   "from": 0.5,
+   "to": 0.58,
+   "cy": 0.62,
+   "tag": "IMAGE DU PROJET"
+  },
+  {
+   "img": "brand/photos/projets/groslay-rendu-apres.jpg",
+   "audio": "reels/voix/groslay-1.mp3",
+   "text": "Oui, si le PLU de la commune le permet.",
+   "from": 0.62,
+   "to": 0.72,
+   "cy": 0.62,
+   "tag": "IMAGE DU PROJET"
   },
   {
    "img": "brand/photos/projets/groslay-rue-avant-video.jpg",
-   "audio": "reels/voix/groslay-1.mp3",
-   "text": "Derrière, le propriétaire veut un garage pour deux voitures.",
-   "from": 0.42,
-   "to": 0.62,
-   "cy": 0.7,
-   "tag": "CAS CLIENT"
-  },
-  {
-   "img": "brand/photos/projets/groslay-3d-garage.jpg",
    "audio": "reels/voix/groslay-2.mp3",
-   "text": "Mais au fond de l'allée, contre la limite du voisin.",
-   "fit": true,
-   "tag": "IMAGE DU PROJET"
+   "text": "Mais le vrai sujet, ce n'est pas la limite.",
+   "from": 0.46,
+   "to": 0.58,
+   "cy": 0.7,
+   "tag": "AVANT"
   },
   {
-   "img": "brand/photos/projets/groslay-3d-dessus.jpg",
+   "img": "brand/photos/projets/groslay-rendu-apres.jpg",
    "audio": "reels/voix/groslay-3.mp3",
-   "text": "Donc on a tout dessiné : 49 m², et un mur de 1,90 m.",
-   "fit": true,
-   "tag": "IMAGE DU PROJET"
-  },
-  {
-   "img": "brand/photos/projets/groslay-3d-portail.jpg",
-   "audio": "reels/voix/groslay-4.mp3",
-   "text": "Et le portail passe de 3 à 4 mètres.",
-   "fit": true,
-   "tag": "IMAGE DU PROJET"
-  },
-  {
-   "img": "brand/photos/projets/groslay-rue-apres.jpg",
-   "audio": "reels/voix/groslay-5.mp3",
-   "text": "Le dossier : un permis de construire.",
-   "from": 0.5,
+   "text": "C'est la taille : séparé de la maison, au-delà de 20 m², il faut un permis de construire.",
+   "from": 0.55,
    "to": 0.6,
-   "cy": 0.7,
+   "cy": 0.62,
    "tag": "IMAGE DU PROJET"
   },
   {
-   "img": "brand/photos/projets/groslay-rue-apres.jpg",
-   "audio": "reels/voix/groslay-6.mp3",
-   "text": "Un garage en limite chez vous ? Écrivez « GARAGE » en commentaire.",
-   "from": 0.6,
-   "to": 0.55,
+   "img": "brand/photos/projets/groslay-rue-avant-video.jpg",
+   "audio": "reels/voix/groslay-4.mp3",
+   "text": "Et il y a un détail que presque tout le monde oublie.",
+   "from": 0.62,
+   "to": 0.5,
    "cy": 0.7,
+   "tag": "AVANT"
+  },
+  {
+   "img": "brand/photos/projets/groslay-rendu-apres.jpg",
+   "audio": "reels/voix/groslay-5.mp3",
+   "text": "Le portail. Ici, il passe de 3 à 4 mètres, dans le même dossier.",
+   "from": 0.78,
+   "to": 0.88,
+   "cy": 0.62,
+   "tag": "IMAGE DU PROJET"
+  },
+  {
+   "img": "brand/photos/projets/groslay-rendu-apres.jpg",
+   "audio": "reels/voix/groslay-6.mp3",
+   "text": "Un garage en projet ? Écrivez « GARAGE » en commentaire.",
+   "from": 0.3,
+   "to": 0.38,
+   "cy": 0.62,
    "tag": "IMAGE DU PROJET",
    "cta": true
+  },
+  {
+   "img": "brand/photos/projets/groslay-rendu-apres.jpg",
+   "audio": "reels/voix/groslay-7.mp3",
+   "text": "À Groslay : 49 m², un mur de 1,90 m en limite. Un seul permis de construire.",
+   "from": 0.4,
+   "to": 0.62,
+   "cy": 0.62,
+   "tag": "IMAGE DU PROJET"
   }
  ]
 }

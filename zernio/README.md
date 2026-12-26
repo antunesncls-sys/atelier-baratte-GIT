@@ -162,6 +162,9 @@ un léger mouvement de caméra, le sous-titre synchronisé sur la voix, « MAIS 
 - Les voix sont dans `visuels/reels/voix/` (une ligne par fichier, générées avec vidIQ, voix française « Guillaume »). Le texte parlé est dans `voix/scripts.json`.
 - Dans le fichier de posts, `voice: true` garde la voix à plein volume sur TikTok et passe la musique en fond.
 - Les images de projet (rendus) portent la mention « IMAGE DU PROJET ».
+- Pas de vue 3D brute du dossier (fond blanc, herbe plate) dans une vidéo : on part du photomontage d'insertion et on en fait un rendu réaliste, volumes et ouvertures conservés (`*-rendu-apres`).
+- `"kicker": "CAS CLIENT · VILLE (00)"` en tête du fichier ajoute une étiquette sous le logo, sur toutes les images.
+- Structure des vidéos « Cas client » (demandée par Nicolas le 26/12/2026) : accroche → valeur → boucle de curiosité → valeur → boucle → valeur → appel à l'action → résolution. On donne la réponse, l'appel à l'action passe avant la dernière information, et la dernière boucle est toujours refermée. Exemple : `visuels/reels/cas-client-groslay.json`.
 
 ## Hashtags
 
