@@ -1,4 +1,5 @@
-import json
+import json,os,re
+BASE='https://the-bakiry-maquette.netlify.app'
 logo=open('logo.svg').read(); 
 L=lambda t:logo.replace('<svg ',f'<svg role="img" aria-label="{t}" ',1)
 faq=[("Où se trouve The Bakiry ?","Au 49 rue Étienne Marcel, à Montreuil (93100), près du métro Croix de Chavaux, sur la ligne 9."),
@@ -40,8 +41,8 @@ html=f'''<!doctype html>
 
 <section class="carte" id="carte"><figure><img loading="lazy" src="img/chocolat.webp" width="1217" height="2160" alt="Chocolat chaud pâtissier couvert de chantilly et de cacao, sur une table en noyer"></figure>
 <div class="txt"><h2>Au salon ou à&nbsp;emporter</h2><div class="plats">
-<div><h3>Chocolats et thés</h3>{dl([("Chocolat chaud pâtissier","Nature ou viennois"),("Chocolat Dubaï","La version gourmande du chocolat chaud"),("Thés","Une sélection du Palais des Thés"),("Chaï et golden latte","Pour changer du café")])}</div>
-<div><h3>Matcha</h3>{dl([("Matcha des îles","Lait de coco, mangue et fruit de la passion"),("Matcha du dragon","Lait d’avoine, hibiscus et fruit du dragon"),("Matcha vanille","Lait et vanille"),("Matcha framboise ou mangue","Lait et fruit")])}</div>
+<div><h3>Chocolats et thés</h3>{dl([("Chocolat chaud pâtissier","Nature ou viennois"),("Chocolat Dubaï","Chocolat viennois, chocolat Dubaï et morceaux de cookies"),("Thés","Une sélection du Palais des Thés"),("Boissons fraîches maison","Thé pêche, citronnade à la menthe")])}</div>
+<div><h3>Matcha</h3>{dl([("Matcha des îles","Lait de coco, mangue et fruit de la passion"),("Matcha du dragon","Lait d’avoine, hibiscus et fruit du dragon"),("Matcha vanille","Sirop maison à la vanille de La Réunion"),("Matcha framboise ou mangue","Lait et purée de fruit"),("Ube latte","Ube pur, nature ou praliné")])}</div>
 <div><h3>Toasts brunch</h3>{dl([("Avocado","Avocat citronné, crème du chef, omelette, cheddar, ciboulette"),("American","Pastrami de bœuf, oignons caramélisés, sauce moutarde miel"),("English","Bacon de bœuf, avocat, crème du chef"),("Nordique","Saumon fumé, avocat, crème nordique")])}</div>
 <div><h3>Café de spécialité</h3><p>Un café bio de la parcelle Marcala, au Honduras. La tasse est douce, avec des notes de noisette, de caramel et de chocolat noir.</p><p>Espresso, noisette, flat white, latte, cappuccino ou mocha.</p></div>
 </div></div></section>
@@ -57,7 +58,7 @@ html=f'''<!doctype html>
 <div class="txt"><h2>Venir au salon</h2><p class="adr">49 rue Étienne Marcel<br>93100 Montreuil</p><p>Métro Croix de Chavaux, ligne 9.</p>
 <table class="h"><caption class="saut">Horaires</caption><tr data-j="1"><th>Lundi</th><td>Fermé</td></tr><tr data-j="2,3,4,5"><th>Mardi au vendredi</th><td>8 h 30 – 19 h</td></tr><tr data-j="6,0"><th>Samedi et dimanche</th><td>9 h 30 – 19 h</td></tr></table>
 <p><a class="btn" style="margin-top:24px" href="https://www.google.com/maps/search/?api=1&amp;query=The+Bakiry+49+rue+Etienne+Marcel+93100+Montreuil">Voir l’itinéraire</a></p>
-<blockquote>« Le gâteau était aussi beau que délicieux […] Le cadre est super cosy, on s’y sent vraiment bien. »<cite>Avis publié sur Google en octobre 2026</cite></blockquote></div></section>
+<blockquote>« Le gâteau était aussi beau que délicieux, et le matcha des îles aussi. Le cadre est super cosy, on s’y sent vraiment bien. »<cite>Avis publié sur Google en octobre 2026</cite></blockquote></div></section>
 
 <section class="faq"><h2>Avant de passer</h2><div>{''.join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q,a in faq)}</div></section>
 </main>
@@ -69,5 +70,5 @@ b=re.sub(r' ([?!:;»])','\u00a0\\1',b).replace('« ','«\u00a0')
 open('site/index.html','w').write(h+'</head>'+b)
 mot=open('logo-mot.svg').read()
 open('site/icone.svg','w').write(mot.replace('viewBox="84 470 892 275"','viewBox="70 410 410 410" style="background:#e6d3c4;color:#856c4e"'))
-open('site/robots.txt','w').write('User-agent: *\nAllow: /\n')
+open('site/robots.txt','w').write('User-agent: *\nDisallow: /\n')
 open('site/llms.txt','w').write('# The Bakiry\nSalon de thé et pâtisserie artisanale, 49 rue Étienne Marcel, 93100 Montreuil. Téléphone 06 63 00 13 60.\n\n'+'\n'.join(f'## {q}\n{a}\n' for q,a in faq))
