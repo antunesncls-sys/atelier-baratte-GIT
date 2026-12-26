@@ -1,7 +1,7 @@
 @font-face{font-family:"cormorant-garamond";src:url(../fonts/cormorant-garamond.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
 @font-face{font-family:"cormorant-garamond";src:url(../fonts/cormorant-garamond-italic.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
 @font-face{font-family:"figtree";src:url(../fonts/figtree.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
-:root{--disp:"cormorant-garamond";--body:"cormorant-garamond-italic";--bg:#f4efe4;--bg2:#e9e1d0;--ink:#1c2622;--dark:#17352e;--dink:#f4efe4;--acc:#d9b463;--acct:#7d5a14;--btn:#d9b463;--btnink:#1c2622;--line:#1c262230;--card:#fffdf8;--topbg:#17352e;--topink:#f4efe4;--r:2px;--dw:500;--ls:-.01em}
+:root{--disp:"cormorant-garamond";--body:"figtree";--bg:#f4efe4;--bg2:#e9e1d0;--ink:#1c2622;--dark:#17352e;--dink:#f4efe4;--acc:#d9b463;--acct:#7d5a14;--btn:#d9b463;--btnink:#1c2622;--line:#1c262230;--card:#fffdf8;--topbg:#17352e;--topink:#f4efe4;--r:2px;--dw:500;--ls:-.01em}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:100px}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--body),system-ui,sans-serif;padding-top:34px}

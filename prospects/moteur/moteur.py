@@ -93,7 +93,7 @@ def build(k,s):
         w='400' if fam in('marcellus','libre-caslon-display','yeseva-one') else '100 900'
         faces+=f'@font-face{{font-family:"{fam}";src:url(../fonts/{n}.woff2) format("woff2");font-weight:{w};font-style:{"italic" if it else "normal"};font-display:swap{";font-stretch:62% 125%" if fam=="archivo" else ""}}}\n'
         shutil.copy(f'{ICI}/fonts/{n}.woff2',f'{d}/assets/fonts/')
-    open(f'{d}/assets/css/style.css','w').write(faces+f':root{{--disp:"{s["f"][0]}";--body:"{s["f"][1]}";{s["vars"]}}}\n'+open(f'{ICI}/base.css').read()+s['css'])
+    open(f'{d}/assets/css/style.css','w').write(faces+f':root{{--disp:"{s["f"][0]}";--body:"{s["f"][-1]}";{s["vars"]}}}\n'+open(f'{ICI}/base.css').read()+s['css'])
     shutil.copy(f'{ICI}/main.js',f'{d}/assets/js/main.js')
     for n in set(re.findall(r'assets/img/([\w-]+)\.jpg',doc+s['css']))|set(re.findall(r'\.\./img/([\w-]+)\.jpg',s['css'])):
         if n!='partage': shutil.copy(f'{ICI}/img/{n}.jpg',f'{d}/assets/img/')
