@@ -26,7 +26,67 @@
   "Et la ruine redevient une maison.",
   "Un projet en secteur protégé ? Écrivez A B F en commentaire."
  ],
- "groslay": [
+ "cas-client-courtry": [
+  "Cinq logements dans une seule maison : c'est possible ?",
+  "Oui. Ici, cinq deux-pièces, avec un permis de construire.",
+  "Mais les logements, ce n'est pas le plus difficile.",
+  "C'est le stationnement. Il a fallu huit places de plus sur le terrain.",
+  "Et la maison change aussi de visage.",
+  "Un toit à la Mansart avec des lucarnes, et de la meulière au rez-de-chaussée.",
+  "Une maison à diviser ? Écrivez LOGEMENTS en commentaire.",
+  "À Courtry : cinq logements, huit places, un portail de trois mètres cinquante. Un seul permis de construire."
+ ],
+ "cas-client-sannois": [
+  "Un étage de plus, sans permis de construire : c'est possible ?",
+  "Oui. Ici, une simple déclaration préalable a suffi.",
+  "Mais il y a une limite à connaître.",
+  "En ville, c'est quarante mètres carrés d'extension au maximum, tant que la maison ne dépasse pas cent cinquante mètres carrés.",
+  "Et ce projet passe juste en dessous.",
+  "Un garage accolé et un étage : trente-six virgule six mètres carrés en plus.",
+  "Un étage à ajouter ? Écrivez FAÇADE en commentaire.",
+  "À Sannois : même maison, même terrain, une autre façade côté rue."
+ ],
+ "cas-client-epinay": [
+  "Cette maison en ruine est en secteur protégé. Est-ce qu'on peut la refaire ?",
+  "Oui. Mais l'Architecte des Bâtiments de France donne son avis.",
+  "Mais que regarde-t-il, exactement ?",
+  "La toiture, les matériaux, les teintes : tout ce qui se voit depuis la rue.",
+  "Et il y a une conséquence sur le délai.",
+  "L'instruction prend en général un mois de plus.",
+  "Un projet en secteur protégé ? Écrivez A B F en commentaire.",
+  "À Épinay-Champlâtreux : tuiles de terre cuite, enduit clair, fenêtres en bois. Et la ruine redevient une maison."
+ ],
+ "cas-client-wissous": [
+  "Refaire sa façade à l'identique : faut-il une autorisation ?",
+  "Ici, oui. La maison est à moins de cinq cents mètres d'un monument historique.",
+  "Mais ce n'est pas le plus important sur ce projet.",
+  "C'est l'enduit. Un mur ancien en pierre doit respirer : le ciment enferme l'humidité.",
+  "Donc on a choisi autre chose.",
+  "Un enduit à la chaux naturelle, ton pierre, finition mate.",
+  "Une façade ancienne à rénover ? Écrivez FAÇADE en commentaire.",
+  "À Wissous : un ravalement déclaré, avec l'avis de l'Architecte des Bâtiments de France."
+ ],
+ "cas-client-landon": [
+  "Onze logements de plus, sans construire plus haut : comment ?",
+  "En restant dans les murs : une maison, sa boulangerie et une grange.",
+  "Mais dessiner les logements, ce n'est pas le plus dur.",
+  "C'est le stationnement : quatorze places sur la parcelle, dont trois avec borne de recharge.",
+  "Et il y a ce qu'on a choisi de garder.",
+  "La boulangerie, les briques, la porte cochère.",
+  "Un bâtiment à transformer ? Écrivez DIVISION en commentaire.",
+  "À Château-Landon : douze logements au total, sans un étage de plus."
+ ],
+ "cas-client-argenteuil": [
+  "Élargir son portail : faut-il une autorisation ?",
+  "Dans beaucoup de communes, oui : une déclaration préalable.",
+  "Mais ce n'est pas tout.",
+  "Le plan local d'urbanisme fixe la hauteur, les matériaux et la couleur.",
+  "Et parfois une règle que personne n'attend.",
+  "Ici, un passage pour la petite faune, de quinze centimètres, au pied de la clôture.",
+  "Un portail à modifier ? Écrivez CLÔTURE en commentaire.",
+  "À Argenteuil : deux portails élargis, pour sortir la voiture sans danger."
+ ],
+ "cas-client-groslay": [
   "Un garage collé au terrain du voisin : est-ce qu'on a le droit ?",
   "Oui, si le plan local d'urbanisme de la commune le permet.",
   "Mais le vrai sujet, ce n'est pas la limite.",

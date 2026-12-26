@@ -1,0 +1,78 @@
+{
+ "kicker": "CAS CLIENT · ÉPINAY-CHAMPLÂTREUX (95)",
+ "beats": [
+  {
+   "img": "brand/photos/projets/epinay-avant-cadre.webp",
+   "audio": "reels/voix/cc-epinay-0.mp3",
+   "text": "Cette maison en ruine est en secteur protégé. On peut la refaire ?",
+   "from": 0.5,
+   "to": 0.53,
+   "cy": 0.5,
+   "tag": "AVANT"
+  },
+  {
+   "img": "brand/photos/projets/epinay-rendu-apres.webp",
+   "audio": "reels/voix/cc-epinay-1.mp3",
+   "text": "Oui. Mais l'Architecte des Bâtiments de France donne son avis.",
+   "from": 0.46,
+   "to": 0.5,
+   "cy": 0.56,
+   "tag": "IMAGE DU PROJET"
+  },
+  {
+   "img": "brand/photos/projets/maison-ville-avant.webp",
+   "audio": "reels/voix/cc-epinay-2.mp3",
+   "text": "Mais que regarde-t-il, exactement ?",
+   "from": 0.5,
+   "to": 0.5,
+   "cy": 0.5,
+   "tag": "AVANT"
+  },
+  {
+   "img": "brand/photos/projets/epinay-rendu-apres.webp",
+   "audio": "reels/voix/cc-epinay-3.mp3",
+   "text": "La toiture, les matériaux, les teintes : tout ce qui se voit depuis la rue.",
+   "from": 0.4,
+   "to": 0.5,
+   "cy": 0.5,
+   "tag": "IMAGE DU PROJET"
+  },
+  {
+   "img": "brand/photos/projets/epinay-avant-cadre.webp",
+   "audio": "reels/voix/cc-epinay-4.mp3",
+   "text": "Et il y a une conséquence sur le délai.",
+   "from": 0.45,
+   "to": 0.52,
+   "cy": 0.5,
+   "tag": "AVANT"
+  },
+  {
+   "img": "brand/photos/projets/epinay-rendu-apres.webp",
+   "audio": "reels/voix/cc-epinay-5.mp3",
+   "text": "L'instruction prend en général un mois de plus.",
+   "from": 0.5,
+   "to": 0.46,
+   "cy": 0.56,
+   "tag": "IMAGE DU PROJET"
+  },
+  {
+   "img": "brand/photos/projets/epinay-rendu-apres.webp",
+   "audio": "reels/voix/cc-epinay-6.mp3",
+   "text": "Un projet en secteur protégé ? Écrivez « ABF » en commentaire.",
+   "from": 0.44,
+   "to": 0.48,
+   "cy": 0.56,
+   "tag": "IMAGE DU PROJET",
+   "cta": true
+  },
+  {
+   "img": "brand/photos/projets/epinay-rendu-apres.webp",
+   "audio": "reels/voix/cc-epinay-7.mp3",
+   "text": "À Épinay-Champlâtreux : tuiles de terre cuite, enduit clair, fenêtres en bois. Et la ruine redevient une maison.",
+   "from": 0.3,
+   "to": 0.55,
+   "cy": 0.56,
+   "tag": "IMAGE DU PROJET"
+  }
+ ]
+}

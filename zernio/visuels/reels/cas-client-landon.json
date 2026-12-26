@@ -1,0 +1,78 @@
+{
+ "kicker": "CAS CLIENT · CHÂTEAU-LANDON (77)",
+ "beats": [
+  {
+   "img": "brand/photos/projets/landon-rue-apres.webp",
+   "audio": "reels/voix/cc-landon-0.mp3",
+   "text": "11 logements de plus, sans construire plus haut : comment ?",
+   "from": 0.35,
+   "to": 0.45,
+   "cy": 0.48,
+   "tag": "IMAGE DU PROJET"
+  },
+  {
+   "img": "brand/photos/projets/landon-rue-avant.webp",
+   "audio": "reels/voix/cc-landon-1.mp3",
+   "text": "En restant dans les murs : une maison, sa boulangerie et une grange.",
+   "from": 0.3,
+   "to": 0.42,
+   "cy": 0.5,
+   "tag": "AVANT"
+  },
+  {
+   "img": "brand/photos/projets/landon-rue-apres.webp",
+   "audio": "reels/voix/cc-landon-2.mp3",
+   "text": "Mais dessiner les logements, ce n'est pas le plus dur.",
+   "from": 0.5,
+   "to": 0.56,
+   "cy": 0.48,
+   "tag": "IMAGE DU PROJET"
+  },
+  {
+   "img": "brand/photos/projets/landon-rue-avant.webp",
+   "audio": "reels/voix/cc-landon-3.mp3",
+   "text": "C'est le stationnement : 14 places sur la parcelle, dont 3 avec borne de recharge.",
+   "from": 0.45,
+   "to": 0.55,
+   "cy": 0.5,
+   "tag": "AVANT"
+  },
+  {
+   "img": "brand/photos/projets/landon-rue-apres.webp",
+   "audio": "reels/voix/cc-landon-4.mp3",
+   "text": "Et il y a ce qu'on a choisi de garder.",
+   "from": 0.4,
+   "to": 0.46,
+   "cy": 0.48,
+   "tag": "IMAGE DU PROJET"
+  },
+  {
+   "img": "brand/photos/projets/landon-rue-apres.webp",
+   "audio": "reels/voix/cc-landon-5.mp3",
+   "text": "La boulangerie, les briques, la porte cochère.",
+   "from": 0.55,
+   "to": 0.62,
+   "cy": 0.48,
+   "tag": "IMAGE DU PROJET"
+  },
+  {
+   "img": "brand/photos/projets/landon-rue-apres.webp",
+   "audio": "reels/voix/cc-landon-6.mp3",
+   "text": "Un bâtiment à transformer ? Écrivez « DIVISION » en commentaire.",
+   "from": 0.45,
+   "to": 0.4,
+   "cy": 0.48,
+   "tag": "IMAGE DU PROJET",
+   "cta": true
+  },
+  {
+   "img": "brand/photos/projets/landon-rue-apres.webp",
+   "audio": "reels/voix/cc-landon-7.mp3",
+   "text": "À Château-Landon : 12 logements au total, sans un étage de plus.",
+   "from": 0.3,
+   "to": 0.6,
+   "cy": 0.48,
+   "tag": "IMAGE DU PROJET"
+  }
+ ]
+}

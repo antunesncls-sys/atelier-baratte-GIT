@@ -1,0 +1,78 @@
+{
+ "kicker": "CAS CLIENT · ARGENTEUIL (95)",
+ "beats": [
+  {
+   "img": "brand/photos/projets/argenteuil-rue-apres.webp",
+   "audio": "reels/voix/cc-argenteuil-0.mp3",
+   "text": "Élargir son portail : faut-il une autorisation ?",
+   "from": 0.3,
+   "to": 0.36,
+   "cy": 0.62,
+   "tag": "IMAGE DU PROJET"
+  },
+  {
+   "img": "brand/photos/projets/argenteuil-rue-avant.webp",
+   "audio": "reels/voix/cc-argenteuil-1.mp3",
+   "text": "Dans beaucoup de communes, oui : une déclaration préalable.",
+   "from": 0.24,
+   "to": 0.3,
+   "cy": 0.68,
+   "tag": "AVANT"
+  },
+  {
+   "img": "brand/photos/projets/argenteuil-rue-apres.webp",
+   "audio": "reels/voix/cc-argenteuil-2.mp3",
+   "text": "Mais ce n'est pas tout.",
+   "from": 0.45,
+   "to": 0.52,
+   "cy": 0.62,
+   "tag": "IMAGE DU PROJET"
+  },
+  {
+   "img": "brand/photos/projets/argenteuil-rue-apres.webp",
+   "audio": "reels/voix/cc-argenteuil-3.mp3",
+   "text": "Le PLU fixe la hauteur, les matériaux et la couleur.",
+   "from": 0.55,
+   "to": 0.62,
+   "cy": 0.62,
+   "tag": "IMAGE DU PROJET"
+  },
+  {
+   "img": "brand/photos/projets/argenteuil-rue-avant.webp",
+   "audio": "reels/voix/cc-argenteuil-4.mp3",
+   "text": "Et parfois une règle que personne n'attend.",
+   "from": 0.3,
+   "to": 0.36,
+   "cy": 0.68,
+   "tag": "AVANT"
+  },
+  {
+   "img": "brand/photos/projets/argenteuil-rue-apres.webp",
+   "audio": "reels/voix/cc-argenteuil-5.mp3",
+   "text": "Ici, un passage pour la petite faune, de 15 cm, au pied de la clôture.",
+   "from": 0.4,
+   "to": 0.46,
+   "cy": 0.62,
+   "tag": "IMAGE DU PROJET"
+  },
+  {
+   "img": "brand/photos/projets/argenteuil-rue-apres.webp",
+   "audio": "reels/voix/cc-argenteuil-6.mp3",
+   "text": "Un portail à modifier ? Écrivez « CLÔTURE » en commentaire.",
+   "from": 0.34,
+   "to": 0.3,
+   "cy": 0.62,
+   "tag": "IMAGE DU PROJET",
+   "cta": true
+  },
+  {
+   "img": "brand/photos/projets/argenteuil-rue-apres.webp",
+   "audio": "reels/voix/cc-argenteuil-7.mp3",
+   "text": "À Argenteuil : deux portails élargis, pour sortir la voiture sans danger.",
+   "from": 0.3,
+   "to": 0.6,
+   "cy": 0.62,
+   "tag": "IMAGE DU PROJET"
+  }
+ ]
+}

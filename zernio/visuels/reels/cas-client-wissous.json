@@ -1,0 +1,78 @@
+{
+ "kicker": "CAS CLIENT · WISSOUS (91)",
+ "beats": [
+  {
+   "img": "brand/photos/projets/wissous-rue-avant.webp",
+   "audio": "reels/voix/cc-wissous-0.mp3",
+   "text": "Refaire sa façade à l'identique : faut-il une autorisation ?",
+   "from": 0.42,
+   "to": 0.48,
+   "cy": 0.55,
+   "tag": "AVANT"
+  },
+  {
+   "img": "brand/photos/projets/wissous-rue-avant.webp",
+   "audio": "reels/voix/cc-wissous-1.mp3",
+   "text": "Ici, oui. La maison est à moins de 500 m d'un monument historique.",
+   "from": 0.5,
+   "to": 0.44,
+   "cy": 0.55,
+   "tag": "AVANT"
+  },
+  {
+   "img": "brand/photos/projets/wissous-rue-apres.webp",
+   "audio": "reels/voix/cc-wissous-2.mp3",
+   "text": "Mais ce n'est pas le plus important sur ce projet.",
+   "from": 0.5,
+   "to": 0.56,
+   "cy": 0.55,
+   "tag": "IMAGE DU PROJET"
+  },
+  {
+   "img": "brand/photos/projets/wissous-rue-avant.webp",
+   "audio": "reels/voix/cc-wissous-3.mp3",
+   "text": "C'est l'enduit. Un mur ancien en pierre doit respirer : le ciment enferme l'humidité.",
+   "from": 0.46,
+   "to": 0.5,
+   "cy": 0.55,
+   "tag": "AVANT"
+  },
+  {
+   "img": "brand/photos/projets/wissous-rue-apres.webp",
+   "audio": "reels/voix/cc-wissous-4.mp3",
+   "text": "Donc on a choisi autre chose.",
+   "from": 0.55,
+   "to": 0.62,
+   "cy": 0.55,
+   "tag": "IMAGE DU PROJET"
+  },
+  {
+   "img": "brand/photos/projets/wissous-rue-apres.webp",
+   "audio": "reels/voix/cc-wissous-5.mp3",
+   "text": "Un enduit à la chaux naturelle, ton pierre, finition mate.",
+   "from": 0.5,
+   "to": 0.58,
+   "cy": 0.55,
+   "tag": "IMAGE DU PROJET"
+  },
+  {
+   "img": "brand/photos/projets/wissous-rue-apres.webp",
+   "audio": "reels/voix/cc-wissous-6.mp3",
+   "text": "Une façade ancienne à rénover ? Écrivez « FAÇADE » en commentaire.",
+   "from": 0.6,
+   "to": 0.55,
+   "cy": 0.55,
+   "tag": "IMAGE DU PROJET",
+   "cta": true
+  },
+  {
+   "img": "brand/photos/projets/wissous-rue-apres.webp",
+   "audio": "reels/voix/cc-wissous-7.mp3",
+   "text": "À Wissous : un ravalement déclaré, avec l'avis de l'Architecte des Bâtiments de France.",
+   "from": 0.45,
+   "to": 0.65,
+   "cy": 0.55,
+   "tag": "IMAGE DU PROJET"
+  }
+ ]
+}
