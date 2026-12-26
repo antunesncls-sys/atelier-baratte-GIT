@@ -82,7 +82,7 @@ h2{font-size:clamp(44px,7vw,112px)}button,input{font:inherit;color:inherit}
 @media(max-width:900px){body{font-size:17px}.haut{padding:16px var(--m)}.haut nav a:not(.t){display:none}.haut a{white-space:nowrap}.haut .nom{font-size:19px}.haut{gap:10px}
 .hero .in{grid-template-columns:1fr;grid-template-rows:auto auto 1fr;padding:66px var(--m) 78px;row-gap:0}
 .hero h1{font-size:min(18.2vw,15svh);line-height:.88;align-self:start}.hero h1 small{font-size:17px;margin-top:.8em}.hero h1 .a{font-size:.8em}
-.piece{grid-column:1;grid-row:3;height:auto;min-height:0;align-self:stretch;grid-template-columns:minmax(0,1fr) 58px;gap:8px;padding-top:12px;align-items:stretch}.siege{height:calc(100svh - 66px - 78px - min(32vw,27svh) - 62px);min-height:250px}
+.piece{grid-column:1;grid-row:3;height:auto;min-height:0;align-self:stretch;grid-template-columns:minmax(0,1fr) 58px;gap:8px;padding-top:12px;align-items:stretch}.siege{height:calc(100svh - 66px - 78px - min(32vw,27svh) - 78px);min-height:250px}
 .nuancier{gap:7px;align-self:center}.nuancier button{width:min(54px,6.6svh);height:min(54px,6.6svh)}.nuancier [aria-pressed=true]{transform:translateX(-8px) rotate(-7deg) scale(1.08)}
 .hero .bas{display:none}.quel{display:none}
 .nu{height:300vh}.nu .col{grid-template-columns:1fr;align-content:center;gap:26px;padding:20px 0}.nu .mots,.nu h2{padding:0 var(--m)}.nu h3{font-size:19vw}.nu .mots p{font-size:18px}.nu .col>div{order:2}
