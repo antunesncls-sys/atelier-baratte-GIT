@@ -168,6 +168,9 @@ sur leur activité : sans cela, le message ressemble à une publicité.
 Le modèle est dans [`prospects/modele-suivi-prospects.csv`](prospects/modele-suivi-prospects.csv) :
 ouvrez-le dans Numbers, Excel ou Google Sheets.
 
+La liste des 30 professionnels (10 agences, 10 artisans, 5 notaires, 5 diagnostiqueurs) a été préparée le 26/12/2026
+à partir des fiches Google et remise à Nicolas avec le tableau prérempli. Elle n'est pas dans le dépôt.
+
 **Gardez le tableau rempli hors du dépôt GitHub** : le dépôt est public, les noms de vos prospects ne doivent pas y figurer.
 
 Les colonnes : date du premier contact, nom, type (investisseur, agent, artisan, notaire, particulier), ville, canal,
