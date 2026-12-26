@@ -589,3 +589,21 @@ form.wizard .rgpd input{width:auto;margin-top:5px}
 .duo-fig:last-child .duo-tag{background:var(--tile)}
 .duo-cap{margin:0 0 22px;color:var(--muted);font-size:.92rem}
 @media (min-width:901px){.duo{grid-template-columns:1fr 1fr;max-width:820px}.duo-fig{aspect-ratio:3/4}}
+
+/* ---------- Diagnostic toiture ---------- */
+.diag{display:grid;gap:18px;margin:18px 0 10px}
+.diag-q{border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0;background:#fff}
+.diag-q legend{display:flex;gap:10px;align-items:center;font-weight:800;font-size:1.05rem;padding:0 6px}
+.diag-q legend b{flex:0 0 auto;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--tile);color:#fff;font-size:.85rem}
+.diag-q .choices{margin-top:8px}
+.diag-go{justify-self:start}
+.diag-result{margin:24px 0 32px;padding:24px;border-radius:16px;background:#fdf1ef;border:1px solid #f2d2cc;animation:fadeup .5s ease both}
+.diag-result h2{margin:.2em 0 .4em}
+.diag-more{margin-top:14px;padding-top:14px;border-top:1px solid #f2d2cc}
+.diag-more p{margin:.3em 0}
+.diag-cta{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 10px}
+.diag-banner{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:14px;padding:18px 22px;border-radius:14px;background:var(--slate,#1f2a33);color:#fff;text-decoration:none}
+.diag-banner strong{color:#fff}
+.diag-banner .btn-dark{background:#fff;color:var(--ink)}
+@media (max-width:760px){.diag-banner .btn{width:100%;justify-content:center}}
+.diag-result,.diag-q{scroll-margin-top:110px}

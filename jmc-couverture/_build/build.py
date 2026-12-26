@@ -581,6 +581,7 @@ def footer():
         <li><a href="/renovation-toiture/">Nos services</a></li>
         <li><a href="/nos-references/">Réalisations</a></li>
         <li><a href="/zones-intervention/">Zones d'intervention</a></li>
+        <li><a href="/diagnostic-toiture/">Diagnostic toiture</a></li>
         <li><a href="/aides-renovation-energetique/">Aides et financement</a></li>
         <li><a href="/qui-sommes-nous/">Qui sommes-nous</a></li>
         <li><a href="/contact/">Devis gratuit</a></li>
@@ -947,6 +948,7 @@ def home():
   <details class="more-box"><summary>Voir aussi nos ouvrages de couvreur-zingueur</summary>
   <div class="city-links">{"".join(f'<a href="{u}">{n}</a>' for u, n in SAVOIR_FAIRE)}<a href="/charpente/">Charpente</a><a href="/toiture-tuile/">Toiture en tuiles</a><a href="/etancheite-toiture-terrasse/">Toiture terrasse</a></div></details>
   {cta_inline("Votre projet fait partie de cette liste ?", "Visite sur place et devis détaillé gratuits, sans engagement.")}
+  <a class="diag-banner" href="/diagnostic-toiture/"><span><strong>Votre toiture est-elle à refaire ?</strong> Faites le diagnostic en ligne : 6 questions, 1 minute, sans coordonnées.</span><span class="btn btn-dark">Faire le diagnostic</span></a>
 </div></section>
 
 <section class="section-dark"><div class="wrap">
@@ -2994,6 +2996,78 @@ def aides():
            ("Un projet d'isolation ?", "Visite, conseils et devis gratuits par une entreprise RGE."))
 
 
+DIAG_QUESTIONS = [
+    ("age", "Quel âge a votre toiture ?", [("a1", "Moins de 15 ans"), ("a2", "15 à 30 ans"), ("a3", "30 à 50 ans"), ("a4", "Plus de 50 ans"), ("a0", "Je ne sais pas")]),
+    ("mousse", "Y a-t-il de la mousse ou des lichens sur le toit ?", [("m0", "Non, aucune"), ("m1", "Un peu"), ("m2", "Beaucoup")]),
+    ("tuiles", "Voyez-vous des tuiles ou ardoises cassées, glissées ou poreuses ?", [("t0", "Aucune"), ("t1", "Quelques-unes"), ("t2", "Nombreuses")]),
+    ("combles", "Vos combles sont-ils froids l'hiver ou très chauds l'été ?", [("c0", "Non, bien isolés"), ("c1", "Oui"), ("c2", "Je ne sais pas")]),
+    ("humid", "Des taches ou de l'humidité au plafond sous la toiture ?", [("h0", "Non"), ("h1", "Oui")]),
+    ("goutt", "Dans quel état sont vos gouttières ?", [("g0", "Bon état"), ("g1", "Elles débordent ou sont abîmées")]),
+]
+
+DIAG_JS = """<script>
+(function(){var f=document.getElementById('diag');if(!f)return;var out=document.getElementById('diag-result');
+var R={reno:['Une rénovation de toiture est à prévoir','Votre toiture montre plusieurs signes d\\'usure (âge, éléments abîmés ou humidité). Une visite permettra de vérifier la charpente et l\\'état de la couverture, et de savoir si une réfection complète s\\'impose ou si une remise en état suffit.','/renovation-toiture/','rénovation'],
+ent:['Un entretien de votre toiture est conseillé','Mousses et lichens retiennent l\\'humidité et abîment les tuiles avec le temps. Un nettoyage, un démoussage et un traitement hydrofuge prolongent la durée de vie de votre toit.','/nettoyage-toiture/','nettoyage'],
+iso:['Une isolation de toiture est recommandée','Des combles froids l\\'hiver ou chauds l\\'été signalent une isolation insuffisante. Isoler la toiture améliore votre confort et réduit votre facture, avec des aides possibles par une entreprise RGE.','/isolation-toiture/','isolation'],
+zin:['Vos gouttières sont à revoir','Des gouttières qui débordent ou sont abîmées laissent l\\'eau ruisseler sur la façade et les fondations. Nous les nettoyons, les réparons ou les remplaçons en zinc.','/zinguerie/','gouttières'],
+ok:['Votre toiture semble en bon état','Bonne nouvelle : rien d\\'alarmant d\\'après vos réponses. Un contrôle par un couvreur tous les 2 à 3 ans permet de le rester et de repérer les petits défauts avant qu\\'ils ne coûtent cher.','/nettoyage-toiture/','nettoyage']};
+f.addEventListener('submit',function(e){e.preventDefault();var v={},miss=0;
+['age','mousse','tuiles','combles','humid','goutt'].forEach(function(k){var c=f.querySelector('input[name='+k+']:checked');if(c)v[k]=c.value;else miss++});
+if(miss){var first=f.querySelector('fieldset:not(:has(input:checked))');if(first){first.classList.add('shake');first.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(function(){first.classList.remove('shake')},500)}return}
+var res=[];var old=v.age==='a4',mid=v.age==='a3';
+if(old||v.tuiles==='t2'||(mid&&(v.tuiles==='t1'||v.humid==='h1'))||(v.humid==='h1'&&v.tuiles!=='t0'))res.push('reno');
+if(res.indexOf('reno')<0&&(v.mousse==='m1'||v.mousse==='m2'||v.tuiles==='t1'||v.humid==='h1'))res.push('ent');
+if(v.combles==='c1'||v.combles==='c2')res.push('iso');
+if(v.goutt==='g1')res.push('zin');
+if(!res.length)res.push('ok');
+var main=R[res[0]];var html='<div class="diag-main"><span class="eyebrow">Votre diagnostic</span><h2>'+main[0]+'</h2><p>'+main[1]+'</p></div>';
+res.slice(1).forEach(function(k){html+='<div class="diag-more"><strong>'+R[k][0]+'</strong><p>'+R[k][1]+'</p><a href="'+R[k][2]+'">En savoir plus &rarr;</a></div>'});
+html+='<div class="diag-cta"><a class="btn btn-primary" href="/contact/?travaux='+encodeURIComponent(main[3])+'">Demander une visite gratuite</a><a class="btn btn-outline" href="'+main[2]+'">En savoir plus</a></div><p class="small">Ce diagnostic en ligne est indicatif : seule une visite sur place par un couvreur permet de connaître l\\'état réel de votre toiture.</p>';
+out.innerHTML=html;out.hidden=false;out.scrollIntoView({behavior:'smooth',block:'start'});
+try{var lab=[].slice.call(f.querySelectorAll('input:checked')).map(function(i){return '- '+i.closest('fieldset').querySelector('legend').textContent.replace(/^\\d+/,'')+' '+i.parentNode.textContent.trim()});
+sessionStorage.setItem('jmc_diag','Diagnostic en ligne : '+res.map(function(k){return R[k][0]}).join(' / ')+'.\\n'+lab.join('\\n'))}catch(x){}});})();
+</script>"""
+
+
+def diagnostic():
+    qs = ""
+    for i, (name, q, opts) in enumerate(DIAG_QUESTIONS, 1):
+        choices = "".join(f'<label class="choice"><input type="radio" name="{name}" value="{v}"><span><b>{l}</b></span></label>' for v, l in opts)
+        qs += f'<fieldset class="diag-q"><legend><b>{i}</b>{q}</legend><div class="choices choices-2">{choices}</div></fieldset>'
+    faq = [
+        ("Comment savoir si sa toiture doit être refaite ?",
+         "Plusieurs signes doivent alerter : une toiture de plus de 30 à 50 ans selon le matériau, des tuiles ou ardoises cassées, glissées ou poreuses, de la mousse abondante, un faîtage dégradé, des traces d'humidité dans les combles. Notre diagnostic en ligne vous donne une première idée ; une visite gratuite permet de trancher."),
+        ("Le diagnostic en ligne est-il fiable ?",
+         "Il est indicatif : il s'appuie sur vos observations pour vous orienter. Seule une visite sur place par un couvreur permet de vérifier la charpente, la couverture et l'isolation. Cette visite est gratuite et sans engagement."),
+        ("Combien de temps dure une toiture ?",
+         "Selon le matériau et l'entretien : environ 30 à 50 ans pour des tuiles mécaniques, davantage pour la tuile plate ou l'ardoise naturelle, et jusqu'à 50 ans et plus pour un zinc bien entretenu."),
+        ("À quelle fréquence faire contrôler sa toiture ?",
+         "Un contrôle tous les 2 à 3 ans, et après chaque gros épisode de vent ou de grêle, permet de repérer les petits défauts avant qu'ils ne deviennent coûteux."),
+    ]
+    body = ('    <h2>Faites le diagnostic de votre toiture en 1 minute</h2>\n'
+            '    <p>Répondez à ces 6 questions à partir de ce que vous voyez depuis la rue, le jardin ou vos combles. Vous obtenez immédiatement un premier avis de couvreur, sans laisser vos coordonnées.</p>\n'
+            f'    <form id="diag" class="diag" novalidate>{qs}<button class="btn btn-primary diag-go" type="submit">Voir mon diagnostic</button></form>\n'
+            '    <div id="diag-result" class="diag-result" hidden aria-live="polite"></div>\n'
+            '    <h2>Les signes qu\'une toiture doit être refaite</h2>\n'
+            '    <ul class="checks">\n'
+            '      <li><strong>L\'âge</strong> : au-delà de 30 à 50 ans selon le matériau, les tuiles deviennent poreuses et les liteaux fragiles.</li>\n'
+            '      <li><strong>Les éléments abîmés</strong> : tuiles ou ardoises cassées, glissées, faîtage qui se dégrade.</li>\n'
+            '      <li><strong>La mousse</strong> : abondante, elle retient l\'eau et accélère l\'usure de la couverture.</li>\n'
+            '      <li><strong>Les combles</strong> : froids l\'hiver, étouffants l\'été, ou avec des traces d\'humidité.</li>\n'
+            '      <li><strong>Les gouttières</strong> : qui débordent, rouillent ou se décrochent.</li>\n'
+            '    </ul>\n'
+            '    <p>Selon le résultat, un simple <a href="/nettoyage-toiture/">entretien</a>, une <a href="/isolation-toiture/">isolation</a> ou une <a href="/renovation-toiture/">rénovation de toiture</a> peut être conseillée. Dans tous les cas, nous venons vérifier gratuitement.</p>\n'
+            + DIAG_JS)
+    _guide("/diagnostic-toiture/", "Diagnostic toiture",
+           "Diagnostic toiture en ligne : faut-il refaire votre toit ? | JMC",
+           "Diagnostic toiture gratuit en 6 questions : âge, mousse, tuiles, isolation, gouttières. Un premier avis de couvreur immédiat, puis une visite gratuite.",
+           "Diagnostic gratuit · 1 minute", "Diagnostic toiture en ligne : votre toit est-il à refaire ?",
+           "6 questions simples, un avis de couvreur immédiat. Gratuit, sans laisser vos coordonnées.",
+           body, faq, "Diagnostic de toiture",
+           ("Besoin d'un vrai diagnostic ?", "Un couvreur vient vérifier votre toiture gratuitement, sans engagement."))
+
+
 def debords():
     faq = [
         ("Qu'est-ce qu'un débord de toit ?",
@@ -3408,6 +3482,7 @@ f.querySelectorAll('input[name=travaux]').forEach(function(r){{r.addEventListene
 f.addEventListener('keydown',function(e){{if(e.key==='Enter'&&e.target.tagName!=='TEXTAREA'&&i<steps.length-1){{e.preventDefault();next.click()}}}});
 f.addEventListener('submit',function(e){{for(var k=0;k<steps.length;k++)if(!ok(k)){{e.preventDefault();show(k);ok(k);return}}
 try{{var t=f.querySelector('input[name=travaux]:checked');sessionStorage.setItem('jmc_devis',JSON.stringify({{nom:f.nom.value,ville:f.ville.value,travaux:t?t.parentNode.querySelector('b').textContent:''}}))}}catch(x){{}}}});
+try{{var dg=sessionStorage.getItem('jmc_diag');if(dg&&!f.message.value)f.message.value=dg}}catch(e){{}}
 try{{var q=new URLSearchParams(location.search).get('travaux');if(q){{var r=[].slice.call(f.querySelectorAll('input[name=travaux]')).filter(function(x){{return x.value.toLowerCase().indexOf(q.toLowerCase())>-1}})[0];if(r){{r.checked=true;show(1)}}}}}}catch(e){{}}
 if(!f.querySelector('.wz-step.active'))show(i);}})();
 </script>
@@ -3499,7 +3574,7 @@ def notfound():
 
 
 SITEMAP = [("/", "1.0"), ("/couverture/", "0.9"), ("/charpente/", "0.9"), ("/zinguerie/", "0.9"),
-           ("/renovation-toiture/", "0.95"), ("/nettoyage-toiture/", "0.95"), ("/toiture-maison-neuve/", "0.95"), ("/isolation-toiture/", "0.95"), ("/couverture-zinc-bardage/", "0.95"), ("/couvreur-copropriete-syndic/", "0.95"), ("/fenetre-de-toit-velux-lucarnes/", "0.9"), ("/couvreur-promotion-immobiliere/", "0.9"), ("/notre-methode-sav-qualite/", "0.8"), ("/qui-sommes-nous/", "0.7"), ("/questions-frequentes-toiture/", "0.8"), ("/chien-assis-lucarne/", "0.9"), ("/toiture-mansardee-brisis-terrasson/", "0.85"), ("/cheneau-noue-zinc/", "0.85"), ("/souche-cheminee-solin-abergement/", "0.85"), ("/etancheite-toiture-terrasse/", "0.9"), ("/isolation-combles-perdus/", "0.9"), ("/isolation-rampants/", "0.9"), ("/toiture-tuile/", "0.95"), ("/debord-de-toit-sous-face-finitions/", "0.85"), ("/auvent-marquise-sur-mesure/", "0.8"), ("/aides-renovation-energetique/", "0.85"), ("/toiture-avant-panneaux-photovoltaiques/", "0.85"), ("/zones-intervention/", "0.7"), ("/nos-references/", "0.7"),
+           ("/renovation-toiture/", "0.95"), ("/nettoyage-toiture/", "0.95"), ("/toiture-maison-neuve/", "0.95"), ("/isolation-toiture/", "0.95"), ("/couverture-zinc-bardage/", "0.95"), ("/couvreur-copropriete-syndic/", "0.95"), ("/fenetre-de-toit-velux-lucarnes/", "0.9"), ("/couvreur-promotion-immobiliere/", "0.9"), ("/notre-methode-sav-qualite/", "0.8"), ("/qui-sommes-nous/", "0.7"), ("/questions-frequentes-toiture/", "0.8"), ("/chien-assis-lucarne/", "0.9"), ("/toiture-mansardee-brisis-terrasson/", "0.85"), ("/cheneau-noue-zinc/", "0.85"), ("/souche-cheminee-solin-abergement/", "0.85"), ("/etancheite-toiture-terrasse/", "0.9"), ("/isolation-combles-perdus/", "0.9"), ("/isolation-rampants/", "0.9"), ("/toiture-tuile/", "0.95"), ("/debord-de-toit-sous-face-finitions/", "0.85"), ("/auvent-marquise-sur-mesure/", "0.8"), ("/aides-renovation-energetique/", "0.85"), ("/diagnostic-toiture/", "0.85"), ("/toiture-avant-panneaux-photovoltaiques/", "0.85"), ("/zones-intervention/", "0.7"), ("/nos-references/", "0.7"),
            ("/contact/", "0.8")]
 
 
@@ -3583,6 +3658,6 @@ def write_qr_redirects():
 
 
 if __name__ == "__main__":
-    for fn in (home, couverture, charpente, zinguerie, renovation, nettoyage, maison_neuve, isolation, zinc_bardage, copropriete, fenetres, promotion, methode, chien_assis, mansarde, cheneau, cheminee, terrasse, photovoltaique, combles_perdus, rampants, tuile, aides, debords, auvents, villes, depts, references, zones, contact, qui_sommes_nous, merci, mentions, notfound, faq_hub):
+    for fn in (home, couverture, charpente, zinguerie, renovation, nettoyage, maison_neuve, isolation, zinc_bardage, copropriete, fenetres, promotion, methode, chien_assis, mansarde, cheneau, cheminee, terrasse, photovoltaique, combles_perdus, rampants, tuile, aides, diagnostic, debords, auvents, villes, depts, references, zones, contact, qui_sommes_nous, merci, mentions, notfound, faq_hub):
         fn()
     seo_files()
