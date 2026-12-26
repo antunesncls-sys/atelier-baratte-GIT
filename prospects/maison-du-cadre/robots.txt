@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://maison-du-cadre-maquette.netlify.app/sitemap.xml

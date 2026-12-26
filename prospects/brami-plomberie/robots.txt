@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://brami-plomberie-maquette.netlify.app/sitemap.xml

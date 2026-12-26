@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://elifa-fashion-maquette.netlify.app/sitemap.xml
