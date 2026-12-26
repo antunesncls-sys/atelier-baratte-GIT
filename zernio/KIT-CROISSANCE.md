@@ -183,6 +183,33 @@ Rythme conseillé : 1 vidéo face caméra par semaine, en plus des 3 avant/aprè
 
 ---
 
+## 6 bis. Deux recettes de vidéos terrain (vues chez un confrère, @eskisseo, le 26/12)
+
+Compte comparable au vôtre : dossiers d'urbanisme, 2 200 abonnés, une vidéo par semaine. La plupart de ses vidéos font 350 à 630 vues. Deux sortent du lot : 18 500 et 7 600 vues. Elles ont le même schéma : un bandeau « Cas client », de vraies images filmées au téléphone, et un enjeu annoncé dès la première seconde.
+
+**Recette A : « 30 secondes pour comprendre… » (18 500 vues chez eux)**
+- Couverture : un grand chiffre (« 30 SECONDES ») et le sujet (« pour comprendre une DP de ravalement »).
+- 5 ou 6 plans de 2 secondes filmés au téléphone, sans parler :
+  1. la façade depuis la rue, caméra vers le haut ;
+  2. un détail abîmé (peinture, angle, corniche) ;
+  3. le nuancier ou les échantillons posés sur la table ;
+  4. votre écran avec le plan en cours ;
+  5. le dossier imprimé ou le plan de masse.
+- Dernière image : la liste de ce que vous faites (« Relevé · Plans · Insertion · Dossier »).
+- Musique seule, pas de voix.
+
+**Recette B : « Regardez bien ce… » (7 600 vues chez eux)**
+- Un seul plan continu de 20 secondes sur le bâtiment, filmé de la rue, avec un léger zoom.
+- Une voix qui raconte, avec les sous-titres : le problème, ce que vous avez fait, le dossier déposé.
+- Une flèche qui montre le point à regarder.
+- Exemple de texte, à adapter à un vrai dossier : « Regardez bien ce garage. Le propriétaire veut en faire un logement. Mais le PLU demande une place de stationnement en plus. On a mesuré, dessiné, et trouvé où la mettre. Le dossier est déposé. »
+
+À filmer à chaque relevé : 1 minute de plans courts, sans numéro de rue, sans plaque, sans visage de client. Envoyez-moi les fichiers : je monte la vidéo, j'ajoute le bandeau, les sous-titres, la musique et je la programme.
+
+À ne pas reprendre : leur « 98 % d'acceptation ». On n'affiche un chiffre de ce type que s'il est calculé sur vos dossiers.
+
+---
+
 ## 7. Répondre aux commentaires
 
 - **Toujours répondre**, même à « 👍 » : un merci et une question.
