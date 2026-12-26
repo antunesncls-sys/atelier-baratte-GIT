@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://latelier-de-charlotte-maquette.netlify.app/sitemap.xml

@@ -1,0 +1,5 @@
+const{chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1440,height:900},reducedMotion:'reduce'});await p.goto('http://localhost:8125/');
+await p.click('.nuancier li:nth-child(6) button');console.log(await p.textContent('.quel'));await p.waitForTimeout(300);await p.screenshot({path:'o/zz.jpg',type:'jpeg'});
+await p.check('[value="Un fauteuil"]',{force:true});await p.check('[value="Un canapé"]',{force:true});await p.check('[value="Le tissu est usé"]',{force:true});await p.fill('#ville','Nogent');console.log(await p.textContent('.mot p'));console.log(decodeURIComponent(await p.getAttribute('.sms','href')).slice(0,60),(await p.getAttribute('.mel','href')).slice(0,90));
+for(const u of['/','/refection-fauteuil-voltaire/','/renovation-canape/']){await p.goto('http://localhost:8125'+u);console.log(u,await p.evaluate(()=>[document.querySelectorAll('h1').length,document.querySelectorAll('h2').length,JSON.parse(document.querySelector('[type="application/ld+json"]').textContent)['@graph'].map(x=>x['@type']).join()]))}
+await b.close()})()
