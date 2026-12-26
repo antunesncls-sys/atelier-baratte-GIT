@@ -1,0 +1,17 @@
+{
+ "avant": "brand/photos/projets/maison-ville-avant.webp",
+ "apres": "brand/photos/projets/maison-ville-projet.webp",
+ "fit": "cover",
+ "transition": "slideleft",
+ "transitionDuration": 0.5,
+ "tagAvant": "AVANT",
+ "tagApres": "IMAGE DU PROJET",
+ "hook1": "Entre deux voisins. <em>Une maison refaite.</em>",
+ "hook2": "Les voisins, eux, ne bougent pas.",
+ "bottom1": "Une maison de ville, au milieu de sa rangée.",
+ "bottom2": "Nouveau toit, <b>nouvelle façade</b>.",
+ "endKicker": "Une maison mitoyenne ?",
+ "endTitle": "Hauteur, toit, <em>alignement.</em>",
+ "endSub": "On regarde le PLU d'abord.",
+ "endButton": "Écrivez « MITOYEN » en DM"
+}

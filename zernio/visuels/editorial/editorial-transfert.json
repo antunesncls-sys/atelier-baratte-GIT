@@ -1,0 +1,24 @@
+{
+ "kicker": "TERRAIN AVEC PERMIS",
+ "title": "Le terrain a déjà un permis. [[Mais il n'est pas à votre nom.]]",
+ "sub": "Avant de tout redéposer, une question à se poser.",
+ "steps": [
+  {
+   "title": "La réponse dépend de votre cas",
+   "text": [
+    "Le permis peut-il passer à votre nom ?",
+    "",
+    "Qu'est-ce qui change, et qu'est-ce qui ne change pas ?",
+    "",
+    "Que vérifier avant de signer ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
+  }
+ ],
+ "end": "Un permis peut s'acheter avec le terrain.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « TRANSFERT » en DM pour la réponse"
+}

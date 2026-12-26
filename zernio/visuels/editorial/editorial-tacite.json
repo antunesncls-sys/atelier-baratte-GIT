@@ -1,0 +1,28 @@
+{
+ "kicker": "PERMIS TACITE",
+ "title": "Pas de réponse de la mairie ? [[Mais un papier existe.]]",
+ "sub": "Le silence peut valoir accord. Encore faut-il pouvoir le prouver.",
+ "steps": [
+  {
+   "title": "La réponse dépend de votre cas",
+   "text": [
+    "Le délai est-il vraiment passé ?",
+    "",
+    "Votre projet fait-il partie des exceptions ?",
+    "",
+    "Quel papier demander, et à qui ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
+  }
+ ],
+ "end": "Un silence, ça se prouve.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « TACITE » en DM pour la réponse",
+ "photo": {
+  "src": "brand/photos/houilles-extension-dp.webp",
+  "label": "UN PROJET CONSTRUISEZ · IMAGE DU PROJET"
+ }
+}

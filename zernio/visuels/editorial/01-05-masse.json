@@ -1,0 +1,25 @@
+{
+ "label": "CONSEIL",
+ "kicker": "PLAN DE MASSE",
+ "title": "La mairie lit d'abord une pièce. [[Donc soignez-la.]]",
+ "sub": "Le plan de masse, la vue de votre projet vu du ciel.",
+ "steps": [
+  {
+   "title": "La réponse dépend de votre cas",
+   "text": [
+    "Qu'est-ce que la mairie y cherche en premier ?",
+    "",
+    "Quelles cotes ne doivent jamais manquer ?",
+    "",
+    "Comment montrer l'existant et le projet ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
+  }
+ ],
+ "end": "Chaque projet a sa réponse.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « MASSE » en DM pour la réponse"
+}

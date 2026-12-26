@@ -1,0 +1,517 @@
+{
+ "_note": "Musiques TikTok (bibliothèque commerciale, id = clip.id). Une musique ne sert qu'une fois : « post » reçoit la date du post qui l'utilise. Les 6 titres de 2026 (anciens) ne sont plus utilisés.",
+ "anciennes": [
+  "6716010812382644226",
+  "6867622442538371073",
+  "6873559269908678657",
+  "7244681450854975489",
+  "7338118640749365249",
+  "7395017880255989776"
+ ],
+ "titres": [
+  {
+   "id": "7482874811062847504",
+   "titre": "Jazz Blue",
+   "artiste": "Wallvas",
+   "genre": "JAZZ",
+   "post": "2026-12-26 20:45"
+  },
+  {
+   "id": "6817133731329869825",
+   "titre": "Corporate VP, glamorous, fashionable, gentle",
+   "artiste": "zomap",
+   "genre": "ALL",
+   "post": "2026-12-27 20:45"
+  },
+  {
+   "id": "6873614852321970177",
+   "titre": "Forest Glamping-Refreshing Ukulele and Pi(859667)",
+   "artiste": "Imo-Kenpi-House",
+   "genre": "ALL",
+   "post": "2026-12-28 20:45"
+  },
+  {
+   "id": "7177809413976918017",
+   "titre": "Lucky Thing (Lofi)",
+   "artiste": "Muspace Lofi",
+   "genre": "ALL",
+   "post": "2026-12-29 12:30"
+  },
+  {
+   "id": "7429356030109239313",
+   "titre": "All Yours - Instrumental",
+   "artiste": "Tyler Herwig",
+   "genre": "POP",
+   "post": "2026-12-29 20:45"
+  },
+  {
+   "id": "7675932778488678416",
+   "titre": "A soothing piano to accompany the rain(1720352)",
+   "artiste": "RIMAKO",
+   "genre": "EASY_LISTENING",
+   "post": "2026-12-30 20:45"
+  },
+  {
+   "id": "6817472741495539713",
+   "titre": "Refreshing and transparent acoustic music",
+   "artiste": "Yusuke Shimizu",
+   "genre": "ALL",
+   "post": "2026-12-31 12:15"
+  },
+  {
+   "id": "7031666552407590913",
+   "titre": "Happy Light Jazz - Cafe3(1133560)",
+   "artiste": "Kobat",
+   "genre": "JAZZ",
+   "post": "2026-12-31 18:30"
+  },
+  {
+   "id": "6860561765055334402",
+   "titre": "Corporate VP video, 154 orchestra, refreshing H(843437)",
+   "artiste": "arachang",
+   "genre": "EASY_LISTENING",
+   "post": "2027-01-01 17:45"
+  },
+  {
+   "id": "7023375768554047489",
+   "titre": "Promotional",
+   "artiste": "FlyFlyMusic",
+   "genre": "POP",
+   "post": "2027-01-02 12:30"
+  },
+  {
+   "id": "7452588625906714625",
+   "titre": "little step",
+   "artiste": "Ullim Music",
+   "genre": "EASY_LISTENING",
+   "post": "2027-01-02 20:45"
+  },
+  {
+   "id": "6981828410792216577",
+   "titre": "Little Things",
+   "artiste": "Adrián Berenguer",
+   "genre": "NEW_AGE",
+   "post": "2027-01-03 20:45"
+  },
+  {
+   "id": "7133389378496006145",
+   "titre": "Breezeway",
+   "artiste": "Atomica Music",
+   "genre": "POP",
+   "post": "2027-01-04 20:45"
+  },
+  {
+   "id": "7194130826018162689",
+   "titre": "Tell Me Where to Go (Lofi)",
+   "artiste": "Muspace Lofi",
+   "genre": "ALL",
+   "post": "2027-01-05 12:30"
+  },
+  {
+   "id": "7021234492715862018",
+   "titre": "Everyday jazz bass-based fashion(1110375)",
+   "artiste": "cassettetape",
+   "genre": "ALL",
+   "post": "2027-01-05 20:45"
+  },
+  {
+   "id": "7223834719556749314",
+   "titre": "loop, piano, refreshing, sunny, light(1422148)",
+   "artiste": "Lill Lilly",
+   "genre": "ALL",
+   "post": "2027-01-06 20:45"
+  },
+  {
+   "id": "7247803271426803714",
+   "titre": "In My Own Mind",
+   "artiste": "Atomica Music",
+   "genre": "JAZZ",
+   "post": "2027-01-07 12:15"
+  },
+  {
+   "id": "6860537653545142274",
+   "titre": "Positive Uplifting Corporate 125bpm(850693)",
+   "artiste": "Hanadayama Music Lab",
+   "genre": "ALL",
+   "post": "2027-01-07 18:30"
+  },
+  {
+   "id": "6817187392546408450",
+   "titre": "Fun days that you want to skip",
+   "artiste": "Quitos",
+   "genre": "EASY_LISTENING",
+   "post": "2027-01-08 17:45"
+  },
+  {
+   "id": "6962023155254691842",
+   "titre": "Ambient Modern Chill Out Tech",
+   "artiste": "LuckyBlackCat",
+   "genre": "ELECTRONIC",
+   "post": "2027-01-09 12:30"
+  },
+  {
+   "id": "7240357388736792578",
+   "titre": "Incandescent",
+   "artiste": "idylla",
+   "genre": "ELECTRONIC",
+   "post": "2027-01-09 20:45"
+  },
+  {
+   "id": "6714532073182333697",
+   "titre": "Future",
+   "artiste": "BCD Studio",
+   "genre": "EASY_LISTENING",
+   "post": "2027-01-10 20:45"
+  },
+  {
+   "id": "7065441671458883586",
+   "titre": "Feeling the seasons around, I tried playing the acoustic guitar(1200024)",
+   "artiste": "kajisan",
+   "genre": "ALL",
+   "post": "2027-01-11 20:45"
+  },
+  {
+   "id": "7539149620821362689",
+   "titre": "Moment Of Reflection",
+   "artiste": "Jhonatan Rodrigues & Piano Sky & Dee Piano",
+   "genre": "EASY_LISTENING",
+   "post": "2027-01-12 12:30"
+  },
+  {
+   "id": "6618871733141113604",
+   "titre": "Sunrise",
+   "artiste": "BCD Studio",
+   "genre": "ELECTRONIC",
+   "post": "2027-01-12 20:45"
+  },
+  {
+   "id": "6828854375641778177",
+   "titre": "Unshifted",
+   "artiste": "Park Bird",
+   "genre": "EASY_LISTENING",
+   "post": "2027-01-13 20:45"
+  },
+  {
+   "id": "7179308685070616577",
+   "titre": "Need You Whole (Lofi)",
+   "artiste": "Muspace Lofi",
+   "genre": "ALL",
+   "post": "2027-01-14 12:15"
+  },
+  {
+   "id": "7600197857744586769",
+   "titre": "Strings in Solitude 3",
+   "artiste": "Hanna Ekström",
+   "genre": "ALL",
+   "post": "2027-01-14 18:30"
+  },
+  {
+   "id": "7168570536216233985",
+   "titre": "Blessing Card",
+   "artiste": "Muspace Lofi",
+   "genre": "ALL",
+   "post": "2027-01-15 17:45"
+  },
+  {
+   "id": "7101889190484248577",
+   "titre": "Summer Day",
+   "artiste": "Mezzosound",
+   "genre": "ELECTRONIC, TROPICAL_HOUSE",
+   "post": "2027-01-16 12:30"
+  },
+  {
+   "id": "7173742929482909697",
+   "titre": "Something to Forget (Lofi)",
+   "artiste": "Muspace Lofi",
+   "genre": "ALL",
+   "post": "2027-01-16 20:45"
+  },
+  {
+   "id": "6773560082060806145",
+   "titre": "Hiding Out Downtown",
+   "artiste": "Nicky Dowling",
+   "genre": "JAZZ",
+   "post": "2027-01-17 20:45"
+  },
+  {
+   "id": "7086562622027384834",
+   "titre": "Finally You Are Here",
+   "artiste": "BCD Studio",
+   "genre": "SOUNDTRACK",
+   "post": "2027-01-18 20:45"
+  },
+  {
+   "id": "7613504369306044432",
+   "titre": "Luxe",
+   "artiste": "Johannes Bornlöf",
+   "genre": "EASY_LISTENING",
+   "post": "2027-01-19 12:30"
+  },
+  {
+   "id": "7023375770634422273",
+   "titre": "Presentation",
+   "artiste": "FlyFlyMusic",
+   "genre": "ELECTRONIC, TROPICAL_HOUSE",
+   "post": "2027-01-19 20:45"
+  },
+  {
+   "id": "7504982124517394449",
+   "titre": "A Success Story",
+   "artiste": "FASSounds",
+   "genre": "ELECTRONIC",
+   "post": "2027-01-20 20:45"
+  },
+  {
+   "id": "7686112478426531856",
+   "titre": "Amazing Moment",
+   "artiste": "Dy Kamylle",
+   "genre": "POP",
+   "post": "2027-01-21 12:15"
+  },
+  {
+   "id": "6777274113254754306",
+   "titre": "Pieces (Solo Piano Version)",
+   "artiste": "Danilo Stankovic",
+   "genre": "EASY_LISTENING",
+   "post": "2027-01-21 18:30"
+  },
+  {
+   "id": "7115024563977390082",
+   "titre": "Hey It's Me",
+   "artiste": "BCD Studio",
+   "genre": "ELECTRONIC",
+   "post": "2027-01-22 17:45"
+  },
+  {
+   "id": "6773562969839110145",
+   "titre": "Careful Consideration",
+   "artiste": "Jon Björk",
+   "genre": "ALL",
+   "post": "2027-01-23 12:30"
+  },
+  {
+   "id": "6692683186809359108",
+   "titre": "Countless",
+   "artiste": "BCD Studio",
+   "genre": "ALL",
+   "post": "2027-01-23 20:45"
+  },
+  {
+   "id": "7449803023785297937",
+   "titre": "My Zen Mornings",
+   "artiste": "soulful beats",
+   "genre": "EASY_LISTENING",
+   "post": "2027-01-24 20:45"
+  },
+  {
+   "id": "6681198633301314311",
+   "titre": "Canyons",
+   "artiste": "BCD Studio",
+   "genre": "ELECTRONIC",
+   "post": "2027-01-25 20:45"
+  },
+  {
+   "id": "7681977311990925313",
+   "titre": "A Confident Push",
+   "artiste": "The Sura Quintet",
+   "genre": "ALL",
+   "post": "2027-01-26 12:30"
+  },
+  {
+   "id": "6773560660774094849",
+   "titre": "Cool Cat Alley",
+   "artiste": "Alvaro Antin",
+   "genre": "ALL",
+   "post": "2027-01-26 20:45"
+  },
+  {
+   "id": "7381913955586983953",
+   "titre": "Golden Grooves",
+   "artiste": "Nimbora",
+   "genre": "JAZZ",
+   "post": "2027-01-27 20:45"
+  },
+  {
+   "id": "6839729479783303169",
+   "titre": "A simple piano melody. Floating feeling. EDM.(236622)",
+   "artiste": "RAINBOW STRINGS",
+   "genre": "ALL",
+   "post": "2027-01-28 12:15"
+  },
+  {
+   "id": "7405108641009108993",
+   "titre": "Dancing Through the Air",
+   "artiste": "JAZZY.KEI2",
+   "genre": "ALL",
+   "post": "2027-01-28 18:30"
+  },
+  {
+   "id": "7436195813770430481",
+   "titre": "Forgiveness (Instrumental)",
+   "artiste": "Chris Dupont",
+   "genre": "POP, INDIE_POP",
+   "post": "2027-01-29 17:45"
+  },
+  {
+   "id": "7182266880508299265",
+   "titre": "Slow Life (Lofi)",
+   "artiste": "Muspace Lofi",
+   "genre": "ALL",
+   "post": "2027-01-30 12:30"
+  },
+  {
+   "id": "7145468331472979970",
+   "titre": "Free Time",
+   "artiste": "Muspace Lofi",
+   "genre": "ALL",
+   "post": "2027-01-30 20:45"
+  },
+  {
+   "id": "7175294270289479682",
+   "titre": "Shine On (Lofi)",
+   "artiste": "Muspace Lofi",
+   "genre": "ALL",
+   "post": "2027-01-31 20:45"
+  },
+  {
+   "id": "7187826526048487425",
+   "titre": "Afternoon in Sicily (Lofi)",
+   "artiste": "Muspace Lofi",
+   "genre": "ALL",
+   "post": "2026-12-26 18:30"
+  },
+  {
+   "id": "7190794690772338689",
+   "titre": "Secret Garden (Lofi)",
+   "artiste": "Muspace Lofi",
+   "genre": "ALL",
+   "post": "2026-12-27 12:30"
+  },
+  {
+   "id": "6860182387435767809",
+   "titre": "Timelapse",
+   "artiste": "Adrián Berenguer",
+   "genre": "NEW_AGE",
+   "post": "2027-01-03 12:30"
+  },
+  {
+   "id": "7210601088247711745",
+   "titre": "Land",
+   "artiste": "Adrián Berenguer",
+   "genre": "NEW_AGE",
+   "post": "2027-01-10 12:30"
+  },
+  {
+   "id": "7314372232342505474",
+   "titre": "Casual Swinging (Short)(1495394)",
+   "artiste": "Kobat",
+   "genre": "JAZZ",
+   "post": "2027-01-17 12:30"
+  },
+  {
+   "id": "7157018661314627585",
+   "titre": "Natural food, cooking and recipes, cooking background music(1324745)",
+   "artiste": "MATSU",
+   "genre": "ALL",
+   "post": "2027-01-24 12:30"
+  },
+  {
+   "id": "6715977167433369602",
+   "titre": "Arc de Triomphe",
+   "artiste": "Paris Café Society",
+   "genre": "JAZZ",
+   "post": "2027-01-31 12:30"
+  },
+  {
+   "id": "7146285903969781762",
+   "titre": "Cooking, perfect piano for Vlog(1309346)",
+   "artiste": "TETTASUN",
+   "genre": "EASY_LISTENING",
+   "post": "2027-02-07 12:30"
+  },
+  {
+   "id": "7561634954330163201",
+   "titre": "Modern and sophisticated background music(1661685)",
+   "artiste": "musicabeats",
+   "genre": "ELECTRONIC",
+   "post": null
+  },
+  {
+   "id": "6817453979945928705",
+   "titre": "Best background music for corporate CM, company description videos, etc.",
+   "artiste": "harryfaoki",
+   "genre": "ELECTRONIC",
+   "post": null
+  },
+  {
+   "id": "7179711447759489026",
+   "titre": "Deep and soft background(1233480)",
+   "artiste": "MaxRecStudio",
+   "genre": "ALL",
+   "post": null
+  },
+  {
+   "id": "7023375768101079042",
+   "titre": "Background",
+   "artiste": "FlyFlyMusic",
+   "genre": "POP",
+   "post": null
+  },
+  {
+   "id": "7348963992872175618",
+   "titre": "Vintage Vibe",
+   "artiste": "Dutrex",
+   "genre": "ELECTRONIC",
+   "post": null
+  },
+  {
+   "id": "6904668225284343810",
+   "titre": "Fire Fly, Pt.1",
+   "artiste": "BCD Studio",
+   "genre": "ALL",
+   "post": null
+  },
+  {
+   "id": "7075908388312139777",
+   "titre": "Run / seaside / early morning / comfortable EDM loop(1213476)",
+   "artiste": "zomap",
+   "genre": "ALL",
+   "post": null
+  },
+  {
+   "id": "6799249427404949505",
+   "titre": "Kaleidoscope",
+   "artiste": "Adrián Berenguer",
+   "genre": "NEW_AGE",
+   "post": null
+  },
+  {
+   "id": "7190794683415562242",
+   "titre": "Take a Deep Breath (Lofi)",
+   "artiste": "Muspace Lofi",
+   "genre": "ALL",
+   "post": null
+  },
+  {
+   "id": "7221171474311989250",
+   "titre": "Big Smile (Lofi)",
+   "artiste": "Muspace Lofi",
+   "genre": "ALL",
+   "post": null
+  },
+  {
+   "id": "7144133683287427073",
+   "titre": "Unrestrained Life",
+   "artiste": "Muspace Lofi",
+   "genre": "ALL",
+   "post": null
+  },
+  {
+   "id": "7144118189138380801",
+   "titre": "Deep Blue Beach",
+   "artiste": "Muspace Lofi",
+   "genre": "ALL",
+   "post": null
+  }
+ ]
+}

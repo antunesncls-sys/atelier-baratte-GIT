@@ -1,0 +1,78 @@
+{
+ "kicker": "CAS CLIENT · COURTRY (77)",
+ "beats": [
+  {
+   "img": "brand/photos/projets/courtry-pc-apres.jpg",
+   "audio": "reels/voix/cc-courtry-0.mp3",
+   "text": "5 logements dans une seule maison : c'est possible ?",
+   "from": 0.47,
+   "to": 0.52,
+   "cy": 0.45,
+   "tag": "IMAGE DU PROJET"
+  },
+  {
+   "img": "brand/photos/projets/courtry-pc-apres.jpg",
+   "audio": "reels/voix/cc-courtry-1.mp3",
+   "text": "Oui. Ici, 5 deux-pièces, avec un permis de construire.",
+   "from": 0.5,
+   "to": 0.56,
+   "cy": 0.45,
+   "tag": "IMAGE DU PROJET"
+  },
+  {
+   "img": "brand/photos/projets/courtry-pc-avant.jpg",
+   "audio": "reels/voix/cc-courtry-2.mp3",
+   "text": "Mais les logements, ce n'est pas le plus difficile.",
+   "from": 0.47,
+   "to": 0.52,
+   "cy": 0.45,
+   "tag": "AVANT"
+  },
+  {
+   "img": "brand/photos/projets/courtry-pc-apres.jpg",
+   "audio": "reels/voix/cc-courtry-3.mp3",
+   "text": "C'est le stationnement : 8 places de plus sur le terrain.",
+   "from": 0.62,
+   "to": 0.7,
+   "cy": 0.6,
+   "tag": "IMAGE DU PROJET"
+  },
+  {
+   "img": "brand/photos/projets/courtry-pc-avant.jpg",
+   "audio": "reels/voix/cc-courtry-4.mp3",
+   "text": "Et la maison change aussi de visage.",
+   "from": 0.52,
+   "to": 0.47,
+   "cy": 0.45,
+   "tag": "AVANT"
+  },
+  {
+   "img": "brand/photos/projets/courtry-pc-apres.jpg",
+   "audio": "reels/voix/cc-courtry-5.mp3",
+   "text": "Un toit à la Mansart avec des lucarnes, et de la meulière au rez-de-chaussée.",
+   "from": 0.48,
+   "to": 0.5,
+   "cy": 0.42,
+   "tag": "IMAGE DU PROJET"
+  },
+  {
+   "img": "brand/photos/projets/courtry-pc-apres.jpg",
+   "audio": "reels/voix/cc-courtry-6.mp3",
+   "text": "Une maison à diviser ? Écrivez « LOGEMENTS » en commentaire.",
+   "from": 0.56,
+   "to": 0.5,
+   "cy": 0.5,
+   "tag": "IMAGE DU PROJET",
+   "cta": true
+  },
+  {
+   "img": "brand/photos/projets/courtry-pc-apres.jpg",
+   "audio": "reels/voix/cc-courtry-7.mp3",
+   "text": "À Courtry : 5 logements, 8 places, un portail de 3,50 m. Un seul permis de construire.",
+   "from": 0.42,
+   "to": 0.62,
+   "cy": 0.5,
+   "tag": "IMAGE DU PROJET"
+  }
+ ]
+}

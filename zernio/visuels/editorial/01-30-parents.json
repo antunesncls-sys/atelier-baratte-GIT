@@ -1,0 +1,25 @@
+{
+ "label": "VOS QUESTIONS",
+ "kicker": "POUR MES PARENTS",
+ "title": "« Une petite maison pour mes parents. [[C'est possible ?]] »",
+ "sub": "Au fond du jardin, à côté de vous.",
+ "steps": [
+  {
+   "title": "La réponse dépend de votre cas",
+   "text": [
+    "Le PLU autorise-t-il une deuxième construction ?",
+    "",
+    "Par où passe l'accès ?",
+    "",
+    "Comment amener l'eau et l'électricité ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
+  }
+ ],
+ "end": "Vous vous posez la même question ?",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « PARENTS » en DM pour la réponse"
+}

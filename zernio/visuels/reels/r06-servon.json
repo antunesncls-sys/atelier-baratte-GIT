@@ -1,0 +1,17 @@
+{
+ "avant": "brand/photos/projets/servon-rue-avant.webp",
+ "apres": "brand/photos/projets/servon-rue-apres.webp",
+ "fit": "cover",
+ "transition": "wipeleft",
+ "transitionDuration": 1.1,
+ "tagAvant": "AVANT",
+ "tagApres": "IMAGE DU PROJET",
+ "hook1": "Une maison de village. <em>2 logements.</em>",
+ "hook2": "Mais 4 places de parking exigées.",
+ "bottom1": "Servon (77) · la maison aujourd'hui.",
+ "bottom2": "Garage surélevé : <b>33,8 m²</b> en plus.",
+ "endKicker": "Une maison à diviser ?",
+ "endTitle": "Le stationnement <em>d'abord.</em>",
+ "endSub": "PLU, plans, dossier, dépôt.",
+ "endButton": "Écrivez « PARKING » en DM"
+}

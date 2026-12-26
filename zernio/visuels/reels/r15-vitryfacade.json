@@ -1,0 +1,17 @@
+{
+ "avant": "brand/photos/projets/vitry-facade-sud-existant.jpg",
+ "apres": "brand/photos/projets/vitry-facade-sud-projet.jpg",
+ "fit": "contain",
+ "transition": "slideleft",
+ "transitionDuration": 0.5,
+ "tagAvant": "AVANT",
+ "tagApres": "IMAGE DU PROJET",
+ "hook1": "Une façade refaite. <em>Et remise en règle.</em>",
+ "hook2": "En une seule déclaration.",
+ "bottom1": "Vitry-sur-Seine (94) · la façade existante.",
+ "bottom2": "Isolation ton pierre, <b>soubassement vert</b>.",
+ "endKicker": "Refaire votre façade ?",
+ "endTitle": "Ce qui se déclare, <em>et comment.</em>",
+ "endSub": "Relevé, plans, déclaration préalable.",
+ "endButton": "Écrivez « RÉGUL » en DM"
+}

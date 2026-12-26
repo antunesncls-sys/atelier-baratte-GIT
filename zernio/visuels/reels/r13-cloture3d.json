@@ -1,0 +1,17 @@
+{
+ "avant": "brand/photos/projets/argenteuil-3d-existant.webp",
+ "apres": "brand/photos/projets/argenteuil-3d-projet.webp",
+ "fit": "contain",
+ "transition": "slideleft",
+ "transitionDuration": 0.5,
+ "tagAvant": "AVANT",
+ "tagApres": "IMAGE DU PROJET",
+ "hook1": "Une clôture. <em>Elle aussi en 3D.</em>",
+ "hook2": "Pour que la mairie voie le résultat.",
+ "bottom1": "Argenteuil (95) · l'existant en 3D.",
+ "bottom2": "Lames aluminium <b>RAL 7016</b>, portails élargis.",
+ "endKicker": "Une clôture à refaire ?",
+ "endTitle": "Ce que dit <em>votre PLU.</em>",
+ "endSub": "Plans, 3D, déclaration préalable.",
+ "endButton": "Écrivez « CLÔTURE » en DM"
+}

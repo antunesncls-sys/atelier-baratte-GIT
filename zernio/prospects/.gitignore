@@ -1,0 +1,4 @@
+# Le tableau rempli ne va jamais dans le dépôt (public) : seuls le modèle et ce fichier sont suivis.
+*
+!modele-suivi-prospects.csv
+!.gitignore

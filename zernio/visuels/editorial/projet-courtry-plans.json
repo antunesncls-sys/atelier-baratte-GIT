@@ -1,0 +1,43 @@
+{
+ "label": "PROJET",
+ "kicker": "PROJET · COURTRY (77)",
+ "title": "Une maison. [[Cinq T2.]]",
+ "sub": "Les plans, étage par étage.",
+ "steps": [
+  {
+   "title": "Rez-de-chaussée et étage",
+   "imgs": [
+    {"src": "brand/photos/projets/courtry-plan-rdc.jpg", "label": "REZ-DE-CHAUSSÉE · PLAN DU PROJET", "fit": "contain"},
+    {"src": "brand/photos/projets/courtry-plan-etage.jpg", "label": "1ER ÉTAGE · PLAN DU PROJET", "after": true, "fit": "contain"}
+   ]
+  },
+  {
+   "title": "Sous le toit",
+   "imgs": [
+    {"src": "brand/photos/projets/courtry-plan-combles.jpg", "label": "COMBLES · PLAN DU PROJET", "fit": "contain"},
+    {"src": "brand/photos/projets/courtry-3d-jardin.jpg", "label": "CÔTÉ JARDIN · IMAGE DU PROJET", "after": true, "fit": "cover"}
+   ]
+  },
+  {
+   "title": "La question",
+   "text": [
+    "Un T2 au rez-de-chaussée, deux à l'étage, deux sous le toit.",
+    "",
+    "Mais où ranger les vélos, les poubelles et les voitures de cinq foyers ?",
+    "",
+    "Comment on a monté le dossier ? On vous l'explique en DM."
+   ]
+  }
+ ],
+ "end": "Diviser une maison, c'est aussi un dossier.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « LOGEMENTS » en DM pour savoir comment",
+ "photo": {
+  "src": "brand/photos/projets/courtry-3d-rue.jpg",
+  "label": "UN PROJET CONSTRUISEZ · IMAGE DU PROJET",
+  "fit": "contain"
+ }
+}

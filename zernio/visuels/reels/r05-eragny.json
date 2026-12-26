@@ -1,0 +1,17 @@
+{
+ "avant": "brand/photos/projets/eragny-rue-avant.webp",
+ "apres": "brand/photos/projets/eragny-rue-apres.webp",
+ "fit": "cover",
+ "transition": "wipeleft",
+ "transitionDuration": 1.1,
+ "tagAvant": "AVANT",
+ "tagApres": "IMAGE DU PROJET",
+ "hook1": "Même terrain. <em>Une autre maison.</em>",
+ "hook2": "Dans une rue déjà bâtie.",
+ "bottom1": "Éragny (95) · la maison aujourd'hui.",
+ "bottom2": "Volume, toit et façade repensés : <b>permis de construire</b>.",
+ "endKicker": "Transformer votre maison ?",
+ "endTitle": "Le faire accepter <em>dans la rue.</em>",
+ "endSub": "Plans, insertion, dossier, dépôt.",
+ "endButton": "Écrivez « MAISON » en DM"
+}

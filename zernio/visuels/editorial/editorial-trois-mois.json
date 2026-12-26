@@ -1,0 +1,24 @@
+{
+ "kicker": "PERMIS OBTENU",
+ "title": "Permis obtenu. [[Mais pas encore définitif.]]",
+ "sub": "Avant les gros travaux, un délai à connaître.",
+ "steps": [
+  {
+   "title": "La réponse dépend de votre cas",
+   "text": [
+    "Combien de temps pour les voisins ?",
+    "",
+    "Et pour la mairie ?",
+    "",
+    "Quand pouvez-vous vraiment démarrer ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
+  }
+ ],
+ "end": "Un permis devient solide avec le temps.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « DÉMARRER » en DM pour la réponse"
+}

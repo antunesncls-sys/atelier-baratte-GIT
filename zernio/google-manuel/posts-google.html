@@ -1,0 +1,384 @@
+<title>Posts Google Construisez</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,500&family=IBM+Plex+Mono:wght@500&family=Public+Sans:wght@400;600;700&display=swap">
+<style>
+/* Mise en page : une colonne de fiches datées, image à gauche et texte à copier à droite ; une seule ambiance sombre, celle de construisez.fr */
+:root {
+  --bg: #0b0c0f; --card: #13151b; --line: #242731; --fg: #fbfbfa; --dim: #9ca0ab;
+  --acc: #3e6b5c; --acc-l: #7fb3a0;
+  --display: 'Bodoni Moda', Didot, 'Times New Roman', serif;
+  --body: 'Public Sans', system-ui, sans-serif;
+  --mono: 'IBM Plex Mono', ui-monospace, monospace;
+  color-scheme: dark;
+}
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 16px; line-height: 1.5; }
+.wrap { max-width: 1080px; margin: 0 auto; padding-block: 40px 80px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: flex; flex-direction: column; gap: 28px; }
+.eyebrow, .lab, .when, .done, figcaption, .city { font-family: var(--mono); letter-spacing: .14em; text-transform: uppercase; font-size: 12px; color: var(--dim); }
+.eyebrow { color: var(--acc-l); }
+h1 { font-family: var(--display); font-weight: 500; font-size: clamp(36px, 6vw, 60px); line-height: 1.05; text-wrap: balance; margin: 8px 0 0; }
+h1 em { color: var(--acc-l); }
+.intro { max-width: 65ch; color: #d5d9dd; margin: 0; }
+.steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; counter-reset: s; }
+.steps li { counter-increment: s; background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 16px 18px; color: #d5d9dd; min-width: 0; }
+.steps li::before { content: counter(s); display: block; font-family: var(--mono); color: var(--acc-l); margin-bottom: 6px; }
+.steps b { color: var(--fg); }
+.progress { font-family: var(--mono); font-size: 13px; color: var(--acc-l); }
+.post { border-top: 1px solid var(--line); padding-top: 24px; display: flex; flex-direction: column; gap: 10px; }
+.post.is-done { opacity: .45; }
+.post-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.when { display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; color: var(--fg); }
+.when .n { color: var(--acc-l); }
+.when .time { color: var(--dim); }
+.done { display: flex; align-items: center; gap: 8px; cursor: pointer; color: var(--fg); }
+.done input { width: 18px; height: 18px; accent-color: var(--acc); }
+h2 { font-family: var(--display); font-weight: 500; font-size: clamp(24px, 3.4vw, 32px); line-height: 1.15; margin: 0; text-wrap: balance; }
+.city { margin: 0; text-transform: none; letter-spacing: .04em; }
+.body { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 24px; align-items: start; margin-top: 6px; }
+figure { margin: 0; display: flex; flex-direction: column; gap: 8px; }
+figure img { width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); }
+figcaption { text-transform: none; letter-spacing: .02em; font-size: 12px; }
+.txt { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.label-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.text { margin: 0; white-space: pre-wrap; font-family: var(--body); font-size: 15px; line-height: 1.55; background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 16px 18px; color: #e4e7ea; }
+.url { display: block; font-family: var(--mono); font-size: 12px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; color: var(--dim); overflow-wrap: anywhere; }
+.copy { font-family: var(--body); font-weight: 700; font-size: 14px; color: #fff; background: var(--acc); border: 0; border-radius: 6px; padding: 9px 14px; cursor: pointer; }
+.open { align-self: flex-start; font-weight: 700; font-size: 14px; color: #fff; background: var(--acc); border-radius: 6px; padding: 9px 14px; text-decoration: none; }
+.open:focus-visible { outline: 2px solid var(--acc-l); outline-offset: 2px; }
+.copy:hover { filter: brightness(1.12); }
+.copy:focus-visible, .done input:focus-visible { outline: 2px solid var(--acc-l); outline-offset: 2px; }
+.copy.ok { background: var(--card); color: var(--acc-l); box-shadow: inset 0 0 0 1px var(--acc); }
+@media (max-width: 720px) { .body { grid-template-columns: minmax(0, 1fr); } }
+@media (prefers-reduced-motion: no-preference) { .post { transition: opacity .2s; } }
+</style>
+
+<main class="wrap">
+  <header>
+    <div class="eyebrow">Construisez · fiche Google</div>
+    <h1>Vos posts Google, <em>prêts à publier</em></h1>
+  </header>
+  <p class="intro">Un post par date, le même jour que sur Instagram et Facebook. Comptez une minute par post. Cochez « Publié » une fois en ligne : la case reste cochée sur cet appareil.</p>
+  <ol class="steps">
+    <li>Sur votre téléphone, ouvrez <b>Google Maps</b> ou cherchez <b>« Construisez »</b> sur Google, puis touchez <b>Ajouter une actualité</b>.</li>
+    <li>Touchez <b>Ouvrir l'image en grand</b>, enregistrez-la (appui long), puis choisissez-la dans vos photos.</li>
+    <li>Collez le <b>texte</b> avec « Copier le texte ».</li>
+    <li>Ajoutez un bouton <b>En savoir plus</b> et collez le lien, puis <b>Publiez</b>.</li>
+  </ol>
+  <p class="progress" id="progress"></p>
+  
+<article class="post" id="p2026-12-04" data-id="2026-12-04">
+  <header class="post-head">
+    <div class="when"><span class="n">01</span><span class="day">vendredi 4 décembre</span><span class="time">dès 19:45</span></div>
+    <label class="done"><input type="checkbox" id="done-2026-12-04"> Publié</label>
+  </header>
+  <h2>Surélévation : les 3 vérifications avant de dessiner</h2>
+  <p class="city">📍 Saint-Maur-des-Fossés (94)</p>
+  <div class="body">
+    <figure><img src="images/2026-12-04-google-36-surelevationa.jpg" alt="Image du post : Surélévation : les 3 vérifications avant de dessiner" loading="lazy" width="1200" height="900"><a class="open" href="https://raw.githubusercontent.com/antunesncls-sys/atelier-baratte-GIT/af5493de98aa97989a62cced96f471f544713cd0/zernio/google-manuel/images/2026-12-04-google-36-surelevationa.jpg" target="_blank" rel="noopener">Ouvrir l'image en grand</a><figcaption>Puis appui long sur l'image : « Enregistrer » ou « Ajouter à Photos ».</figcaption></figure>
+    <div class="txt">
+      <div class="label-row"><span class="lab">Texte de l'actualité</span><button type="button" class="copy" data-target="t-2026-12-04">Copier le texte</button></div>
+      <pre id="t-2026-12-04" class="text">Un étage de plus, mais pas sans dossier. Avant de dessiner une surélévation, trois vérifications : la hauteur autorisée par le PLU (hauteur maximale, gabarit, toiture), les vues sur les voisins créées par les nouvelles fenêtres, et la structure, car murs et fondations doivent pouvoir porter l&#x27;étage.
+
+Jusqu&#x27;à 20 m² créés (40 m² en zone urbaine d&#x27;un PLU) : déclaration préalable. Au-delà : permis de construire, avec un architecte obligatoire si la maison dépasse 150 m² de surface de plancher.
+
+Construisez prépare et dépose vos autorisations d&#x27;urbanisme partout en Île-de-France. Devis sous 24 h.</pre>
+      <div class="label-row"><span class="lab">Bouton : En savoir plus</span><button type="button" class="copy" data-target="u-2026-12-04">Copier le lien</button></div>
+      <code id="u-2026-12-04" class="url">https://www.construisez.fr/?utm_source=google&utm_medium=gbp&utm_campaign=posts</code>
+    </div>
+  </div>
+</article>
+<article class="post" id="p2026-12-05" data-id="2026-12-05">
+  <header class="post-head">
+    <div class="when"><span class="n">02</span><span class="day">samedi 5 décembre</span><span class="time">dès 19:45</span></div>
+    <label class="done"><input type="checkbox" id="done-2026-12-05"> Publié</label>
+  </header>
+  <h2>Fenêtres et vues sur le voisin : les distances du Code civil</h2>
+  <p class="city">📍 Saint-Maur-des-Fossés (94)</p>
+  <div class="body">
+    <figure><img src="images/2026-12-05-google-37-vuesa.jpg" alt="Image du post : Fenêtres et vues sur le voisin : les distances du Code civil" loading="lazy" width="1200" height="900"><a class="open" href="https://raw.githubusercontent.com/antunesncls-sys/atelier-baratte-GIT/af5493de98aa97989a62cced96f471f544713cd0/zernio/google-manuel/images/2026-12-05-google-37-vuesa.jpg" target="_blank" rel="noopener">Ouvrir l'image en grand</a><figcaption>Puis appui long sur l'image : « Enregistrer » ou « Ajouter à Photos ».</figcaption></figure>
+    <div class="txt">
+      <div class="label-row"><span class="lab">Texte de l'actualité</span><button type="button" class="copy" data-target="t-2026-12-05">Copier le texte</button></div>
+      <pre id="t-2026-12-05" class="text">Votre permis est accordé, mais une fenêtre peut encore poser problème. Le Code civil impose 1,90 m entre une vue droite (fenêtre, balcon, terrasse face à la propriété voisine) et la limite, et 0,60 m pour une vue oblique. Plus près, seul un jour de souffrance est possible : un vitrage translucide et fixe, posé assez haut.
+
+Un permis est délivré sous réserve du droit des tiers : un voisin peut demander au juge de fermer une vue trop proche. On vérifie ces distances dès la conception.
+
+Construisez prépare et dépose vos autorisations d&#x27;urbanisme partout en Île-de-France. Devis sous 24 h.</pre>
+      <div class="label-row"><span class="lab">Bouton : En savoir plus</span><button type="button" class="copy" data-target="u-2026-12-05">Copier le lien</button></div>
+      <code id="u-2026-12-05" class="url">https://www.construisez.fr/?utm_source=google&utm_medium=gbp&utm_campaign=posts</code>
+    </div>
+  </div>
+</article>
+<article class="post" id="p2026-12-06" data-id="2026-12-06">
+  <header class="post-head">
+    <div class="when"><span class="n">03</span><span class="day">dimanche 6 décembre</span><span class="time">dès 19:45</span></div>
+    <label class="done"><input type="checkbox" id="done-2026-12-06"> Publié</label>
+  </header>
+  <h2>Permis de démolir : quand il est obligatoire</h2>
+  <p class="city">📍 Saint-Maur-des-Fossés (94)</p>
+  <div class="body">
+    <figure><img src="images/2026-12-06-google-38-demolira.jpg" alt="Image du post : Permis de démolir : quand il est obligatoire" loading="lazy" width="1200" height="900"><a class="open" href="https://raw.githubusercontent.com/antunesncls-sys/atelier-baratte-GIT/af5493de98aa97989a62cced96f471f544713cd0/zernio/google-manuel/images/2026-12-06-google-38-demolira.jpg" target="_blank" rel="noopener">Ouvrir l'image en grand</a><figcaption>Puis appui long sur l'image : « Enregistrer » ou « Ajouter à Photos ».</figcaption></figure>
+    <div class="txt">
+      <div class="label-row"><span class="lab">Texte de l'actualité</span><button type="button" class="copy" data-target="t-2026-12-06">Copier le texte</button></div>
+      <pre id="t-2026-12-06" class="text">Démolir une annexe, un garage, une véranda ou un mur : faut-il un permis de démolir ? Il est obligatoire en secteur protégé (abords d&#x27;un monument historique, site patrimonial remarquable, site classé ou inscrit), dans les communes qui l&#x27;ont institué, et pour les bâtiments protégés par le PLU. Même une démolition partielle est concernée.
+
+Si vous démolissez pour reconstruire ou agrandir, la démolition peut être demandée dans le même permis de construire.
+
+Construisez prépare et dépose vos autorisations d&#x27;urbanisme partout en Île-de-France. Devis sous 24 h.</pre>
+      <div class="label-row"><span class="lab">Bouton : En savoir plus</span><button type="button" class="copy" data-target="u-2026-12-06">Copier le lien</button></div>
+      <code id="u-2026-12-06" class="url">https://www.construisez.fr/?utm_source=google&utm_medium=gbp&utm_campaign=posts</code>
+    </div>
+  </div>
+</article>
+<article class="post" id="p2026-12-07" data-id="2026-12-07">
+  <header class="post-head">
+    <div class="when"><span class="n">04</span><span class="day">lundi 7 décembre</span><span class="time">dès 19:45</span></div>
+    <label class="done"><input type="checkbox" id="done-2026-12-07"> Publié</label>
+  </header>
+  <h2>Surface de plancher et emprise au sol : la différence</h2>
+  <p class="city">📍 Saint-Maur-des-Fossés (94)</p>
+  <div class="body">
+    <figure><img src="images/2026-12-07-google-39-surfacesa.jpg" alt="Image du post : Surface de plancher et emprise au sol : la différence" loading="lazy" width="1200" height="900"><a class="open" href="https://raw.githubusercontent.com/antunesncls-sys/atelier-baratte-GIT/af5493de98aa97989a62cced96f471f544713cd0/zernio/google-manuel/images/2026-12-07-google-39-surfacesa.jpg" target="_blank" rel="noopener">Ouvrir l'image en grand</a><figcaption>Puis appui long sur l'image : « Enregistrer » ou « Ajouter à Photos ».</figcaption></figure>
+    <div class="txt">
+      <div class="label-row"><span class="lab">Texte de l'actualité</span><button type="button" class="copy" data-target="t-2026-12-07">Copier le texte</button></div>
+      <pre id="t-2026-12-07" class="text">Même maison, mais pas les mêmes m². La surface de plancher compte les surfaces closes et couvertes de plus de 1,80 m sous plafond, mesurées à l&#x27;intérieur des murs. L&#x27;emprise au sol est l&#x27;empreinte du bâtiment vu du ciel, murs, auvents et débords portés compris.
+
+Les deux décident du type d&#x27;autorisation, de l&#x27;obligation de recourir à un architecte au-delà de 150 m² de surface de plancher, et du respect du coefficient d&#x27;emprise au sol du PLU.
+
+Construisez prépare et dépose vos autorisations d&#x27;urbanisme partout en Île-de-France. Devis sous 24 h.</pre>
+      <div class="label-row"><span class="lab">Bouton : En savoir plus</span><button type="button" class="copy" data-target="u-2026-12-07">Copier le lien</button></div>
+      <code id="u-2026-12-07" class="url">https://www.construisez.fr/?utm_source=google&utm_medium=gbp&utm_campaign=posts</code>
+    </div>
+  </div>
+</article>
+<article class="post" id="p2026-12-08" data-id="2026-12-08">
+  <header class="post-head">
+    <div class="when"><span class="n">05</span><span class="day">mardi 8 décembre</span><span class="time">dès 19:45</span></div>
+    <label class="done"><input type="checkbox" id="done-2026-12-08"> Publié</label>
+  </header>
+  <h2>Le voisin et le recours</h2>
+  <p class="city">📍 Saint-Maur-des-Fossés (94)</p>
+  <div class="body">
+    <figure><img src="images/2026-12-08-google-05-recours-voisin.jpg" alt="Image du post : Le voisin et le recours" loading="lazy" width="1200" height="900"><a class="open" href="https://raw.githubusercontent.com/antunesncls-sys/atelier-baratte-GIT/af5493de98aa97989a62cced96f471f544713cd0/zernio/google-manuel/images/2026-12-08-google-05-recours-voisin.jpg" target="_blank" rel="noopener">Ouvrir l'image en grand</a><figcaption>Puis appui long sur l'image : « Enregistrer » ou « Ajouter à Photos ».</figcaption></figure>
+    <div class="txt">
+      <div class="label-row"><span class="lab">Texte de l'actualité</span><button type="button" class="copy" data-target="t-2026-12-08">Copier le texte</button></div>
+      <pre id="t-2026-12-08" class="text">« Mon voisin a fait un recours contre mon permis. » Ce qu&#x27;il faut savoir.
+
+Le délai de recours des tiers est de 2 mois, à partir de l&#x27;affichage du permis sur le terrain, visible depuis la rue. Mal affiché, le délai peut ne jamais commencer : faites constater l&#x27;affichage. Présenter le projet aux voisins avant le dépôt désamorce la plupart des conflits, et un projet bien conçu laisse peu de prise à un recours.
+
+Construisez conçoit des projets solides face au PLU. Devis sous 24 h.</pre>
+      <div class="label-row"><span class="lab">Bouton : En savoir plus</span><button type="button" class="copy" data-target="u-2026-12-08">Copier le lien</button></div>
+      <code id="u-2026-12-08" class="url">https://www.construisez.fr/?utm_source=google&utm_medium=gbp&utm_campaign=posts</code>
+    </div>
+  </div>
+</article>
+<article class="post" id="p2026-12-09" data-id="2026-12-09">
+  <header class="post-head">
+    <div class="when"><span class="n">06</span><span class="day">mercredi 9 décembre</span><span class="time">dès 19:45</span></div>
+    <label class="done"><input type="checkbox" id="done-2026-12-09"> Publié</label>
+  </header>
+  <h2>Zone inondable : ce que le PPRI peut imposer</h2>
+  <p class="city">📍 Saint-Maur-des-Fossés (94)</p>
+  <div class="body">
+    <figure><img src="images/2026-12-09-google-40-ppria.jpg" alt="Image du post : Zone inondable : ce que le PPRI peut imposer" loading="lazy" width="1200" height="900"><a class="open" href="https://raw.githubusercontent.com/antunesncls-sys/atelier-baratte-GIT/af5493de98aa97989a62cced96f471f544713cd0/zernio/google-manuel/images/2026-12-09-google-40-ppria.jpg" target="_blank" rel="noopener">Ouvrir l'image en grand</a><figcaption>Puis appui long sur l'image : « Enregistrer » ou « Ajouter à Photos ».</figcaption></figure>
+    <div class="txt">
+      <div class="label-row"><span class="lab">Texte de l'actualité</span><button type="button" class="copy" data-target="t-2026-12-09">Copier le texte</button></div>
+      <pre id="t-2026-12-09" class="text">Une maison près de la Marne ou de la Seine ? Le plan de prévention du risque inondation (PPRI) s&#x27;impose au permis, comme le PLU. Il classe chaque terrain selon la hauteur d&#x27;eau possible et peut imposer une hauteur minimale pour le premier plancher habitable, plafonner les extensions, interdire les sous-sols ou exiger des clôtures qui laissent passer l&#x27;eau.
+
+Le PPRI est annexé au PLU : on le lit avant de dessiner.
+
+Construisez prépare et dépose vos autorisations d&#x27;urbanisme partout en Île-de-France. Devis sous 24 h.</pre>
+      <div class="label-row"><span class="lab">Bouton : En savoir plus</span><button type="button" class="copy" data-target="u-2026-12-09">Copier le lien</button></div>
+      <code id="u-2026-12-09" class="url">https://www.construisez.fr/?utm_source=google&utm_medium=gbp&utm_campaign=posts</code>
+    </div>
+  </div>
+</article>
+<article class="post" id="p2026-12-10" data-id="2026-12-10">
+  <header class="post-head">
+    <div class="when"><span class="n">07</span><span class="day">jeudi 10 décembre</span><span class="time">dès 19:45</span></div>
+    <label class="done"><input type="checkbox" id="done-2026-12-10"> Publié</label>
+  </header>
+  <h2>L&#x27;insertion graphique, la pièce qui fait accepter un projet</h2>
+  <p class="city">📍 Saint-Maur-des-Fossés (94)</p>
+  <div class="body">
+    <figure><img src="images/2026-12-10-google-11a-insertion.jpg" alt="Image du post : L&#x27;insertion graphique, la pièce qui fait accepter un projet" loading="lazy" width="1200" height="900"><a class="open" href="https://raw.githubusercontent.com/antunesncls-sys/atelier-baratte-GIT/af5493de98aa97989a62cced96f471f544713cd0/zernio/google-manuel/images/2026-12-10-google-11a-insertion.jpg" target="_blank" rel="noopener">Ouvrir l'image en grand</a><figcaption>Puis appui long sur l'image : « Enregistrer » ou « Ajouter à Photos ».</figcaption></figure>
+    <div class="txt">
+      <div class="label-row"><span class="lab">Texte de l'actualité</span><button type="button" class="copy" data-target="t-2026-12-10">Copier le texte</button></div>
+      <pre id="t-2026-12-10" class="text">La pièce qui fait souvent accepter un permis : l&#x27;insertion graphique.
+
+C&#x27;est la pièce PCMI6 du permis de construire (DP6 en déclaration préalable). Elle montre le projet dans sa vraie rue : une vraie photo prise depuis l&#x27;espace public, le projet à la bonne échelle avec ses matériaux, vu comme un passant le verra. Une insertion soignée répond à la question de l&#x27;instructeur : est-ce que ça s&#x27;intègre ?
+
+Construisez réalise des insertions 3D réalistes. Devis sous 24 h.</pre>
+      <div class="label-row"><span class="lab">Bouton : En savoir plus</span><button type="button" class="copy" data-target="u-2026-12-10">Copier le lien</button></div>
+      <code id="u-2026-12-10" class="url">https://www.construisez.fr/?utm_source=google&utm_medium=gbp&utm_campaign=posts</code>
+    </div>
+  </div>
+</article>
+<article class="post" id="p2026-12-11" data-id="2026-12-11">
+  <header class="post-head">
+    <div class="when"><span class="n">08</span><span class="day">vendredi 11 décembre</span><span class="time">dès 19:45</span></div>
+    <label class="done"><input type="checkbox" id="done-2026-12-11"> Publié</label>
+  </header>
+  <h2>Isolation par l&#x27;extérieur (ITE) : ce qui se déclare</h2>
+  <p class="city">📍 Saint-Maur-des-Fossés (94)</p>
+  <div class="body">
+    <figure><img src="images/2026-12-11-google-41-itea.jpg" alt="Image du post : Isolation par l&#x27;extérieur (ITE) : ce qui se déclare" loading="lazy" width="1200" height="900"><a class="open" href="https://raw.githubusercontent.com/antunesncls-sys/atelier-baratte-GIT/af5493de98aa97989a62cced96f471f544713cd0/zernio/google-manuel/images/2026-12-11-google-41-itea.jpg" target="_blank" rel="noopener">Ouvrir l'image en grand</a><figcaption>Puis appui long sur l'image : « Enregistrer » ou « Ajouter à Photos ».</figcaption></figure>
+    <div class="txt">
+      <div class="label-row"><span class="lab">Texte de l'actualité</span><button type="button" class="copy" data-target="t-2026-12-11">Copier le texte</button></div>
+      <pre id="t-2026-12-11" class="text">Isoler par l&#x27;extérieur change l&#x27;aspect de la façade : il faut une déclaration préalable. La mairie peut autoriser l&#x27;isolant à dépasser les règles d&#x27;implantation et de hauteur du PLU, dans la limite de 30 cm. Appuis de fenêtres, débords de toit et descentes d&#x27;eau pluviale sont à redessiner dans le dossier.
+
+En secteur protégé, l&#x27;Architecte des Bâtiments de France donne son avis sur le matériau et la teinte.
+
+Construisez prépare et dépose vos autorisations d&#x27;urbanisme partout en Île-de-France. Devis sous 24 h.</pre>
+      <div class="label-row"><span class="lab">Bouton : En savoir plus</span><button type="button" class="copy" data-target="u-2026-12-11">Copier le lien</button></div>
+      <code id="u-2026-12-11" class="url">https://www.construisez.fr/?utm_source=google&utm_medium=gbp&utm_campaign=posts</code>
+    </div>
+  </div>
+</article>
+<article class="post" id="p2026-12-12" data-id="2026-12-12">
+  <header class="post-head">
+    <div class="when"><span class="n">09</span><span class="day">samedi 12 décembre</span><span class="time">dès 19:45</span></div>
+    <label class="done"><input type="checkbox" id="done-2026-12-12"> Publié</label>
+  </header>
+  <h2>Remplacer ses fenêtres : quand faut-il déclarer</h2>
+  <p class="city">📍 Saint-Maur-des-Fossés (94)</p>
+  <div class="body">
+    <figure><img src="images/2026-12-12-google-42-menuiseriesa.jpg" alt="Image du post : Remplacer ses fenêtres : quand faut-il déclarer" loading="lazy" width="1200" height="900"><a class="open" href="https://raw.githubusercontent.com/antunesncls-sys/atelier-baratte-GIT/af5493de98aa97989a62cced96f471f544713cd0/zernio/google-manuel/images/2026-12-12-google-42-menuiseriesa.jpg" target="_blank" rel="noopener">Ouvrir l'image en grand</a><figcaption>Puis appui long sur l'image : « Enregistrer » ou « Ajouter à Photos ».</figcaption></figure>
+    <div class="txt">
+      <div class="label-row"><span class="lab">Texte de l'actualité</span><button type="button" class="copy" data-target="t-2026-12-12">Copier le texte</button></div>
+      <pre id="t-2026-12-12" class="text">Changer ses fenêtres à l&#x27;identique (même matériau, même couleur, même découpage) se fait souvent sans formalité. Dès que l&#x27;aspect change (bois remplacé par du PVC, nouvelle couleur, petits bois supprimés), il faut une déclaration préalable. En secteur protégé, l&#x27;Architecte des Bâtiments de France donne son avis, même pour un remplacement.
+
+Même règle pour les volets roulants, la porte d&#x27;entrée et la porte de garage.
+
+Construisez prépare et dépose vos autorisations d&#x27;urbanisme partout en Île-de-France. Devis sous 24 h.</pre>
+      <div class="label-row"><span class="lab">Bouton : En savoir plus</span><button type="button" class="copy" data-target="u-2026-12-12">Copier le lien</button></div>
+      <code id="u-2026-12-12" class="url">https://www.construisez.fr/?utm_source=google&utm_medium=gbp&utm_campaign=posts</code>
+    </div>
+  </div>
+</article>
+<article class="post" id="p2026-12-13" data-id="2026-12-13">
+  <header class="post-head">
+    <div class="when"><span class="n">10</span><span class="day">dimanche 13 décembre</span><span class="time">dès 19:45</span></div>
+    <label class="done"><input type="checkbox" id="done-2026-12-13"> Publié</label>
+  </header>
+  <h2>Diviser son terrain pour vendre un lot à bâtir</h2>
+  <p class="city">📍 Saint-Maur-des-Fossés (94)</p>
+  <div class="body">
+    <figure><img src="images/2026-12-13-google-43-parcellea.jpg" alt="Image du post : Diviser son terrain pour vendre un lot à bâtir" loading="lazy" width="1200" height="900"><a class="open" href="https://raw.githubusercontent.com/antunesncls-sys/atelier-baratte-GIT/af5493de98aa97989a62cced96f471f544713cd0/zernio/google-manuel/images/2026-12-13-google-43-parcellea.jpg" target="_blank" rel="noopener">Ouvrir l'image en grand</a><figcaption>Puis appui long sur l'image : « Enregistrer » ou « Ajouter à Photos ».</figcaption></figure>
+    <div class="txt">
+      <div class="label-row"><span class="lab">Texte de l'actualité</span><button type="button" class="copy" data-target="t-2026-12-13">Copier le texte</button></div>
+      <pre id="t-2026-12-13" class="text">Vendre une partie de son jardin pour qu&#x27;on y construise, c&#x27;est une division en vue de bâtir. Le cas courant passe par une déclaration préalable. Il faut un permis d&#x27;aménager si la division crée une voie ou des espaces communs, ou en secteur protégé.
+
+Le PLU décide de l&#x27;accès, de la surface et de l&#x27;implantation : le lot doit rester constructible et la maison existante conforme. Un géomètre-expert fixe les limites.
+
+Construisez prépare et dépose vos autorisations d&#x27;urbanisme partout en Île-de-France. Devis sous 24 h.</pre>
+      <div class="label-row"><span class="lab">Bouton : En savoir plus</span><button type="button" class="copy" data-target="u-2026-12-13">Copier le lien</button></div>
+      <code id="u-2026-12-13" class="url">https://www.construisez.fr/?utm_source=google&utm_medium=gbp&utm_campaign=posts</code>
+    </div>
+  </div>
+</article>
+<article class="post" id="p2026-12-15" data-id="2026-12-15">
+  <header class="post-head">
+    <div class="when"><span class="n">11</span><span class="day">mardi 15 décembre</span><span class="time">dès 19:45</span></div>
+    <label class="done"><input type="checkbox" id="done-2026-12-15"> Publié</label>
+  </header>
+  <h2>Checklist des pièces du permis maison</h2>
+  <p class="city">📍 Saint-Maur-des-Fossés (94)</p>
+  <div class="body">
+    <figure><img src="images/2026-12-15-google-06a-checklist.jpg" alt="Image du post : Checklist des pièces du permis maison" loading="lazy" width="1200" height="900"><a class="open" href="https://raw.githubusercontent.com/antunesncls-sys/atelier-baratte-GIT/af5493de98aa97989a62cced96f471f544713cd0/zernio/google-manuel/images/2026-12-15-google-06a-checklist.jpg" target="_blank" rel="noopener">Ouvrir l'image en grand</a><figcaption>Puis appui long sur l'image : « Enregistrer » ou « Ajouter à Photos ».</figcaption></figure>
+    <div class="txt">
+      <div class="label-row"><span class="lab">Texte de l'actualité</span><button type="button" class="copy" data-target="t-2026-12-15">Copier le texte</button></div>
+      <pre id="t-2026-12-15" class="text">La checklist du permis de construire d&#x27;une maison individuelle.
+
+PCMI1 plan de situation, PCMI2 plan de masse coté, PCMI3 plan en coupe, PCMI4 notice descriptive, PCMI5 façades et toitures, PCMI6 insertion graphique, PCMI7 et PCMI8 photos de l&#x27;environnement proche et lointain. Selon le projet : attestation RE2020, étude de sol en zone argileuse, pièces en secteur protégé.
+
+Vous préférez qu&#x27;on s&#x27;en occupe ? Construisez monte votre dossier de A à Z. Devis sous 24 h.</pre>
+      <div class="label-row"><span class="lab">Bouton : En savoir plus</span><button type="button" class="copy" data-target="u-2026-12-15">Copier le lien</button></div>
+      <code id="u-2026-12-15" class="url">https://www.construisez.fr/?utm_source=google&utm_medium=gbp&utm_campaign=posts</code>
+    </div>
+  </div>
+</article>
+<article class="post" id="p2026-12-17" data-id="2026-12-17">
+  <header class="post-head">
+    <div class="when"><span class="n">12</span><span class="day">jeudi 17 décembre</span><span class="time">dès 19:45</span></div>
+    <label class="done"><input type="checkbox" id="done-2026-12-17"> Publié</label>
+  </header>
+  <h2>Coulisses : le permis accordé d’une maison neuve à Lisses (91)</h2>
+  <p class="city">📍 Lisses (91)</p>
+  <div class="body">
+    <figure><img src="images/2026-12-17-google-07a-coulisses-lisses.jpg" alt="Image du post : Coulisses : le permis accordé d’une maison neuve à Lisses (91)" loading="lazy" width="1200" height="900"><a class="open" href="https://raw.githubusercontent.com/antunesncls-sys/atelier-baratte-GIT/af5493de98aa97989a62cced96f471f544713cd0/zernio/google-manuel/images/2026-12-17-google-07a-coulisses-lisses.jpg" target="_blank" rel="noopener">Ouvrir l'image en grand</a><figcaption>Puis appui long sur l'image : « Enregistrer » ou « Ajouter à Photos ».</figcaption></figure>
+    <div class="txt">
+      <div class="label-row"><span class="lab">Texte de l'actualité</span><button type="button" class="copy" data-target="t-2026-12-17">Copier le texte</button></div>
+      <pre id="t-2026-12-17" class="text">Les coulisses d&#x27;un permis accordé : maison neuve à Lisses (91).
+
+D&#x27;abord le plan de masse coté : emprise, distances aux limites, accès, réseaux, chaque cote conforme au PLU. Puis l&#x27;insertion 3D : le client voit sa maison avant le dépôt, la mairie comprend comment elle s&#x27;intègre dans la rue. Résultat : permis accordé.
+
+Notre méthode : on vérifie avant de dessiner, on dépose un dossier propre, on suit l&#x27;instruction. Un terrain ou un projet de maison ? Devis sous 24 h.</pre>
+      <div class="label-row"><span class="lab">Bouton : En savoir plus</span><button type="button" class="copy" data-target="u-2026-12-17">Copier le lien</button></div>
+      <code id="u-2026-12-17" class="url">https://www.construisez.fr/?utm_source=google&utm_medium=gbp&utm_campaign=posts</code>
+    </div>
+  </div>
+</article>
+<article class="post" id="p2026-12-22" data-id="2026-12-22">
+  <header class="post-head">
+    <div class="when"><span class="n">13</span><span class="day">mardi 22 décembre</span><span class="time">dès 19:45</span></div>
+    <label class="done"><input type="checkbox" id="done-2026-12-22"> Publié</label>
+  </header>
+  <h2>Validité du permis</h2>
+  <p class="city">📍 Saint-Maur-des-Fossés (94)</p>
+  <div class="body">
+    <figure><img src="images/2026-12-22-google-08-validite.jpg" alt="Image du post : Validité du permis" loading="lazy" width="1200" height="900"><a class="open" href="https://raw.githubusercontent.com/antunesncls-sys/atelier-baratte-GIT/af5493de98aa97989a62cced96f471f544713cd0/zernio/google-manuel/images/2026-12-22-google-08-validite.jpg" target="_blank" rel="noopener">Ouvrir l'image en grand</a><figcaption>Puis appui long sur l'image : « Enregistrer » ou « Ajouter à Photos ».</figcaption></figure>
+    <div class="txt">
+      <div class="label-row"><span class="lab">Texte de l'actualité</span><button type="button" class="copy" data-target="t-2026-12-22">Copier le texte</button></div>
+      <pre id="t-2026-12-22" class="text">Votre permis de construire a une date d&#x27;expiration.
+
+Il est valable 3 ans. Si les travaux n&#x27;ont pas commencé dans ce délai, ou s&#x27;ils sont interrompus plus d&#x27;un an, il devient caduc. Vous pouvez demander une prorogation d&#x27;un an, deux fois, à condition de la demander avant l&#x27;expiration et que les règles d&#x27;urbanisme n&#x27;aient pas changé. Besoin d&#x27;ajuster le projet avant de démarrer ? Un permis modificatif est souvent possible.
+
+Construisez vous accompagne. Devis sous 24 h.</pre>
+      <div class="label-row"><span class="lab">Bouton : En savoir plus</span><button type="button" class="copy" data-target="u-2026-12-22">Copier le lien</button></div>
+      <code id="u-2026-12-22" class="url">https://www.construisez.fr/?utm_source=google&utm_medium=gbp&utm_campaign=posts</code>
+    </div>
+  </div>
+</article>
+</main>
+
+<script>
+(function () {
+  const store = {
+    get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+    set(k, v) { try { v === null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch (e) {} }
+  };
+  const posts = [...document.querySelectorAll('.post')];
+  function refresh() {
+    const done = posts.filter(p => p.classList.contains('is-done')).length;
+    document.getElementById('progress').textContent = done + ' / ' + posts.length + ' posts publiés';
+  }
+  posts.forEach(p => {
+    const box = p.querySelector('.done input');
+    box.checked = store.get('done-' + p.dataset.id) === '1';
+    p.classList.toggle('is-done', box.checked);
+    box.addEventListener('change', () => {
+      p.classList.toggle('is-done', box.checked);
+      store.set('done-' + p.dataset.id, box.checked ? '1' : null);
+      refresh();
+    });
+  });
+  refresh();
+  function selectText(el) {
+    const r = document.createRange(); r.selectNodeContents(el);
+    const s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+  }
+  document.querySelectorAll('.copy').forEach(btn => {
+    const label = btn.textContent;
+    btn.addEventListener('click', () => {
+      const el = document.getElementById(btn.dataset.target);
+      const done = (msg) => { btn.textContent = msg; btn.classList.add('ok'); setTimeout(() => { btn.textContent = label; btn.classList.remove('ok'); }, 1800); };
+      const fallback = () => { selectText(el); done('Sélectionné : copiez'); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(el.textContent).then(() => done('Copié'), fallback);
+      } else fallback();
+    });
+  });
+  const target = location.hash && document.querySelector(location.hash);
+  if (target) target.scrollIntoView();
+})();
+</script>

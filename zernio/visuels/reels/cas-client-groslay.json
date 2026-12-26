@@ -1,0 +1,78 @@
+{
+ "kicker": "CAS CLIENT · GROSLAY (95)",
+ "beats": [
+  {
+   "img": "brand/photos/projets/groslay-rendu-apres.jpg",
+   "audio": "reels/voix/groslay-0.mp3",
+   "text": "Un garage collé au terrain du voisin : on a le droit ?",
+   "from": 0.5,
+   "to": 0.58,
+   "cy": 0.62,
+   "tag": "IMAGE DU PROJET"
+  },
+  {
+   "img": "brand/photos/projets/groslay-rendu-apres.jpg",
+   "audio": "reels/voix/groslay-1.mp3",
+   "text": "Oui, si le PLU de la commune le permet.",
+   "from": 0.62,
+   "to": 0.72,
+   "cy": 0.62,
+   "tag": "IMAGE DU PROJET"
+  },
+  {
+   "img": "brand/photos/projets/groslay-rue-avant-video.jpg",
+   "audio": "reels/voix/groslay-2.mp3",
+   "text": "Mais le vrai sujet, ce n'est pas la limite.",
+   "from": 0.46,
+   "to": 0.58,
+   "cy": 0.7,
+   "tag": "AVANT"
+  },
+  {
+   "img": "brand/photos/projets/groslay-rendu-apres.jpg",
+   "audio": "reels/voix/groslay-3.mp3",
+   "text": "C'est la taille : séparé de la maison, au-delà de 20 m², il faut un permis de construire.",
+   "from": 0.55,
+   "to": 0.6,
+   "cy": 0.62,
+   "tag": "IMAGE DU PROJET"
+  },
+  {
+   "img": "brand/photos/projets/groslay-rue-avant-video.jpg",
+   "audio": "reels/voix/groslay-4.mp3",
+   "text": "Et il y a un détail que presque tout le monde oublie.",
+   "from": 0.62,
+   "to": 0.5,
+   "cy": 0.7,
+   "tag": "AVANT"
+  },
+  {
+   "img": "brand/photos/projets/groslay-rendu-apres.jpg",
+   "audio": "reels/voix/groslay-5.mp3",
+   "text": "Le portail. Ici, il passe de 3 à 4 mètres, dans le même dossier.",
+   "from": 0.78,
+   "to": 0.88,
+   "cy": 0.62,
+   "tag": "IMAGE DU PROJET"
+  },
+  {
+   "img": "brand/photos/projets/groslay-rendu-apres.jpg",
+   "audio": "reels/voix/groslay-6.mp3",
+   "text": "Un garage en projet ? Écrivez « GARAGE » en commentaire.",
+   "from": 0.3,
+   "to": 0.38,
+   "cy": 0.62,
+   "tag": "IMAGE DU PROJET",
+   "cta": true
+  },
+  {
+   "img": "brand/photos/projets/groslay-rendu-apres.jpg",
+   "audio": "reels/voix/groslay-7.mp3",
+   "text": "À Groslay : 49 m², un mur de 1,90 m en limite. Un seul permis de construire.",
+   "from": 0.4,
+   "to": 0.62,
+   "cy": 0.62,
+   "tag": "IMAGE DU PROJET"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "label": "VRAI OU FAUX",
+ "kicker": "MAISON EN BOIS",
+ "title": "Une maison en bois. [[Mais une maison quand même.]]",
+ "sub": "« Le bois n'a pas besoin de permis. » Vrai ou faux ?",
+ "steps": [
+  {
+   "title": "La réponse dépend de votre cas",
+   "text": [
+    "Quelle surface fait la construction ?",
+    "",
+    "Est-elle posée ou fixée au sol ?",
+    "",
+    "Va-t-on y habiter ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
+  }
+ ],
+ "end": "Vrai ? Faux ? Ça dépend de votre cas.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « BOIS » en DM pour la réponse"
+}

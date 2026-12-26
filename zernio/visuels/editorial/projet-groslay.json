@@ -1,0 +1,61 @@
+{
+ "label": "PROJET",
+ "kicker": "PROJET · GROSLAY (95)",
+ "title": "Un garage pour deux voitures. [[Mais en limite de propriété.]]",
+ "sub": "Un garage, un mur et un portail. Et un permis de construire.",
+ "steps": [
+  {
+   "title": "Avant / après, côté rue",
+   "imgs": [
+    {
+     "src": "brand/photos/projets/groslay-rue-avant.jpg",
+     "label": "AVANT",
+     "fit": "cover"
+    },
+    {
+     "src": "brand/photos/projets/groslay-rue-apres.jpg",
+     "label": "APRÈS · IMAGE DU PROJET",
+     "after": true,
+     "fit": "cover"
+    }
+   ]
+  },
+  {
+   "title": "Le projet",
+   "imgs": [
+    {
+     "src": "brand/photos/projets/groslay-3d-dessus.jpg",
+     "label": "GARAGE · IMAGE DU PROJET",
+     "fit": "cover"
+    },
+    {
+     "src": "brand/photos/projets/groslay-3d-portail.jpg",
+     "label": "PORTAIL · IMAGE DU PROJET",
+     "after": true,
+     "fit": "cover"
+    }
+   ]
+  },
+  {
+   "title": "La question",
+   "text": [
+    "49 m² de garage, un mur de 1,90 m en limite, un portail élargi.",
+    "",
+    "Mais jusqu'où construire contre la limite, et combien de jardin garder ?",
+    "",
+    "Comment on a monté le dossier ? On vous l'explique en DM."
+   ]
+  }
+ ],
+ "end": "Un garage, c'est aussi un dossier.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « GARAGE » en DM pour savoir comment",
+ "photo": {
+  "src": "brand/photos/projets/groslay-3d-garage.jpg",
+  "label": "UN PROJET CONSTRUISEZ · IMAGE DU PROJET",
+  "fit": "contain"
+ }
+}

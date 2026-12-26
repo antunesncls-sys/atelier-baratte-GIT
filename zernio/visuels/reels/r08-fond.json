@@ -1,0 +1,17 @@
+{
+ "avant": "brand/photos/projets/fond-parcelle-avant.webp",
+ "apres": "brand/photos/projets/fond-parcelle-projet.webp",
+ "fit": "cover",
+ "transition": "wipeleft",
+ "transitionDuration": 1.1,
+ "tagAvant": "AVANT",
+ "tagApres": "IMAGE DU PROJET",
+ "hook1": "Une maison au fond <em>du jardin.</em>",
+ "hook2": "Mais pas n'importe comment.",
+ "bottom1": "La maison existante, côté rue.",
+ "bottom2": "Une <b>deuxième maison</b> derrière, un nouveau portail.",
+ "endKicker": "Construire au fond de la parcelle ?",
+ "endTitle": "Accès, distances, <em>réseaux.</em>",
+ "endSub": "On regarde le PLU d'abord.",
+ "endButton": "Écrivez « FOND » en DM"
+}

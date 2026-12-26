@@ -1,0 +1,25 @@
+{
+ "label": "COULISSES",
+ "kicker": "JOYEUX NOËL",
+ "title": "Le projet s'est invité à table. [[Donc on en parle ?]]",
+ "sub": "Agrandir, diviser, construire : les fêtes font naître des projets.",
+ "steps": [
+  {
+   "title": "La réponse dépend de votre cas",
+   "text": [
+    "Quelle autorisation pour votre projet ?",
+    "",
+    "Quand déposer pour commencer au printemps ?",
+    "",
+    "Quelles pièces préparer dès maintenant ?"
+   ],
+   "quote": "On vous répond sur votre cas, en message."
+  }
+ ],
+ "end": "Votre projet commence par une question.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « NOËL » en DM pour la réponse"
+}

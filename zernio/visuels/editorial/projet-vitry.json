@@ -1,0 +1,66 @@
+{
+ "label": "PROJET",
+ "kicker": "PROJET · VITRY-SUR-SEINE (94)",
+ "title": "Un auvent fermé sans autorisation. [[Donc on régularise.]]",
+ "sub": "Une maison à remettre en règle. Et un dossier à monter.",
+ "steps": [
+  {
+   "title": "Avant / après",
+   "imgs": [
+    {
+     "src": "brand/photos/projets/vitry-3d-existant.jpg",
+     "label": "EXISTANT"
+    },
+    {
+     "src": "brand/photos/projets/vitry-3d-projet.jpg",
+     "label": "PROJET · IMAGE DU PROJET",
+     "after": true
+    }
+   ]
+  },
+  {
+   "title": "Le problème",
+   "text": [
+    "Un auvent fermé et des caves aménagées, sans autorisation.",
+    "",
+    "6,7 m² jamais déclarés : 4,7 m² au rez-de-chaussée, 2,0 m² au sous-sol.",
+    "",
+    "Mais à la vente ou lors d'un prêt, ça ressort toujours."
+   ]
+  },
+  {
+   "title": "La façade, côté sud",
+   "imgs": [
+    {
+     "src": "brand/photos/projets/vitry-facade-sud-existant.jpg",
+     "label": "EXISTANT"
+    },
+    {
+     "src": "brand/photos/projets/vitry-facade-sud-projet.jpg",
+     "label": "PROJET",
+     "after": true
+    }
+   ],
+   "quote": "Isolation par l'extérieur ton pierre, soubassement vert, tuiles rouges."
+  },
+  {
+   "title": "Le résultat",
+   "text": [
+    "Une déclaration préalable de régularisation, avec une façade refaite.",
+    "",
+    "Comment on a monté le dossier ? On vous l'explique en DM."
+   ]
+  }
+ ],
+ "end": "Une surface jamais déclarée ? On la régularise.",
+ "meta": [
+  "Île-de-France.",
+  "construisez.fr · devis sous 24 h"
+ ],
+ "cta": "Écrivez « RÉGUL » en DM pour savoir comment",
+ "photo": {
+  "src": "brand/photos/projets/vitry-3d-projet.jpg",
+  "label": "IMAGE DU PROJET",
+  "fit": "contain"
+ }
+}

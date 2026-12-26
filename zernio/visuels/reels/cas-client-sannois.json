@@ -1,0 +1,78 @@
+{
+ "kicker": "CAS CLIENT · SANNOIS (95)",
+ "beats": [
+  {
+   "img": "brand/photos/projets/sannois-rendu-9x16.webp",
+   "audio": "reels/voix/cc-sannois-0.mp3",
+   "text": "Un étage de plus, sans permis de construire : c'est possible ?",
+   "from": 0.5,
+   "to": 0.5,
+   "cy": 0.5,
+   "tag": "IMAGE DU PROJET"
+  },
+  {
+   "img": "brand/photos/projets/sannois-rendu-apres.webp",
+   "audio": "reels/voix/cc-sannois-1.mp3",
+   "text": "Oui. Ici, une simple déclaration préalable a suffi.",
+   "from": 0.48,
+   "to": 0.52,
+   "cy": 0.5,
+   "tag": "IMAGE DU PROJET"
+  },
+  {
+   "img": "brand/photos/projets/sannois-rendu-avant.webp",
+   "audio": "reels/voix/cc-sannois-2.mp3",
+   "text": "Mais il y a une limite à connaître.",
+   "from": 0.48,
+   "to": 0.52,
+   "cy": 0.5,
+   "tag": "AVANT"
+  },
+  {
+   "img": "brand/photos/projets/sannois-rendu-apres.webp",
+   "audio": "reels/voix/cc-sannois-3.mp3",
+   "text": "En ville : 40 m² d'extension au maximum, tant que la maison ne dépasse pas 150 m².",
+   "from": 0.44,
+   "to": 0.5,
+   "cy": 0.5,
+   "tag": "IMAGE DU PROJET"
+  },
+  {
+   "img": "brand/photos/projets/sannois-rendu-avant.webp",
+   "audio": "reels/voix/cc-sannois-4.mp3",
+   "text": "Et ce projet passe juste en dessous.",
+   "from": 0.52,
+   "to": 0.46,
+   "cy": 0.5,
+   "tag": "AVANT"
+  },
+  {
+   "img": "brand/photos/projets/sannois-rendu-9x16.webp",
+   "audio": "reels/voix/cc-sannois-5.mp3",
+   "text": "Un garage accolé et un étage : 36,6 m² en plus.",
+   "from": 0.5,
+   "to": 0.5,
+   "cy": 0.48,
+   "tag": "IMAGE DU PROJET"
+  },
+  {
+   "img": "brand/photos/projets/sannois-rendu-apres.webp",
+   "audio": "reels/voix/cc-sannois-6.mp3",
+   "text": "Un étage à ajouter ? Écrivez « FAÇADE » en commentaire.",
+   "from": 0.52,
+   "to": 0.48,
+   "cy": 0.5,
+   "tag": "IMAGE DU PROJET",
+   "cta": true
+  },
+  {
+   "img": "brand/photos/projets/sannois-rendu-apres.webp",
+   "audio": "reels/voix/cc-sannois-7.mp3",
+   "text": "À Sannois : même maison, même terrain, une autre façade côté rue.",
+   "from": 0.4,
+   "to": 0.56,
+   "cy": 0.5,
+   "tag": "IMAGE DU PROJET"
+  }
+ ]
+}

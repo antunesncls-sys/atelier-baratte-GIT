@@ -1,0 +1,17 @@
+{
+ "avant": "brand/photos/projets/groslay-rue-avant.jpg",
+ "apres": "brand/photos/projets/groslay-rue-apres.jpg",
+ "fit": "cover",
+ "transition": "wipeleft",
+ "transitionDuration": 1.1,
+ "tagAvant": "AVANT",
+ "tagApres": "IMAGE DU PROJET",
+ "hook1": "Un garage double. <em>En limite de propriété.</em>",
+ "hook2": "Un mur de 1,90 m, un portail élargi.",
+ "bottom1": "Groslay (95) · la clôture aujourd'hui.",
+ "bottom2": "Garage de <b>49 m²</b>, portail de <b>3 à 4 m</b>.",
+ "endKicker": "Un garage à construire ?",
+ "endTitle": "Jusqu'où <em>contre la limite ?</em>",
+ "endSub": "PLU, plans, insertion, permis.",
+ "endButton": "Écrivez « GARAGE » en DM"
+}
