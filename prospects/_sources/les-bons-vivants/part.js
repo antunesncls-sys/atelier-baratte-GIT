@@ -1,0 +1,5 @@
+const{chromium}=require('playwright');(async()=>{const b=await chromium.launch();let p=await b.newPage({viewport:{width:1200,height:630}});await p.goto('http://localhost:8124/');await p.addStyleTag({content:'.bar,.nuit .d,.nuit .g{display:none!important}.nuit{height:630px!important;min-height:0}.fac{height:560px!important;top:190px!important}.nom{top:52px!important}.quoi{bottom:44px!important}'});await p.waitForTimeout(5000);await p.screenshot({path:'site/i/partage.jpg',type:'jpeg',quality:84});
+p=await b.newPage({viewport:{width:1440,height:900}});await p.goto('http://localhost:8124/');await p.waitForTimeout(900);const y=await p.evaluate(()=>{const s=document.querySelector('.salle');return s.offsetTop+(s.offsetHeight-innerHeight)*.86});
+for(const[k,f]of[['r1',.3],['r2',.5],['r3',1]]){await p.evaluate(v=>scrollTo({top:v,behavior:'instant'}),900+(y-900)*f);await p.waitForTimeout(500);await p.screenshot({path:`o/${k}.jpg`,type:'jpeg'})}
+await p.evaluate(()=>document.querySelector('.vins').scrollIntoView({behavior:'instant'}));await p.click('[data-f=b]');await p.waitForTimeout(1600);await p.screenshot({path:'o/vb.jpg',type:'jpeg'});
+await b.close()})()

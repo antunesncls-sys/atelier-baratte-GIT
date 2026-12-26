@@ -1,0 +1,6 @@
+const{chromium}=require('playwright');(async()=>{const b=await chromium.launch();const U='http://localhost:8123';
+const go=async(p,sel,dy=0)=>{const y=await p.evaluate(([s,d])=>document.querySelector(s).getBoundingClientRect().top+scrollY+d,[sel,dy]);await p.evaluate(y=>scrollTo({top:Math.max(0,y-400),behavior:'instant'}),y);await p.waitForTimeout(300);await p.evaluate(y=>scrollTo({top:y,behavior:'instant'}),y);await p.waitForTimeout(2600)};
+for(const[n,w,h,l]of[['d',1440,900,[['hero','/','body'],['buches','/','.recits>div:nth-child(3)',-40],['carte','/','#carte'],['brunch','/brunch-montreuil/','body'],['gateau','/gateau-sur-commande-montreuil/','#commande'],['venir','/','#venir',20]]],['m',390,844,[['hero','/','body'],['buches','/','.recits>div:nth-child(3)',-480],['gateau','/gateau-sur-commande-montreuil/','#commande']]]]){
+const c=await b.newContext({viewport:{width:w,height:h},deviceScaleFactor:n=='d'?1.6:2,locale:'fr-FR'});for(const[k,u,s,d]of l){const p=await c.newPage();await p.goto(U+u);await p.waitForTimeout(2800);if(s!='body')await go(p,s,d||0);
+await p.evaluate(()=>{const i=document.querySelector('[type=date]');if(i){const v=i.value.split('-').reverse().join('/');i.type='text';i.value=v;i.style.width='5.2em'}});
+await p.screenshot({path:`shots/the-bakiry-${n}-${k}.jpg`,type:'jpeg',quality:88})}}await b.close()})()
