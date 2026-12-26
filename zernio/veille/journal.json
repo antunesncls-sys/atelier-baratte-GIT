@@ -16,9 +16,11 @@
    "date": "2026-12-26",
    "sujet": "Même décret 2026-1171 : murs de soutènement et ravalements soumis à déclaration préalable en secteur protégé (R. 421-11, R. 421-17-1)",
    "etat": "à vérifier",
-   "note": "Une seule source détaillée (Gossement) ; recouper avant un second post.",
+   "note": "Recoupé le 26/12 : deux cabinets d'avocats (Gossement, Kohen) citent les murs de soutènement en abords de monument historique et en site patrimonial remarquable ; Localtis ne cite que les ravalements (R. 421-17-1). Encore à vérifier : la portée exacte pour les ravalements.",
    "sources": [
-    "https://www.gossement-avocats.com/blog/urbanisme-le-decret-n-2026-1171-du-11-decembre-2026-modifie-sensiblement-le-contenu-et-linstruction-des-demandes-dautorisation-durbanisme-deposees-a-compter-du-1er-fevrier-2027/"
+    "https://www.gossement-avocats.com/blog/urbanisme-le-decret-n-2026-1171-du-11-decembre-2026-modifie-sensiblement-le-contenu-et-linstruction-des-demandes-dautorisation-durbanisme-deposees-a-compter-du-1er-fevrier-2027/",
+    "https://kohenavocats.fr/2026/12/13/permis-construire-declaration-prealable-delais-instruction-dossier-changements-1er-fevrier-2027/",
+    "https://www.banquedesterritoires.fr/simplification-des-autorisations-durbanisme-nouveau-tir-groupe-de-mesures"
    ]
   },
   {
@@ -35,16 +37,22 @@
    "sujet": "DPE : coefficient de l'électricité de 1,9 à 1,7 au 1er janvier 2027 (arrêté du 19 août 2026)",
    "etat": "à vérifier",
    "sources": [
+    "https://www.ecologie.gouv.fr/presse/dpe-audits-energetiques-publication-larrete-abaissant-facteur-conversion-lelectricite-17-1er",
+    "https://www.ffbatiment.fr/actualites-batiment/Actualités/evolution-du-dpe-au-1er-janvier-2027",
+    "https://aida.ineris.fr/node/46366",
     "https://www.kbane.com/actus/renovation-energetique-1er-janvier-2027/"
-   ]
+   ],
+   "note": "Recoupé le 26/12 (veille du matin) : communiqué du ministère (ecologie.gouv.fr), FFB et Ineris concordent. Arrêté du 19 août 2026, JO du 26 août 2026 : coefficient de l'électricité de 1,9 à 1,7 au 1er janvier 2027 ; les DPE déjà réalisés restent valables. Sujet solide, prêt pour le prochain jour sans actu. Ne pas reprendre le chiffre des 300 000 logements sans le relire dans le communiqué."
   },
   {
    "date": "2026-12-26",
    "sujet": "MaPrimeRénov' 2027 : fin annoncée des aides par geste au 1er janvier, budget en baisse",
    "etat": "à vérifier",
-   "note": "Chiffres divergents entre sources, loi de finances à confirmer : ne pas publier sans source officielle (Anah, ministère).",
+   "note": "26/12 : plusieurs médias (AFP, Hellio, MySweetImmo) rapportent que le conseil d'administration de l'Anah du 9 décembre 2026 a acté la fin du parcours par geste ; aucune page officielle (Anah, France Rénov') trouvée, chiffres de budget à ne pas reprendre. Toujours à vérifier.",
    "sources": [
-    "https://www.directmag.com/travaux-construction-renovation/info26848/maprimerenov-2027-fin-aides-petits-travaux.html"
+    "https://www.directmag.com/travaux-construction-renovation/info26848/maprimerenov-2027-fin-aides-petits-travaux.html",
+    "https://www.connaissancedesenergies.org/afp/maprimerenov-la-machine-a-renover-les-logements-a-lheure-des-economies-drastiques-261209",
+    "https://particulier.hellio.com/blog/financement/maprimerenov-2027"
    ]
   },
   {
@@ -52,8 +60,17 @@
    "sujet": "Décret n° 2026-1156 du 9 décembre 2026 : construction provisoire de relogement après sinistre dispensée de formalité pendant 3 ans",
    "etat": "à vérifier",
    "sources": [
-    "https://kohenavocats.fr/2026/12/10/relogement-urgence-sinistre-construction-provisoire-sans-permis-trois-ans-decret-9-decembre-2026/"
-   ]
+    "https://kohenavocats.fr/2026/12/10/relogement-urgence-sinistre-construction-provisoire-sans-permis-trois-ans-decret-9-decembre-2026/",
+    "https://blog.landot-avocats.net/2026/12/14/droit-de-lurbanisme-ce-qui-change-en-cette-fin-dannee/"
+   ],
+   "note": "26/12 : confirmé par un second cabinet (Landot) ; pas encore de source institutionnelle. Sujet peu utile à un propriétaire sans sinistre."
+  }
+ ],
+ "passages": [
+  {
+   "date": "2026-12-26",
+   "heure": "07:08",
+   "resultat": "Pas de second post : l'actu du jour (eaux pluviales) est déjà programmée à 18 h 30 (vérifié dans Zernio). Rien de nouveau dans les 48 dernières heures ; sujets à vérifier recoupés, le DPE est prêt."
   }
  ]
 }
