@@ -1,0 +1,5 @@
+const{chromium}=require('playwright');(async()=>{const b=await chromium.launch();const U='http://localhost:8124';
+for(const[n,w,h,l]of[['d',1440,900,[['hero','/',null],['salle','/','salle'],['carte','/','.pap',-30],['vins','/','.vins',60],['bar','/bar-a-vins-saint-maur/',null],['venir','/','#venir',-60]]],['m',390,844,[['hero','/',null],['carte','/','.pap',-40],['vins','/','.vins',40]]]]){
+const c=await b.newContext({viewport:{width:w,height:h},deviceScaleFactor:n=='d'?1.6:2,locale:'fr-FR'});for(const[k,u,s,d=0]of l){const p=await c.newPage();await p.goto(U+u);await p.waitForTimeout(5000);
+if(s){await p.evaluate(([s,d])=>{const e=document.querySelector(s=='salle'?'.salle':s);const y=s=='salle'?e.offsetTop+(e.offsetHeight-innerHeight)*.9:e.getBoundingClientRect().top+scrollY+d;scrollTo({top:y,behavior:'instant'})},[s,d]);await p.waitForTimeout(700);if(k=='vins')await p.click('[data-f=b]');await p.waitForTimeout(2200)}
+await p.screenshot({path:`shots/les-bons-vivants-${n}-${k}.jpg`,type:'jpeg',quality:88})}}await b.close()})()
